@@ -1,6 +1,6 @@
 # 新 session 提示詞（整段貼給新的 Claude session）— 2026-11-29 交接
 
-工作目錄 `C:\Users\user\claudecode\leabook-MV`（Windows、PowerShell／Git Bash，**不是 git repo，不要 commit**）。學校內部、非營利教學用繪本 MV：只做有歌曲的 6 本書，畫面只用插畫（DepthFlow 2.5D、全畫面 cover、60fps），螢幕下方顯示歌詞，片頭 3 秒／片尾 5 秒完整封面。回覆用繁體中文、簡潔。記憶索引（MEMORY.md）會自動載入。
+工作目錄 `C:\Users\user\claudecode\leabook-MV`（Windows、PowerShell／Git Bash，git repo（https://github.com/chingfonlee/leabook-mv ，公開；2026-11-30 起），只在使用者要求時 commit／push，媒體與原書不進 git（.gitignore））。學校內部、非營利教學用繪本 MV：只做有歌曲的 6 本書，畫面只用插畫（DepthFlow 2.5D、全畫面 cover、60fps），螢幕下方顯示歌詞，片頭 3 秒／片尾 5 秒完整封面。回覆用繁體中文、簡潔。記憶索引（MEMORY.md）會自動載入。
 
 **先讀**：`PROGRESS.md` 最上面「2026-11-29 本機 1080p 深度＋S9／G3 登記」；`tools/pipeline/README.md` 最後的「S9 / G3」節；skill `leabook-depth-1080-local`（`~/.claude/skills/leabook-depth-1080-local/SKILL.md`）、`leabook-mv-pipeline`、`leabook-camera-style`；`LOCAL-DEPTH-1080-FULLBOOK-TEST.md`（整本測試紀錄）。
 
