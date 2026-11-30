@@ -1,0 +1,7 @@
+book the-place-i-want-to-go-back-to-isnt-called-home | hires_dir C:\Users\user\claudecode\leabook-MV\_hires_stage\the-place-i-want-to-go-back-to-isnt-called-home\out (x4) | depth depthflow/large | stretch_max 3.0 | 1080p 30fps ssaa 1.5
+DEPTH_OK 3 maps in 23.2s (large)
+  shot_00 p02 breathing      658x1080 120f depth [854, 518] 4.8s
+  shot_02 p11 push_in        1104x1080 120f depth [518, 532] 5.2s
+  shot_05 p05 diagonal_push  1104x1080 120f depth [518, 532] 5.1s
+depth 25.7s, total 43.4s -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_local1080_skilltest
+LOCAL_DEPTH_1080_OK 3 shots

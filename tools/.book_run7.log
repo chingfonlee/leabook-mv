@@ -1,0 +1,54 @@
+download retry 1/3: LOCAL_TIMEOUT
+pack pack_01.tgz OK (3 files, 0.0 MB)
+pack pack_02.tgz OK (3 files, 0.0 MB)
+pack pack_03.tgz OK (1 files, 0.0 MB)
+GETPACKS OK packs=3 new=3 -> C:\Users\user\AppData\Local\Temp\preflight_l0ppqyte\local_out
+GETPACKS OK packs=3 new=0 -> C:\Users\user\AppData\Local\Temp\preflight_l0ppqyte\local_out
+download retry 1/3: sha256 mismatch 8dc7737f5292be7706e8a400eda7034582e21aa152ec1defddfdeab7176dc903 != 35c92f86cba5f0774a8b02b09460a27e9874
+download retry 2/3: sha256 mismatch 8dc7737f5292be7706e8a400eda7034582e21aa152ec1defddfdeab7176dc903 != 35c92f86cba5f0774a8b02b09460a27e9874
+download retry 3/3: sha256 mismatch 8dc7737f5292be7706e8a400eda7034582e21aa152ec1defddfdeab7176dc903 != 35c92f86cba5f0774a8b02b09460a27e9874
+PREFLIGHT OK (syntax, VM driver with stubs, packing, verified/idempotent/tamper-proof/retried download)
+3 clips to render at 480p, fps 60, ssaa 2.0: [1, 5, 7]
+[23:47:22 +  0.0 min] -> 
+[23:47:26 +  0.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+start attempt 1/6 (T4) failed (START_FAILED: 沒有開到 VM，不啟動 watchdog)
+[23:48:46 +  1.4 min] -> 
+[23:49:09 +  1.8 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+start attempt 2/6 (T4) failed (START_FAILED: 沒有開到 VM，不啟動 watchdog)
+[23:50:29 +  3.1 min] -> 
+[23:50:51 +  3.5 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+VM started (T4): ['Tesla T4, 15360 MiB, 580.82.07']
+[23:51:12 +  3.8 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/book (4 files)
+[23:51:21 +  4.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/colab_setup (22 files)
+[23:51:30 +  4.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[23:51:32 +  4.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+[report] total_sec=212
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 3.8 min
+[23:55:18 +  7.9 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[23:55:20 +  8.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[23:55:23 +  8.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=0 new=0 -> 02-mv\if-normals-story\depth_gpu480_test7
+[23:55:36 +  8.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[23:55:38 +  8.3 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=0 new=0 -> 02-mv\if-normals-story\depth_gpu480_test7
+[23:56:03 +  8.7 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[23:56:06 +  8.7 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+pack pack_02.tgz OK (1 files, 0.9 MB)
+GETPACKS OK packs=2 new=2 -> 02-mv\if-normals-story\depth_gpu480_test7
+[23:56:14 +  8.9 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=2 new=0 -> 02-mv\if-normals-story\depth_gpu480_test7
+[23:57:25 + 10.1 min] -> -count_frames -select_streams v:0
+[23:57:25 + 10.1 min] -> -count_frames -select_streams v:0
+[23:57:25 + 10.1 min] -> -count_frames -select_streams v:0
+[23:57:25 + 10.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+Active assignments: 0
+[23:57:35 + 10.2 min] -> 
+sessions: [colab] No active sessions found on server.
+[23:57:38 + 10.3 min] -> 
+units 518.16 -> 518.1 (used 0.06)
+BOOK_DEPTH_OK

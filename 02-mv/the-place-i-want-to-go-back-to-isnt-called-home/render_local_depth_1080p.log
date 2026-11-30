@@ -1,0 +1,34 @@
+   0.0s / 248.1s
+  10.0s / 248.1s
+  20.0s / 248.1s
+  30.0s / 248.1s
+  40.0s / 248.1s
+  50.0s / 248.1s
+  60.0s / 248.1s
+  70.0s / 248.1s
+  80.0s / 248.1s
+  90.0s / 248.1s
+ 100.0s / 248.1s
+ 110.0s / 248.1s
+ 120.0s / 248.1s
+ 130.0s / 248.1s
+ 140.0s / 248.1s
+ 150.0s / 248.1s
+ 160.0s / 248.1s
+ 170.0s / 248.1s
+ 180.0s / 248.1s
+ 190.0s / 248.1s
+ 200.0s / 248.1s
+ 210.0s / 248.1s
+ 220.0s / 248.1s
+ 230.0s / 248.1s
+ 240.0s / 248.1s
+ 250.0s / 248.1s
+done -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\preview\mv_local_depth_1080p.mp4
+[vost#0:0/rawvideo @ 0000012424b6a880] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 00000124246da000] Error muxing a packet
+[out#0/rawvideo @ 00000124246da000] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 00000124246da000] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 00000124246da000] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 00000124246da000] Error closing file: Broken pipe

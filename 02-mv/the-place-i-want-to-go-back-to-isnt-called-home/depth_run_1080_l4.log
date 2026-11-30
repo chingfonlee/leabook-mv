@@ -1,0 +1,32 @@
+download retry 1/3: LOCAL_TIMEOUT
+pack pack_01.tgz OK (3 files, 0.0 MB)
+pack pack_02.tgz OK (3 files, 0.0 MB)
+pack pack_03.tgz OK (1 files, 0.0 MB)
+GETPACKS OK packs=3 new=3 -> C:\Users\user\AppData\Local\Temp\preflight_022ne7zp\local_out
+GETPACKS OK packs=3 new=0 -> C:\Users\user\AppData\Local\Temp\preflight_022ne7zp\local_out
+download retry 1/3: sha256 mismatch 449213f9fbf34e17e7d2f6ac6691d16677cf0b28a572b5e72a831ea666e0ce2c != 6de8027ddc9443dc9349b966e415f5cebd74
+download retry 2/3: sha256 mismatch 449213f9fbf34e17e7d2f6ac6691d16677cf0b28a572b5e72a831ea666e0ce2c != 6de8027ddc9443dc9349b966e415f5cebd74
+download retry 3/3: sha256 mismatch 449213f9fbf34e17e7d2f6ac6691d16677cf0b28a572b5e72a831ea666e0ce2c != 6de8027ddc9443dc9349b966e415f5cebd74
+BG OK (confirmed by log)
+bg launch attempt 1/3 not confirmed: Executed
+bg launch attempt 2/3 not confirmed: Executed
+bg launch attempt 3/3 not confirmed: Executed
+BG FAILED
+tail: cannot open '/content/x.log': No such file or directory
+PREFLIGHT OK (syntax, VM driver with stubs, packing, verified/idempotent/tamper-proof/retried download)
+3 clips to render at 1080p, fps 60, ssaa 2.0: [0, 3, 12]
+[10:56:09 +  0.2 min] -> 
+[10:56:15 +  0.3 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+VM started (requested L4): ['NVIDIA L4, 23034 MiB, 580.82.07']
+[10:59:44 +  3.8 min] GPU requested=L4 ACTUAL='NVIDIA L4'
+FAILED: WATCHDOG CHECK FAILED: start output has no 'VMWD THREAD_STARTED' / 'VMWD ALREADY_RUNNING' (VM watchdog not started)
+WARNING: could not save /content/book_run.log ('[colab] Download failed: File or directory not found: /content/book_run.log')
+WARNING: could not save /content/prep_times.log ('[colab] Download failed: File or directory not found: /content/prep_times.log')
+WARNING: could not save /content/watchdog.log ('[colab] Download failed: File or directory not found: /content/watchdog.log')
+[11:00:03 +  4.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+Active assignments: 0
+STOP CONFIRMED: 's9l4-1128b' is not in `colab sessions`
+[11:02:42 +  6.7 min] -> 
+units 515.65 -> 515.56 (used 0.09)
+[11:02:48 +  6.9 min] total since VM start request: 6.5 min (GPU None)
+BOOK_DEPTH_INCOMPLETE (re-run; finished clips are skipped)

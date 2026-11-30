@@ -1,0 +1,33 @@
+3 clips to render at 480p, fps 60, ssaa 2.0: [1, 5, 7]
+[23:35:07 +  0.0 min] -> 
+[23:35:10 +  0.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+VM started (T4): ['Tesla T4, 15360 MiB, 580.82.07']
+[23:35:42 +  0.6 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/book (4 files)
+[23:35:56 +  0.8 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/colab_setup (22 files)
+[23:36:04 +  1.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[23:36:07 +  1.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+[report] total_sec=172
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 3.2 min
+[23:39:18 +  4.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[23:39:20 +  4.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+packed 3 clips into 1 pack(s)
+ALL_DONE
+WAIT OK (ALL_DONE) after 0.8 min
+[23:40:07 +  5.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+pack pack_01.tgz OK (3 files, 2.4 MB)
+GETPACKS OK 3 files -> 02-mv\if-normals-story\depth_gpu480_test5
+[23:41:09 +  6.0 min] -> -count_frames -select_streams v:0
+[23:41:09 +  6.0 min] -> -count_frames -select_streams v:0
+[23:41:10 +  6.0 min] -> -count_frames -select_streams v:0
+[23:41:10 +  6.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+Active assignments: 0
+[23:43:32 +  8.4 min] -> 
+sessions: [colab] No active sessions found on server.
+[23:43:35 +  8.5 min] -> 
+units 518.33 -> 518.26 (used 0.07)
+BOOK_DEPTH_OK

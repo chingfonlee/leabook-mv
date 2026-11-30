@@ -1,0 +1,24 @@
+# 新 session 提示詞（整段貼給新的 Claude session）
+
+工作目錄 C:\Users\user\claudecode\leabook-MV（Windows、PowerShell／Git Bash，不是 git repo，不要 commit）。學校教育用繪本 MV 專案：只做有歌曲的 6 本書，畫面只用插畫（DepthFlow 2.5D、全畫面 cover、60fps），螢幕下方顯示歌詞。回覆用繁體中文、簡潔。
+
+**先讀**：`PROGRESS.md` 最上面「2026-11-28 現況」那節；再載入 skill `leabook-mv-pipeline`（`~/.claude/skills/leabook-mv-pipeline/`，含 references/s8-upscale.md、s9-unimplemented.md、troubleshooting.md）。Colab 細節在 `COLAB-DEPTHFLOW-NOTES.md`。記憶索引（MEMORY.md）會自動載入。
+
+**已決定的事（不要再問、不要重做）**
+- 授權不用糾結（內部、非營利教學）。預覽一律 480p，使用者確認後才做 1080p。
+- 歌詞字 1.5 倍、每行 ≤14 字；編碼 crf18＋bframes=0；每本片頭 3 秒／片尾 5 秒完整封面（book_cover），柔和淡出淡入。
+- Colab：只用 T4（`--gpu T4`）；session 名稱唯一；只停自己的 session；開機前 preflight；結束確認自己的 session 已停（目前餘額 515.70）；**安裝任何新東西前先問使用者**。
+- G1／G2（以及未來 G3）只有使用者說 OK 才能 approve，不得自行通過。
+- 放大：4x＝《如果》《我們的故事》《像魚一樣跳躍》《我想回去的地方不叫家》；2x blend＝《親愛的小楊桃》《蹦蹦跳跳的我》。`spandrel==0.4.2` 已固定。放大圖在 `_hires_stage/<book>/out/`（六本都已完成、S8 全 PASS）。
+
+**目前狀態**
+- 六本 480p 2.5D 都完成，在 `03-mv-out/<book>_480p.mp4`（內嵌封面縮圖）。
+- 《蹦蹦跳跳的我》c18 無 focus，使用者標「暫定」，人工審查通過才進 1080p；進 1080p 前先問審查完了沒。
+- 前半 pipeline（S1–S7）已有程式與驗證（`tools/pipeline/pipeline.py`）；S8 放大已實作並實測。**S9（1080p）完全未實作。**
+
+**你的任務**
+做 S9：先和使用者一起設計，再實作，用《我想回去的地方不叫家》當第一本。
+1. 設計（先問使用者確認，再動手）：放大圖如何接進 timeline（crop 座標乘倍率）、1080p 深度（`colab_depthflow_book.py --height 1080`）、`render_mv.py` 1080p 合成、新關卡 G3、成品 `03-mv-out/<book>_1080p.mp4`（含封面縮圖）。蹦蹦跳跳 hires 版用原版 timeline.json，與使用者核可的 480p（timeline_clean）不同，要先徵求同意。
+2. 實作用 subagent（程式、審查、測試分開），你負責和使用者釐清與整合，回報限簡短；寫進 skill 的 s9 並讓 `pipeline.py verify` 能檢查。
+3. 每一步做完用 SendUserFile 傳結果，**停下來等使用者決定**。Colab 用完確認自己的 session 已停、回報起訖 units。
+- 選做（要先問）：S8 小補強（webp 16383px 檢查、manifest-vs-in 比對、100–300 MB 下載測試）。

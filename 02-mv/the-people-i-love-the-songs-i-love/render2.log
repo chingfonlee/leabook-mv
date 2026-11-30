@@ -1,0 +1,30 @@
+   0.0s / 210.7s
+  10.0s / 210.7s
+  20.0s / 210.7s
+  30.0s / 210.7s
+  40.0s / 210.7s
+  50.0s / 210.7s
+  60.0s / 210.7s
+  70.0s / 210.7s
+  80.0s / 210.7s
+  90.0s / 210.7s
+ 100.0s / 210.7s
+ 110.0s / 210.7s
+ 120.0s / 210.7s
+ 130.0s / 210.7s
+ 140.0s / 210.7s
+ 150.0s / 210.7s
+ 160.0s / 210.7s
+ 170.0s / 210.7s
+ 180.0s / 210.7s
+ 190.0s / 210.7s
+ 200.0s / 210.7s
+ 210.0s / 210.7s
+done -> 02-mv\the-people-i-love-the-songs-i-love\preview\mv_cover_depth_gpu_480p_cover.mp4
+[vost#0:0/rawvideo @ 0000024ec328b6c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0000024ec3319b80] Error muxing a packet
+[out#0/rawvideo @ 0000024ec3319b80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0000024ec3319b80] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0000024ec3319b80] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0000024ec3319b80] Error closing file: Broken pipe

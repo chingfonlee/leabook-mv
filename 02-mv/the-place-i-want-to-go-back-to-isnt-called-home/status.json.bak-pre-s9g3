@@ -1,0 +1,58 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "verify the-place-i-want-to-go-back-to-isnt-called-home",
+      "timestamp": "2026-11-27T10:17:01"
+    },
+    "S2": {
+      "state": "done",
+      "command": "verify the-place-i-want-to-go-back-to-isnt-called-home",
+      "timestamp": "2026-11-27T10:17:01"
+    },
+    "S3": {
+      "state": "done",
+      "command": "verify the-place-i-want-to-go-back-to-isnt-called-home",
+      "timestamp": "2026-11-27T10:17:01"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve the-place-i-want-to-go-back-to-isnt-called-home G1 --user-approved",
+      "timestamp": "2026-11-27T10:16:34",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:34",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S5": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:38",
+      "depth_input_hash": "505841cf0aab25e6bf280fc3fc197133f74059de2a26a9279e8fa198da221018"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve the-place-i-want-to-go-back-to-isnt-called-home G2 --user-approved",
+      "timestamp": "2026-11-27T10:16:50",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:50",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S7": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:52"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    },
+    "S9": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    }
+  }
+}

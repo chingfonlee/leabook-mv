@@ -1,0 +1,17 @@
+26 clips to render at 480p, fps 60, ssaa 2.0: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+VM started: ['NVIDIA L4, 23034 MiB, 580.82.07']
+PUTDIR OK -> /content/book (27 files)
+PUTDIR OK -> /content/colab_setup (20 files)
+BG OK
+[report] total_sec=58
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 1.2 min
+BG OK
+rendered=26 skipped=0 total_sec=178
+ALL_DONE
+WAIT OK (ALL_DONE) after 3.4 min
+GETDIR OK /content/deliver/depth -> 02-mv\if-normals-story\depth_gpu480 sha256 aa957db97a5b8ba6899ec2fe058402db1aa16a23fa7cbd4cbed5105856de0360 files=26
+Active assignments: 0
+sessions: [colab] No active sessions found on server.
+units 520.83 -> 520.24 (used 0.59)
+BOOK_DEPTH_OK

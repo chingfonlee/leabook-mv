@@ -1,0 +1,47 @@
+book the-place-i-want-to-go-back-to-isnt-called-home | hires_dir C:\Users\user\claudecode\leabook-MV\_hires_stage\the-place-i-want-to-go-back-to-isnt-called-home\out (x4) | depth depthflow/large | stretch_max 3.0 | 1080p 60fps ssaa 2.0
+DEPTH_OK 42 maps in 111.4s (large)
+  shot_00 p02 breathing      658x1080 516f depth [854, 518] 18.4s
+  shot_01 p17 drift          1062x1080 546f depth [532, 518] 9.9s
+  shot_02 p11 push_in        1104x1080 456f depth [518, 532] 9.7s
+  shot_03 p03 drift          1104x1080 498f depth [518, 532] 10.4s
+  shot_04 p04 micro_orbit    1104x1080 330f depth [518, 532] 7.9s
+  shot_05 p05 diagonal_push  1104x1080 486f depth [518, 532] 9.7s
+  shot_06 p10 micro_orbit    1104x1080 306f depth [518, 532] 7.8s
+  shot_07 p09 push_in        1104x1080 282f depth [518, 532] 7.6s
+  shot_08 p07 tremble        1104x1080 336f depth [518, 532] 8.2s
+  shot_09 p06 depth_reveal   1104x1080 282f depth [518, 532] 7.4s
+  shot_10 p12 tremble        1104x1080 480f depth [518, 532] 10.3s
+  shot_11 p15 diagonal_push  1104x1080 516f depth [518, 532] 9.2s
+  shot_12 p17 drift          1062x1080 396f depth [532, 518] 8.4s
+  shot_13 p08 dolly_zoom     1104x1080 306f depth [518, 532] 8.0s
+  shot_14 p11 diagonal_push  1104x1080 408f depth [518, 532] 9.1s
+  shot_15 p13 drift          1104x1080 534f depth [518, 532] 10.1s
+  shot_16 p16 rise           1424x1080 498f depth [518, 686] 12.2s
+  shot_17 p04 focus_shift    1104x1080 504f depth [518, 532] 12.6s
+  shot_18 p05 sink           1104x1080 498f depth [518, 532] 10.0s
+  shot_19 p14 depth_reveal   1104x1080 504f depth [518, 532] 11.4s
+  shot_20 p03 focus_shift    1104x1080 528f depth [518, 532] 13.7s
+  shot_21 p07 rise           1104x1080 510f depth [518, 532] 10.3s
+  shot_22 p10 focus_shift    1104x1080 534f depth [518, 532] 13.7s
+  shot_23 p01b breathing      1716x1080 258f depth [518, 826] 10.0s
+  shot_24 p12 drift          1104x1080 444f depth [518, 532] 9.8s
+  shot_25 p09 tremble        1104x1080 474f depth [518, 532] 9.6s
+  shot_26 p06 drift          1104x1080 306f depth [518, 532] 7.6s
+  shot_27 p17 diagonal_push  1062x1080 408f depth [532, 518] 8.5s
+  shot_28 p16 rise           1424x1080 432f depth [518, 686] 11.3s
+  shot_29 p08 breathing      1104x1080 210f depth [518, 532] 6.8s
+  shot_30 p15 drift          1104x1080 498f depth [518, 532] 9.2s
+  shot_31 p03 diagonal_push  1104x1080 432f depth [518, 532] 9.5s
+  shot_32 p17 focus_shift    1062x1080 336f depth [532, 518] 9.7s
+  shot_33 p12 push_in        1104x1080 516f depth [518, 532] 10.7s
+  shot_34 p09 dolly_zoom     1104x1080 516f depth [518, 532] 9.8s
+  shot_35 p14 drift          1104x1080 492f depth [518, 532] 10.8s
+  shot_36 p16 diagonal_push  1424x1080 516f depth [518, 686] 12.5s
+  shot_37 p10 breathing      1104x1080 282f depth [518, 532] 7.5s
+  shot_38 p02 focus_shift    658x1080 552f depth [854, 518] 10.2s
+  shot_39 p07 drift          1104x1080 534f depth [518, 532] 10.7s
+  shot_40 p17 rise           1062x1080 636f depth [532, 518] 12.1s
+  shot_41 p01b pull_out       1716x1080 821f depth [518, 826] 22.0s
+depth 116.3s, total 664.7s -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_local1080_full42
+LOCAL_DEPTH_1080_OK 42 shots
+exit=0

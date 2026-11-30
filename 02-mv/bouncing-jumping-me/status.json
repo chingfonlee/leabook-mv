@@ -1,0 +1,67 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "backfill 2026-11-29: stage done earlier (480p final 03-mv-out/bouncing-jumping-me_480p.mp4); verify --stage S1 PASS",
+      "timestamp": "2026-11-29T10:19:33"
+    },
+    "S2": {
+      "state": "done",
+      "command": "backfill 2026-11-29: stage done earlier (480p final 03-mv-out/bouncing-jumping-me_480p.mp4); verify --stage S2 PASS",
+      "timestamp": "2026-11-29T10:19:34"
+    },
+    "S3": {
+      "state": "done",
+      "command": "backfill 2026-11-29: stage done earlier (480p final 03-mv-out/bouncing-jumping-me_480p.mp4); verify --stage S3 PASS (c18 focus missing = provisional, BOOK_EXCEPTIONS skip focus per user 2026-11-29)",
+      "timestamp": "2026-11-29T10:19:34"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve bouncing-jumping-me G1 --user-approved",
+      "timestamp": "2026-11-29T10:24:25",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-29T10:24:25",
+      "note": "使用者 2026-11-29 補登時說：G1 G2 都可以（draft_clean_flat_480p.mp4）"
+    },
+    "S5": {
+      "state": "done",
+      "command": "backfill 2026-11-29: 480p depth clips depth_clean480 (timeline_clean.json, log depth_clean_run.log BOOK_DEPTH_OK); verify --stage S5 PASS",
+      "timestamp": "2026-11-29T10:24:40",
+      "depth_input_hash": "40b7f4fe78886a066815aaf9fdf790a7922918be32ab156d47569746663db4c1"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve bouncing-jumping-me G2 --user-approved",
+      "timestamp": "2026-11-29T10:25:11",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-29T10:25:11",
+      "note": "使用者 2026-11-29 補登時說：G1 G2 都可以（mv_clean_depth_gpu_480p_cover.mp4）"
+    },
+    "S7": {
+      "state": "done",
+      "command": "backfill 2026-11-29: 03-mv-out/bouncing-jumping-me_480p.mp4 (from mv_clean_depth_gpu_480p_cover.mp4, streams identical); verify --stage S7 PASS",
+      "timestamp": "2026-11-29T10:25:23"
+    },
+    "S9": {
+      "state": "done",
+      "command": "timeline_hires.json from original timeline.json (user OK 2026-11-29; make_hires_timeline REFUSED list skipped in memory, tool not changed); python -X utf8 tools/local_depth_hires.py bouncing-jumping-me --fps 60 --ssaa 2.0 --outdir 02-mv/bouncing-jumping-me/depth_local1080; python -X utf8 tools/render_mv.py 02-mv/bouncing-jumping-me/timeline_hires.json --height 1080 --depth-dir 02-mv/bouncing-jumping-me/depth_local1080 --out 02-mv/bouncing-jumping-me/preview/mv_local_depth_1080p.mp4",
+      "timestamp": "2026-11-29T10:25:35"
+    },
+    "G3": {
+      "state": "done",
+      "command": "approve bouncing-jumping-me G3 --user-approved",
+      "timestamp": "2026-11-29T10:25:57",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-29T10:25:57",
+      "note": "使用者 2026-11-29 看過 1080p（preview/mv_local_depth_1080p.mp4，原版 timeline.json）後說：四本都可以；c18 暫定走例外表（使用者：加進例外表）"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    }
+  }
+}

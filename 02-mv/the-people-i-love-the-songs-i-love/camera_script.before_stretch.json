@@ -1,0 +1,1407 @@
+{
+ "_about": "tools/camera_planner.py output; edit 'camera' freely, render with camera_render_local.py or colab_depthflow_book.py --camera. Vocabulary: CAMERA-NARRATIVE.md",
+ "timeline": "02-mv/the-people-i-love-the-songs-i-love/timeline.json",
+ "seed": 7,
+ "bpm": 90.0,
+ "shots": [
+  {
+   "shot_id": "S000",
+   "index": 0,
+   "page_id": "p02",
+   "occurrence": 1,
+   "start": 0.0,
+   "duration": 8.1,
+   "section": "intro",
+   "narrative_role": "establish",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.183,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.071,
+   "target_energy": 0.19,
+   "score": 0.828,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.76,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "前奏／建立；情緒「平靜」"
+  },
+  {
+   "shot_id": "S001",
+   "index": 1,
+   "page_id": "p10",
+   "occurrence": 1,
+   "start": 6.5,
+   "duration": 7.7,
+   "section": "intro",
+   "narrative_role": "establish",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.19,
+   "score": 0.797,
+   "score_parts": {
+    "emotion": 0.73,
+    "energy": 0.87,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "前奏／建立；情緒「平靜」"
+  },
+  {
+   "shot_id": "S002",
+   "index": 2,
+   "page_id": "p05",
+   "occurrence": 1,
+   "start": 12.6,
+   "duration": 8.0,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "longing",
+   "lyrics": "回憶起了往事 就像玫瑰上帶著刺",
+   "camera": {
+    "move": "depth_reveal",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.177,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.265,
+   "target_energy": 0.31,
+   "score": 0.847,
+   "score_parts": {
+    "emotion": 0.75,
+    "energy": 0.91,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「思念」；歌詞關鍵：回憶"
+  },
+  {
+   "shot_id": "S003",
+   "index": 3,
+   "page_id": "p07",
+   "occurrence": 1,
+   "start": 19.0,
+   "duration": 7.6,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "說不完的故事 我該從何開始",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     -0.04
+    ],
+    "parallax": 0.171,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.233,
+   "target_energy": 0.3,
+   "score": 0.863,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.87,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」"
+  },
+  {
+   "shot_id": "S004",
+   "index": 4,
+   "page_id": "p03",
+   "occurrence": 1,
+   "start": 25.0,
+   "duration": 8.5,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "hope",
+   "lyrics": "承受著世界不同的輿論",
+   "camera": {
+    "move": "rise",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.2
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 106,
+     "brightness": 103
+    }
+   },
+   "energy": 0.305,
+   "target_energy": 0.35,
+   "score": 0.867,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.91,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「希望」；歌詞關鍵：世界"
+  },
+  {
+   "shot_id": "S005",
+   "index": 5,
+   "page_id": "p06",
+   "occurrence": 1,
+   "start": 31.9,
+   "duration": 7.7,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "lonely",
+   "lyrics": "沒人願意聽我解釋 我只能走向黑暗",
+   "camera": {
+    "move": "pull_out",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.06
+    ],
+    "parallax": 0.18,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.22,
+     "saturation": 80,
+     "brightness": 95
+    }
+   },
+   "energy": 0.258,
+   "target_energy": 0.29,
+   "score": 0.874,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.94,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「孤單」；歌詞關鍵：只能"
+  },
+  {
+   "shot_id": "S006",
+   "index": 6,
+   "page_id": "p14",
+   "occurrence": 1,
+   "start": 38.0,
+   "duration": 8.4,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "longing",
+   "lyrics": "不讓人看見我的孤單 回憶起了往事",
+   "camera": {
+    "move": "depth_reveal",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.207,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.414,
+   "target_energy": 0.62,
+   "score": 0.767,
+   "score_parts": {
+    "emotion": 0.75,
+    "energy": 0.6,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「思念」；歌詞關鍵：回憶"
+  },
+  {
+   "shot_id": "S007",
+   "index": 7,
+   "page_id": "p08",
+   "occurrence": 1,
+   "start": 44.8,
+   "duration": 9.0,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "longing",
+   "lyrics": "就像說著一篇故事 不再被回憶捉弄",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.1
+    ],
+    "parallax": 0.207,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.368,
+   "target_energy": 0.4,
+   "score": 0.877,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.94,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "橋段／轉折；情緒「思念」；歌詞關鍵：回憶"
+  },
+  {
+   "shot_id": "S008",
+   "index": 8,
+   "page_id": "p09",
+   "occurrence": 1,
+   "start": 52.2,
+   "duration": 8.7,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "sad",
+   "lyrics": "眼淚也不再失控 我努力走出黑暗",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.24
+    ],
+    "parallax": 0.213,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.371,
+   "target_energy": 0.41,
+   "score": 0.954,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.92,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "橋段／轉折；情緒「難過」；歌詞關鍵：眼淚；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S009",
+   "index": 9,
+   "page_id": "p13",
+   "occurrence": 1,
+   "start": 59.3,
+   "duration": 10.0,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "fear",
+   "lyrics": "不讓世界捆綁著我的不安 不再把逃避當成習慣",
+   "camera": {
+    "move": "tremble",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.26,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 90
+    }
+   },
+   "energy": 0.595,
+   "target_energy": 0.52,
+   "score": 0.813,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.84,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "橋段／轉折；情緒「不安」；歌詞關鍵：不安"
+  },
+  {
+   "shot_id": "S010",
+   "index": 10,
+   "page_id": "p17",
+   "occurrence": 1,
+   "start": 67.7,
+   "duration": 6.4,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.14
+    ],
+    "parallax": 0.183,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.071,
+   "target_energy": 0.15,
+   "score": 0.956,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.84,
+    "continuity": 0.8,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "間奏／留白；情緒「平靜」；大動作之後先讓畫面靜一下"
+  },
+  {
+   "shot_id": "S011",
+   "index": 11,
+   "page_id": "p15",
+   "occurrence": 1,
+   "start": 72.5,
+   "duration": 7.4,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "懂不懂我 不要從表面來說",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.85,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.255,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.64,
+   "target_energy": 0.78,
+   "score": 0.831,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.71,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」"
+  },
+  {
+   "shot_id": "S012",
+   "index": 12,
+   "page_id": "p12",
+   "occurrence": 1,
+   "start": 78.3,
+   "duration": 9.3,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "你們看見的我 也只是那渺小的軟弱",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.255,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.443,
+   "target_energy": 0.78,
+   "score": 0.795,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.32,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S013",
+   "index": 13,
+   "page_id": "p04",
+   "occurrence": 1,
+   "start": 86.0,
+   "duration": 8.6,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "lonely",
+   "lyrics": "我說這世界上誰會沒有過錯",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.195,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.22,
+     "saturation": 80,
+     "brightness": 95
+    }
+   },
+   "energy": 0.361,
+   "target_energy": 0.57,
+   "score": 0.812,
+   "score_parts": {
+    "emotion": 0.58,
+    "energy": 0.57,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「孤單」；歌詞關鍵：沒有；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S014",
+   "index": 14,
+   "page_id": "p16",
+   "occurrence": 1,
+   "start": 93.0,
+   "duration": 7.1,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "我說把壞的故事",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.85,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.255,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.64,
+   "target_energy": 0.78,
+   "score": 0.907,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.71,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S015",
+   "index": 15,
+   "page_id": "p01b",
+   "occurrence": 1,
+   "start": 98.5,
+   "duration": 5.1,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "longing",
+   "lyrics": "留在回憶裡 沈沒",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.06
+    ],
+    "parallax": 0.207,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.368,
+   "target_energy": 0.62,
+   "score": 0.844,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.5,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「思念」；歌詞關鍵：回憶；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S016",
+   "index": 16,
+   "page_id": "p02",
+   "occurrence": 2,
+   "start": 102.0,
+   "duration": 7.6,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.15,
+   "score": 0.837,
+   "score_parts": {
+    "emotion": 0.85,
+    "energy": 0.79,
+    "continuity": 0.7,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "間奏／留白；情緒「平靜」；第二次出現：換個角度看見新細節；進入新段落，方向重新建立"
+  },
+  {
+   "shot_id": "S017",
+   "index": 17,
+   "page_id": "p07",
+   "occurrence": 2,
+   "start": 108.0,
+   "duration": 6.8,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     -0.04
+    ],
+    "parallax": 0.168,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.058,
+   "target_energy": 0.15,
+   "score": 0.889,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "間奏／留白；情緒「平靜」；第二次出現：換個角度看見新細節"
+  },
+  {
+   "shot_id": "S018",
+   "index": 18,
+   "page_id": "p09",
+   "occurrence": 2,
+   "start": 113.2,
+   "duration": 7.5,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "longing",
+   "lyrics": "故事很短 卻不甘平凡",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.24
+    ],
+    "parallax": 0.207,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.368,
+   "target_energy": 0.4,
+   "score": 0.878,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.94,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "橋段／轉折；情緒「思念」；第二次出現：換個角度看見新細節"
+  },
+  {
+   "shot_id": "S019",
+   "index": 19,
+   "page_id": "p05",
+   "occurrence": 2,
+   "start": 119.1,
+   "duration": 8.0,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "lonely",
+   "lyrics": "故事很短 卻沒有遺憾",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.18,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.22,
+     "saturation": 80,
+     "brightness": 95
+    }
+   },
+   "energy": 0.295,
+   "target_energy": 0.37,
+   "score": 0.869,
+   "score_parts": {
+    "emotion": 0.58,
+    "energy": 0.85,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "橋段／轉折；情緒「孤單」；歌詞關鍵：沒有；第二次出現：換個角度看見新細節；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S020",
+   "index": 20,
+   "page_id": "p08",
+   "occurrence": 2,
+   "start": 125.5,
+   "duration": 8.1,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "longing",
+   "lyrics": "經歷過的那些失敗 也變成期盼",
+   "camera": {
+    "move": "depth_reveal",
+    "intensity": 0.6,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.1
+    ],
+    "parallax": 0.192,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.338,
+   "target_energy": 0.4,
+   "score": 0.886,
+   "score_parts": {
+    "emotion": 0.9,
+    "energy": 0.88,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "橋段／轉折；情緒「思念」；第二次出現：換個角度看見新細節"
+  },
+  {
+   "shot_id": "S021",
+   "index": 21,
+   "page_id": "p17",
+   "occurrence": 2,
+   "start": 132.0,
+   "duration": 6.3,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.14
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.15,
+   "score": 0.821,
+   "score_parts": {
+    "emotion": 0.85,
+    "energy": 0.79,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "間奏／留白；情緒「平靜」；第二次出現：換個角度看見新細節"
+  },
+  {
+   "shot_id": "S022",
+   "index": 22,
+   "page_id": "p14",
+   "occurrence": 2,
+   "start": 136.7,
+   "duration": 7.4,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "懂不懂我 不要從表面來說",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.85,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.255,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.64,
+   "target_energy": 0.78,
+   "score": 0.852,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.71,
+    "continuity": 0.7,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；第二次出現：換個角度看見新細節；進入新段落，方向重新建立"
+  },
+  {
+   "shot_id": "S023",
+   "index": 23,
+   "page_id": "p13",
+   "occurrence": 2,
+   "start": 142.5,
+   "duration": 7.6,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "你們看見的我 也只是那渺小的軟弱",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.85,
+    "dir": [
+     1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.255,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.542,
+   "target_energy": 0.78,
+   "score": 0.832,
+   "score_parts": {
+    "emotion": 0.82,
+    "energy": 0.52,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；第二次出現：換個角度看見新細節；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S024",
+   "index": 24,
+   "page_id": "p12",
+   "occurrence": 2,
+   "start": 148.5,
+   "duration": 8.1,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "lonely",
+   "lyrics": "也只是那渺小的軟弱 我說這世界上誰會沒有過錯",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.85,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.195,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.22,
+     "saturation": 80,
+     "brightness": 95
+    }
+   },
+   "energy": 0.587,
+   "target_energy": 0.57,
+   "score": 0.721,
+   "score_parts": {
+    "emotion": 0.2,
+    "energy": 0.97,
+    "continuity": 0.95,
+    "variety": 0.8,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「孤單」；歌詞關鍵：沒有；第二次出現：換個角度看見新細節；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S025",
+   "index": 25,
+   "page_id": "p06",
+   "occurrence": 2,
+   "start": 155.0,
+   "duration": 5.2,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "lonely",
+   "lyrics": "我說這世界上誰會沒有過錯",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.06
+    ],
+    "parallax": 0.195,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.22,
+     "saturation": 80,
+     "brightness": 95
+    }
+   },
+   "energy": 0.361,
+   "target_energy": 0.57,
+   "score": 0.803,
+   "score_parts": {
+    "emotion": 0.58,
+    "energy": 0.57,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「孤單」；歌詞關鍵：沒有；第二次出現：換個角度看見新細節；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S026",
+   "index": 26,
+   "page_id": "p15",
+   "occurrence": 2,
+   "start": 158.6,
+   "duration": 7.0,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "longing",
+   "lyrics": "我說把壞的故事 留在回憶裡 沈沒",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.207,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.368,
+   "target_energy": 0.62,
+   "score": 0.886,
+   "score_parts": {
+    "emotion": 0.97,
+    "energy": 0.5,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「思念」；歌詞關鍵：回憶；第二次出現：換個角度看見新細節；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S027",
+   "index": 27,
+   "page_id": "p04",
+   "occurrence": 2,
+   "start": 164.0,
+   "duration": 5.6,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "longing",
+   "lyrics": "留在回憶裡 沈沒",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.85,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.207,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.598,
+   "target_energy": 0.62,
+   "score": 0.728,
+   "score_parts": {
+    "emotion": 0.2,
+    "energy": 0.96,
+    "continuity": 0.95,
+    "variety": 0.88,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「思念」；歌詞關鍵：回憶；第二次出現：換個角度看見新細節；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S028",
+   "index": 28,
+   "page_id": "p03",
+   "occurrence": 2,
+   "start": 168.0,
+   "duration": 6.6,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.2
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.15,
+   "score": 0.898,
+   "score_parts": {
+    "emotion": 0.85,
+    "energy": 0.79,
+    "continuity": 0.9,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "間奏／留白；情緒「平靜」；第二次出現：換個角度看見新細節；進入新段落，方向重新建立；大動作之後先讓畫面靜一下"
+  },
+  {
+   "shot_id": "S029",
+   "index": 29,
+   "page_id": "p16",
+   "occurrence": 2,
+   "start": 173.0,
+   "duration": 6.4,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.183,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.071,
+   "target_energy": 0.15,
+   "score": 0.907,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.84,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "間奏／留白；情緒「平靜」；第二次出現：換個角度看見新細節"
+  },
+  {
+   "shot_id": "S030",
+   "index": 30,
+   "page_id": "p01b",
+   "occurrence": 2,
+   "start": 177.8,
+   "duration": 9.5,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "我說把好的故事 留在這裡陪伴生活",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.35,
+    "dir": [
+     -1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.06
+    ],
+    "parallax": 0.171,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.321,
+   "target_energy": 0.3,
+   "score": 0.857,
+   "score_parts": {
+    "emotion": 0.87,
+    "energy": 0.95,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：陪、陪伴；第二次出現：換個角度看見新細節"
+  },
+  {
+   "shot_id": "S031",
+   "index": 31,
+   "page_id": "p02",
+   "occurrence": 3,
+   "start": 185.7,
+   "duration": 8.9,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "joy",
+   "lyrics": "你說我找回了快樂",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.35,
+    "dir": [
+     -0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.225,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.411,
+   "target_energy": 0.39,
+   "score": 0.984,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.96,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「歡快」；歌詞關鍵：快樂；第三次出現：強調這一頁；延續上一鏡的移動方向"
+  },
+  {
+   "shot_id": "S032",
+   "index": 32,
+   "page_id": "p17",
+   "occurrence": 3,
+   "start": 193.0,
+   "duration": 8.6,
+   "section": "outro",
+   "narrative_role": "resolve",
+   "emotion": "resolve",
+   "lyrics": "",
+   "camera": {
+    "move": "pull_out",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.14
+    ],
+    "parallax": 0.153,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.12
+    }
+   },
+   "energy": 0.198,
+   "target_energy": 0.11,
+   "score": 0.901,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.83,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "尾聲／收束；情緒「收束」；第三次出現：強調這一頁"
+  },
+  {
+   "shot_id": "S033",
+   "index": 33,
+   "page_id": "p10",
+   "occurrence": 2,
+   "start": 200.0,
+   "duration": 12.32,
+   "section": "outro",
+   "narrative_role": "resolve",
+   "emotion": "resolve",
+   "lyrics": "",
+   "camera": {
+    "move": "hold",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.183,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.12
+    }
+   },
+   "energy": 0.018,
+   "target_energy": 0.11,
+   "score": 0.825,
+   "score_parts": {
+    "emotion": 0.78,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "尾聲／收束；情緒「收束」；第二次出現：換個角度看見新細節"
+  }
+ ]
+}

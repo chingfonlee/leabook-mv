@@ -1,0 +1,56 @@
+book the-place-i-want-to-go-back-to-isnt-called-home | hires_dir C:\Users\user\claudecode\leabook-MV\_hires_stage\the-place-i-want-to-go-back-to-isnt-called-home\out (x4) | depth depthflow/large | stretch_max 3.0 | 1080p 60fps ssaa 2.0
+[21:26:26 + 0.0min] [1/3] preparing 42 images (1080p) from the upscaled pages
+[21:26:37 + 0.2min]       images 10/42
+[21:26:49 + 0.4min]       images 20/42
+[21:27:00 + 0.6min]       images 30/42
+[21:27:10 + 0.7min]       images 40/42
+[21:27:12 + 0.8min]       images 42/42
+[21:27:12 + 0.8min] [2/3] depth maps for 42 shots, large model loaded once (no output until done; ~2-3 min for 42 shots incl. ~25 s warm-up)
+DEPTH_OK 42 maps in 6.4s (large)
+[21:27:20 + 0.9min]       depth done in 8s
+[21:27:20 + 0.9min] [3/3] rendering 42 clips at 60fps ssaa 2.0
+[21:27:29 + 1.1min]   [1/42] shot_00 p02 breathing      658x1080 516f depth [854, 518] 8.0s  (eta ~37.7 min)
+[21:27:40 + 1.2min]   [2/42] shot_01 p17 drift          1062x1080 546f depth [532, 518] 10.1s  (eta ~22.2 min)
+[21:27:53 + 1.4min]   [3/42] shot_02 p11 push_in        1104x1080 456f depth [518, 532] 10.6s  (eta ~17.1 min)
+[21:28:04 + 1.6min]   [4/42] shot_03 p03 drift          1104x1080 498f depth [518, 532] 10.4s  (eta ~14.4 min)
+[21:28:14 + 1.8min]   [5/42] shot_04 p04 micro_orbit    1104x1080 330f depth [518, 532] 8.6s  (eta ~12.4 min)
+[21:28:26 + 2.0min]   [6/42] shot_05 p05 diagonal_push  1104x1080 486f depth [518, 532] 10.4s  (eta ~11.3 min)
+[21:28:36 + 2.2min]   [7/42] shot_06 p10 micro_orbit    1104x1080 306f depth [518, 532] 8.1s  (eta ~10.2 min)
+[21:28:44 + 2.3min]   [8/42] shot_07 p09 push_in        1104x1080 282f depth [518, 532] 7.2s  (eta ~9.2 min)
+[21:28:53 + 2.5min]   [9/42] shot_08 p07 tremble        1104x1080 336f depth [518, 532] 8.1s  (eta ~8.5 min)
+[21:29:01 + 2.6min]   [10/42] shot_09 p06 depth_reveal   1104x1080 282f depth [518, 532] 7.3s  (eta ~7.9 min)
+[21:29:13 + 2.8min]   [11/42] shot_10 p12 tremble        1104x1080 480f depth [518, 532] 10.2s  (eta ~7.5 min)
+[21:29:25 + 3.0min]   [12/42] shot_11 p15 diagonal_push  1104x1080 516f depth [518, 532] 9.3s  (eta ~7.1 min)
+[21:29:34 + 3.1min]   [13/42] shot_12 p17 drift          1062x1080 396f depth [532, 518] 8.2s  (eta ~6.7 min)
+[21:29:43 + 3.3min]   [14/42] shot_13 p08 dolly_zoom     1104x1080 306f depth [518, 532] 8.0s  (eta ~6.3 min)
+[21:29:53 + 3.5min]   [15/42] shot_14 p11 diagonal_push  1104x1080 408f depth [518, 532] 9.0s  (eta ~6.0 min)
+[21:30:05 + 3.7min]   [16/42] shot_15 p13 drift          1104x1080 534f depth [518, 532] 10.1s  (eta ~5.7 min)
+[21:30:19 + 3.9min]   [17/42] shot_16 p16 rise           1424x1080 498f depth [518, 686] 12.1s  (eta ~5.5 min)
+[21:30:34 + 4.1min]   [18/42] shot_17 p04 focus_shift    1104x1080 504f depth [518, 532] 12.8s  (eta ~5.3 min)
+[21:30:47 + 4.3min]   [19/42] shot_18 p05 sink           1104x1080 498f depth [518, 532] 10.9s  (eta ~5.1 min)
+[21:31:00 + 4.6min]   [20/42] shot_19 p14 depth_reveal   1104x1080 504f depth [518, 532] 11.8s  (eta ~4.9 min)
+[21:31:17 + 4.9min]   [21/42] shot_20 p03 focus_shift    1104x1080 528f depth [518, 532] 14.4s  (eta ~4.7 min)
+[21:31:30 + 5.1min]   [22/42] shot_21 p07 rise           1104x1080 510f depth [518, 532] 11.6s  (eta ~4.5 min)
+[21:31:48 + 5.4min]   [23/42] shot_22 p10 focus_shift    1104x1080 534f depth [518, 532] 15.5s  (eta ~4.3 min)
+[21:32:00 + 5.6min]   [24/42] shot_23 p01b breathing      1716x1080 258f depth [518, 826] 11.1s  (eta ~4.1 min)
+[21:32:13 + 5.8min]   [25/42] shot_24 p12 drift          1104x1080 444f depth [518, 532] 11.3s  (eta ~3.8 min)
+[21:32:28 + 6.0min]   [26/42] shot_25 p09 tremble        1104x1080 474f depth [518, 532] 12.3s  (eta ~3.6 min)
+[21:32:38 + 6.2min]   [27/42] shot_26 p06 drift          1104x1080 306f depth [518, 532] 9.1s  (eta ~3.4 min)
+[21:32:50 + 6.4min]   [28/42] shot_27 p17 diagonal_push  1062x1080 408f depth [532, 518] 10.8s  (eta ~3.1 min)
+[21:33:05 + 6.7min]   [29/42] shot_28 p16 rise           1424x1080 432f depth [518, 686] 12.5s  (eta ~2.9 min)
+[21:33:13 + 6.8min]   [30/42] shot_29 p08 breathing      1104x1080 210f depth [518, 532] 7.8s  (eta ~2.7 min)
+[21:33:26 + 7.0min]   [31/42] shot_30 p15 drift          1104x1080 498f depth [518, 532] 10.4s  (eta ~2.4 min)
+[21:33:37 + 7.2min]   [32/42] shot_31 p03 diagonal_push  1104x1080 432f depth [518, 532] 10.2s  (eta ~2.2 min)
+[21:33:49 + 7.4min]   [33/42] shot_32 p17 focus_shift    1062x1080 336f depth [532, 518] 10.4s  (eta ~2.0 min)
+[21:34:03 + 7.6min]   [34/42] shot_33 p12 push_in        1104x1080 516f depth [518, 532] 11.5s  (eta ~1.8 min)
+[21:34:15 + 7.8min]   [35/42] shot_34 p09 dolly_zoom     1104x1080 516f depth [518, 532] 10.7s  (eta ~1.5 min)
+[21:34:28 + 8.0min]   [36/42] shot_35 p14 drift          1104x1080 492f depth [518, 532] 11.7s  (eta ~1.3 min)
+[21:34:43 + 8.3min]   [37/42] shot_36 p16 diagonal_push  1424x1080 516f depth [518, 686] 13.0s  (eta ~1.1 min)
+[21:34:51 + 8.4min]   [38/42] shot_37 p10 breathing      1104x1080 282f depth [518, 532] 7.7s  (eta ~0.9 min)
+[21:35:03 + 8.6min]   [39/42] shot_38 p02 focus_shift    658x1080 552f depth [854, 518] 10.2s  (eta ~0.7 min)
+[21:35:14 + 8.8min]   [40/42] shot_39 p07 drift          1104x1080 534f depth [518, 532] 10.4s  (eta ~0.4 min)
+[21:35:26 + 9.0min]   [41/42] shot_40 p17 rise           1062x1080 636f depth [532, 518] 10.8s  (eta ~0.2 min)
+[21:35:51 + 9.4min]   [42/42] shot_41 p01b pull_out       1716x1080 821f depth [518, 826] 21.8s  (eta ~0.0 min)
+depth 7.9s, total 565.0s -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_local1080_full42b
+LOCAL_DEPTH_1080_OK 42 shots
+EXIT=0

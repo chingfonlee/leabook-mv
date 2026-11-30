@@ -1,0 +1,65 @@
+2026-11-25 14:21:22 [wdtest-fake pid=23652] start max_min=1.0 idle_min=1.0 interval=5.0
+2026-11-25 14:21:30 [wdtest-fake pid=23652] session gone — exiting
+2026-11-25 14:25:27 [wdt1 pid=5800] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 14:33:10 [wdt1 pid=31208] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 14:35:12 [wdt1 pid=31208] session gone — exiting
+2026-11-25 14:44:41 [wdt2 pid=16716] start max_min=6.0 idle_min=2.0 interval=30.0
+2026-11-25 14:47:48 [wdt2 pid=16716] SHUTDOWN: idle 2.0 min (PROBE util=0 apps=0 jobs=0)
+2026-11-25 14:47:54 [wdt2 pid=16716] salvage: nothing to download
+2026-11-25 14:48:06 [wdt2 pid=16716] colab stop #1: "[colab] Stopping session 'wdt2'...\n[colab] Session terminated."
+2026-11-25 14:48:23 [wdt2 pid=16716] confirmed gone in `colab sessions`
+2026-11-25 14:48:43 [wdtest-kill pid=33868] start max_min=60.0 idle_min=60.0 interval=600.0
+2026-11-25 15:00:04 [inst pid=7496] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 17:37:51 [cmp pid=15608] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 20:24:53 [eg pid=19904] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 20:38:18 [eg pid=10824] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 21:03:55 [book pid=23740] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 21:33:46 [book pid=23772] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 21:57:13 [book pid=23772] SHUTDOWN: idle 15.0 min (PROBE util=0 apps=0 jobs=0)
+2026-11-25 22:05:16 [book pid=32900] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-25 22:19:52 [book pid=32900] probe failed (1): LOCAL_TIMEOUT
+2026-11-25 23:29:44 [book pid=34948] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-25 23:35:42 [book pid=9752] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-25 23:51:12 [book pid=25704] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-26 00:00:26 [book pid=27312] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-26 00:04:30 [book pid=27312] probe failed (1): LOCAL_TIMEOUT
+2026-11-26 00:11:13 [book pid=27312] SHUTDOWN: idle 4.0 min (PROBE util=0 apps=0 jobs=0)
+2026-11-26 00:11:16 [book pid=27312] salvage: nothing to download
+2026-11-26 00:11:22 [book pid=27312] colab stop #1: "[colab] Stopping session 'book'...\n[colab] Session terminated."
+2026-11-26 00:11:36 [book pid=27312] confirmed gone in `colab sessions`
+2026-11-26 06:53:54 [book pid=38868] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-26 07:03:04 [dbg pid=3040] start max_min=35.0 idle_min=6.0 interval=120.0
+2026-11-26 07:11:55 [book pid=31564] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-26 08:57:59 [book pid=34048] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-26 17:01:07 [book pid=14428] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-26 22:50:17 [book pid=20528] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-27 00:41:31 [book pid=4668] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-27 00:55:28 [book pid=31952] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-27 08:40:57 [book pid=512] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-27 08:45:31 [book2 pid=38976] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-27 15:48:30 [rs1 pid=20316] start max_min=30.0 idle_min=6.0 interval=120.0
+2026-11-27 16:06:04 [rs3 pid=23792] start max_min=25.0 idle_min=6.0 interval=120.0
+2026-11-27 16:13:14 [rs4 pid=35708] start max_min=25.0 idle_min=6.0 interval=120.0
+2026-11-27 16:28:07 [rs5 pid=19724] start max_min=25.0 idle_min=6.0 interval=120.0
+2026-11-27 16:32:12 [rs6 pid=7116] start max_min=25.0 idle_min=6.0 interval=120.0
+2026-11-27 16:53:50 [rs8 pid=14040] start max_min=25.0 idle_min=6.0 interval=120.0
+2026-11-27 17:02:11 [rs9 pid=37748] start max_min=65.0 idle_min=10.0 interval=120.0
+2026-11-27 17:05:03 [rs9 pid=37748] probe failed (1): ─────────────────────────────────────────┘
+ReadTimeout: 
+HTTPSConnectionPool(host='8080-gpu-t4-s-ass1c2-3fe72tol67i00-c.asia-southeast1.
+prod.r.colab.dev', port=443): Read timed out. (read timeout=10)
+2026-11-27 17:11:23 [rs9 pid=37748] probe failed (1): LOCAL_TIMEOUT
+2026-11-27 17:20:09 [rs9 pid=37748] probe failed (1): LOCAL_TIMEOUT
+2026-11-27 17:37:37 [rs10 pid=25804] start max_min=45.0 idle_min=10.0 interval=120.0
+2026-11-27 18:02:00 [uptest-a pid=3584] start max_min=21.0 idle_min=20.0 interval=120.0
+2026-11-27 18:08:04 [uptest-b pid=2496] start max_min=21.0 idle_min=20.0 interval=120.0
+2026-11-27 18:16:19 [uptest-c pid=2192] start max_min=22.0 idle_min=20.0 interval=120.0
+2026-11-27 18:18:18 [uptest-c pid=868] start max_min=20.0 idle_min=20.0 interval=60.0
+2026-11-28 00:22:10 [pinver pid=28220] start max_min=180.0 idle_min=15.0 interval=120.0
+2026-11-28 10:51:19 [s9t4-1128a pid=38812] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-28 10:59:44 [s9l4-1128b pid=28832] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-28 11:29:50 [rescue-dr1128a pid=13752] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-28 11:37:36 [rescue-dr1128b pid=42044] start max_min=50.0 idle_min=4.0 interval=120.0
+2026-11-28 11:40:54 [rescue-dr1128b pid=37464] start max_min=12.0 idle_min=12.0 interval=60.0
+2026-11-28 12:05:13 [x pid=16764] salvage: nothing to download
+2026-11-29 09:23:51 [s8cover-ifn-1129a pid=29728] start max_min=21.0 idle_min=20.0 interval=120.0

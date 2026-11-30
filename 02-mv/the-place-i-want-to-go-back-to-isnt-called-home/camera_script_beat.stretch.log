@@ -1,0 +1,46 @@
+profile: 墨線水彩、高反差、景深大、人群多  depth depthflow/large  max 3.0%
+DEPTH_OK 0 maps in 0.0s (large)
+OK  S000 p02   breathing     stretch  0.34%
+OK  S001 p17   drift         stretch  0.19%
+OK  S002 p11   push_in       stretch  2.63%
+OK  S003 p03   breathing     stretch  2.74%
+OK  S004 p04   drift         stretch  1.43%
+FIX S005 p05   rise          stretch  3.87% ->  2.69%  intensity 0.6->0.45 parallax 0.234->0.199
+OK  S006 p10   diagonal_push stretch  2.63%
+OK  S007 p09   micro_orbit   stretch  0.67%
+OK  S008 p07   tremble       stretch  0.88%
+OK  S009 p06   depth_reveal  stretch  1.10%
+OK  S010 p12   tremble       stretch  0.44%
+OK  S011 p15   diagonal_push stretch  0.36%
+OK  S012 p17   drift         stretch  1.22%
+OK  S013 p08   tremble       stretch  0.63%
+FIX S014 p11   diagonal_push stretch  4.74% ->  2.52%  intensity 0.6->0.338 parallax 0.24->0.173
+OK  S015 p13   drift         stretch  2.19%
+FIX S016 p16   rise          stretch  6.66% ->  2.53%  intensity 0.85->0.268 parallax 0.231->0.121
+OK  S017 p04   focus_shift   stretch  1.87%
+FIX S018 p05   sink          stretch  3.85% ->  2.68%  intensity 0.85->0.637 parallax 0.213->0.181
+FIX S019 p14   focus_shift   stretch  4.40% ->  2.27%  intensity 0.85->0.478 parallax 0.207->0.15
+FIX S020 p03   depth_reveal  stretch  5.66% ->  2.41%  intensity 0.85->0.358 parallax 0.207->0.128
+OK  S021 p07   rise          stretch  2.55%
+OK  S022 p10   focus_shift   stretch  2.78%
+OK  S023 p01b  breathing     stretch  2.40%
+OK  S024 p12   drift         stretch  1.10%
+OK  S025 p09   dolly_zoom    stretch  0.63%
+OK  S026 p06   drift         stretch  1.09%
+FIX S027 p17   diagonal_push stretch  4.24% ->  2.17%  intensity 0.85->0.637 parallax 0.255->0.217
+FIX S028 p16   rise          stretch  6.66% ->  2.53%  intensity 0.85->0.268 parallax 0.231->0.121
+OK  S029 p08   breathing     stretch  0.19%
+OK  S030 p15   drift         stretch  1.26%
+FIX S031 p03   diagonal_push stretch  8.72% ->  2.12%  intensity 0.6->0.191 parallax 0.234->0.122
+OK  S032 p17   focus_shift   stretch  0.46%
+OK  S033 p12   push_in       stretch  0.66%
+OK  S034 p09   tremble       stretch  1.02%
+OK  S035 p14   drift         stretch  2.45%
+FIX S036 p16   diagonal_push stretch  7.19% ->  2.95%  intensity 0.6->0.191 parallax 0.216->0.113
+OK  S037 p10   breathing     stretch  1.45%
+OK  S038 p02   focus_shift   stretch  0.53%
+OK  S039 p07   drift         stretch  0.51%
+OK  S040 p17   rise          stretch  0.81%
+OK  S041 p01b  pull_out      stretch  1.91%
+10/42 shots turned down (limit 2.0, max 3.0% stretched pixels in the worst frame)
+updated 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\camera_script_beat.json (backup camera_script_beat.before_stretch.json)

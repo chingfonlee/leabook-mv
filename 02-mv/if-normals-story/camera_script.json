@@ -1,0 +1,1429 @@
+{
+ "_about": "tools/camera_planner.py output; edit 'camera' freely, render with camera_render_local.py or colab_depthflow_book.py --camera. Vocabulary: CAMERA-NARRATIVE.md",
+ "timeline": "02-mv/if-normals-story/timeline.json",
+ "seed": 7,
+ "bpm": 90.0,
+ "shots": [
+  {
+   "shot_id": "S000",
+   "index": 0,
+   "page_id": "p01",
+   "occurrence": 1,
+   "start": 0.0,
+   "duration": 12.6,
+   "section": "intro",
+   "narrative_role": "establish",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.168,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.058,
+   "target_energy": 0.19,
+   "score": 0.803,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.74,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "前奏／建立；情緒「平靜」",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.168,
+      "green_pct": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S001",
+   "index": 1,
+   "page_id": "p02",
+   "occurrence": 1,
+   "start": 11.0,
+   "duration": 7.0,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "如果　時間倒轉 人生可以重來",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.45,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.15,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.64,
+   "target_energy": 0.78,
+   "score": 0.836,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.71,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；破圖檢查：拉伸 4.2%→2.0%，橫移仍破圖（細網／欄杆類），改用 push_in",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 4.22
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.217,
+      "green_pct": 3.31
+     },
+     {
+      "intensity": 0.478,
+      "parallax": 0.184,
+      "green_pct": 2.6
+     },
+     {
+      "intensity": 0.358,
+      "parallax": 0.156,
+      "green_pct": 2.04
+     },
+     {
+      "intensity": 0.268,
+      "parallax": 0.133,
+      "green_pct": 1.67
+     },
+     {
+      "move": "push_in",
+      "intensity": 0.45,
+      "parallax": 0.15,
+      "green_pct": 1.96,
+      "accepted": "thin-structure fallback"
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S002",
+   "index": 2,
+   "page_id": "p06",
+   "occurrence": 1,
+   "start": 16.4,
+   "duration": 7.6,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "calm",
+   "lyrics": "家一直還在 我想要爸媽溫暖的　關懷",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.34,
+   "score": 0.825,
+   "score_parts": {
+    "emotion": 0.58,
+    "energy": 0.83,
+    "continuity": 0.9,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "橋段／轉折；情緒「平靜」；歌詞關鍵：家；進入新段落，方向重新建立；大動作之後先讓畫面靜一下",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.13
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S003",
+   "index": 3,
+   "page_id": "p03",
+   "occurrence": 1,
+   "start": 22.4,
+   "duration": 7.4,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "如果　時間倒轉 人生可以重來",
+   "camera": {
+    "move": "heartbeat",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.255,
+    "easing": "linear",
+    "fx": {
+     "saturation": 110
+    },
+    "bpm": 90.0
+   },
+   "energy": 0.788,
+   "target_energy": 0.78,
+   "score": 0.827,
+   "score_parts": {
+    "emotion": 0.73,
+    "energy": 0.99,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「歡快」",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 0.05
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S004",
+   "index": 4,
+   "page_id": "p08",
+   "occurrence": 1,
+   "start": 28.2,
+   "duration": 8.9,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "tender",
+   "lyrics": "親愛的他（她） 摸著我　擁抱我　入懷",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.186,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.298,
+   "target_energy": 0.38,
+   "score": 0.877,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.83,
+    "continuity": 0.8,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "橋段／轉折；情緒「溫柔」；歌詞關鍵：抱、擁抱、摸、親、愛；大動作之後先讓畫面靜一下",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.186,
+      "green_pct": 0.07
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S005",
+   "index": 5,
+   "page_id": "p05",
+   "occurrence": 1,
+   "start": 35.5,
+   "duration": 8.1,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "joy",
+   "lyrics": "笑聲淚水感慨 一直存在",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.478,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.184,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.443,
+   "target_energy": 0.5,
+   "score": 0.802,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.88,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "橋段／轉折；情緒「歡快」；歌詞關鍵：笑；破圖檢查：拉伸 3.9%→1.1%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 3.93
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.217,
+      "green_pct": 2.19
+     },
+     {
+      "intensity": 0.478,
+      "parallax": 0.184,
+      "green_pct": 1.07
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S006",
+   "index": 6,
+   "page_id": "p04",
+   "occurrence": 1,
+   "start": 42.0,
+   "duration": 6.8,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "監牢煎熬　時間真是難耐",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.478,
+    "dir": [
+     -0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.184,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.64,
+   "target_energy": 0.78,
+   "score": 0.854,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.71,
+    "continuity": 0.7,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；進入新段落，方向重新建立；破圖檢查：拉伸 2.7%→0.8%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 2.74
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.217,
+      "green_pct": 1.38
+     },
+     {
+      "intensity": 0.478,
+      "parallax": 0.184,
+      "green_pct": 0.77
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S007",
+   "index": 7,
+   "page_id": "p07",
+   "occurrence": 1,
+   "start": 47.2,
+   "duration": 8.6,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "calm",
+   "lyrics": "自由青春　慢了半拍",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.183,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.399,
+   "target_energy": 0.53,
+   "score": 0.746,
+   "score_parts": {
+    "emotion": 0.58,
+    "energy": 0.73,
+    "continuity": 0.95,
+    "variety": 0.68,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「平靜」；歌詞關鍵：慢；延續上一鏡的移動方向",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.183,
+      "green_pct": 0.82
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S008",
+   "index": 8,
+   "page_id": "p09",
+   "occurrence": 1,
+   "start": 54.2,
+   "duration": 8.0,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "tender",
+   "lyrics": "我的愛　散了卻還在 等著再回來",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.85,
+    "dir": [
+     -1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.501,
+   "target_energy": 0.59,
+   "score": 0.826,
+   "score_parts": {
+    "emotion": 0.87,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「溫柔」；歌詞關鍵：愛",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 0.39
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S009",
+   "index": 9,
+   "page_id": "p10",
+   "occurrence": 1,
+   "start": 60.6,
+   "duration": 10.7,
+   "section": "build",
+   "narrative_role": "build",
+   "emotion": "tender",
+   "lyrics": "如果 人生可以重來",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.365,
+   "target_energy": 0.42,
+   "score": 0.899,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.88,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "導歌／累積；情緒「溫柔」",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 0.04
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S010",
+   "index": 10,
+   "page_id": "p14",
+   "occurrence": 1,
+   "start": 69.7,
+   "duration": 4.7,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "tender",
+   "lyrics": "女兒啊　寶貝會再來",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.478,
+    "dir": [
+     -1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.145,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.501,
+   "target_energy": 0.59,
+   "score": 0.799,
+   "score_parts": {
+    "emotion": 0.87,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 0.8,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「溫柔」；歌詞關鍵：寶貝；破圖檢查：拉伸 2.9%→1.1%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 2.85
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.171,
+      "green_pct": 1.76
+     },
+     {
+      "intensity": 0.478,
+      "parallax": 0.145,
+      "green_pct": 1.15
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S011",
+   "index": 11,
+   "page_id": "p12",
+   "occurrence": 1,
+   "start": 72.8,
+   "duration": 7.5,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "sad",
+   "lyrics": "哭哭鬧鬧　我也釋懷",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.85,
+    "dir": [
+     -0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.213,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.603,
+   "target_energy": 0.64,
+   "score": 0.719,
+   "score_parts": {
+    "emotion": 0.2,
+    "energy": 0.93,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「難過」；歌詞關鍵：哭；延續上一鏡的移動方向",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.213,
+      "green_pct": 0.54
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S012",
+   "index": 12,
+   "page_id": "p11",
+   "occurrence": 1,
+   "start": 78.7,
+   "duration": 8.1,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "sad",
+   "lyrics": "內心迷惑　就變了樣 生命故事　失去方向",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.637,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.181,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.371,
+   "target_energy": 0.64,
+   "score": 0.86,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.47,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「難過」；歌詞關鍵：失去；延續上一鏡的移動方向；破圖檢查：拉伸 1.6%→0.6%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.213,
+      "green_pct": 1.58
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.181,
+      "green_pct": 0.59
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S013",
+   "index": 13,
+   "page_id": "p15",
+   "occurrence": 1,
+   "start": 85.2,
+   "duration": 8.8,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "笑聲淚水感慨　一直存在",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.45,
+    "dir": [
+     0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.204,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.524,
+   "target_energy": 0.78,
+   "score": 0.838,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.48,
+    "continuity": 0.95,
+    "variety": 0.8,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；歌詞關鍵：笑；延續上一鏡的移動方向；破圖檢查：拉伸 1.3%→0.7%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.24,
+      "green_pct": 1.27
+     },
+     {
+      "intensity": 0.45,
+      "parallax": 0.204,
+      "green_pct": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S014",
+   "index": 14,
+   "page_id": "p13",
+   "occurrence": 1,
+   "start": 92.4,
+   "duration": 6.0,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "監牢煎熬　時間真是難耐",
+   "camera": {
+    "move": "heartbeat",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.255,
+    "easing": "linear",
+    "fx": {
+     "saturation": 110
+    },
+    "bpm": 90.0
+   },
+   "energy": 0.788,
+   "target_energy": 0.78,
+   "score": 0.847,
+   "score_parts": {
+    "emotion": 0.73,
+    "energy": 0.99,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「歡快」",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 0.03
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S015",
+   "index": 15,
+   "page_id": "p08",
+   "occurrence": 2,
+   "start": 96.8,
+   "duration": 7.9,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "calm",
+   "lyrics": "自由青春　慢了半拍",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.53,
+   "score": 0.798,
+   "score_parts": {
+    "emotion": 0.85,
+    "energy": 0.45,
+    "continuity": 0.8,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「平靜」；歌詞關鍵：慢；第二次出現：換個角度看見新細節；大動作之後先讓畫面靜一下",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.16
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S016",
+   "index": 16,
+   "page_id": "p16a",
+   "occurrence": 1,
+   "start": 103.1,
+   "duration": 8.0,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "tender",
+   "lyrics": "我的愛　散了卻還在 等著再回來",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.85,
+    "dir": [
+     -1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.501,
+   "target_energy": 0.59,
+   "score": 0.821,
+   "score_parts": {
+    "emotion": 0.87,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「溫柔」；歌詞關鍵：愛",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 0.01
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S017",
+   "index": 17,
+   "page_id": "p17",
+   "occurrence": 1,
+   "start": 109.5,
+   "duration": 17.5,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "如果　人生可以重來",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.183,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.071,
+   "target_energy": 0.15,
+   "score": 0.906,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.84,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "間奏／留白；情緒「平靜」",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.183,
+      "green_pct": 0.38
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S018",
+   "index": 18,
+   "page_id": "p10",
+   "occurrence": 2,
+   "start": 125.4,
+   "duration": 4.9,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "tender",
+   "lyrics": "女兒啊　寶貝會再來",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.85,
+    "dir": [
+     -1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.501,
+   "target_energy": 0.59,
+   "score": 0.828,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 0.8,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「溫柔」；歌詞關鍵：寶貝；第二次出現：換個角度看見新細節",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 0.26
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S019",
+   "index": 19,
+   "page_id": "p12",
+   "occurrence": 2,
+   "start": 128.7,
+   "duration": 7.0,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "sad",
+   "lyrics": "哭哭鬧鬧　我也釋懷",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.198,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.303,
+   "target_energy": 0.64,
+   "score": 0.748,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.33,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「難過」；歌詞關鍵：哭；第二次出現：換個角度看見新細節",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.198,
+      "green_pct": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S020",
+   "index": 20,
+   "page_id": "p11",
+   "occurrence": 2,
+   "start": 134.1,
+   "duration": 8.2,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "sad",
+   "lyrics": "內心迷惑　就變了樣 生命故事　失去方向",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.637,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.181,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.371,
+   "target_energy": 0.64,
+   "score": 0.715,
+   "score_parts": {
+    "emotion": 0.83,
+    "energy": 0.47,
+    "continuity": 0.95,
+    "variety": 0.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「難過」；歌詞關鍵：失去；第二次出現：換個角度看見新細節；延續上一鏡的移動方向；破圖檢查：拉伸 1.6%→0.6%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.213,
+      "green_pct": 1.58
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.181,
+      "green_pct": 0.59
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S021",
+   "index": 21,
+   "page_id": "p03",
+   "occurrence": 2,
+   "start": 140.7,
+   "duration": 8.7,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "笑聲淚水感慨　一直存在",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.637,
+    "dir": [
+     -0.8,
+     -0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.217,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.64,
+   "target_energy": 0.78,
+   "score": 0.913,
+   "score_parts": {
+    "emotion": 0.95,
+    "energy": 0.71,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；歌詞關鍵：笑；第二次出現：換個角度看見新細節；延續上一鏡的移動方向；破圖檢查：拉伸 1.7%→0.4%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 1.66
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.217,
+      "green_pct": 0.43
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S022",
+   "index": 22,
+   "page_id": "p13",
+   "occurrence": 2,
+   "start": 147.8,
+   "duration": 5.9,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "joy",
+   "lyrics": "監牢煎熬　時間真是難耐",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.637,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.217,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.443,
+   "target_energy": 0.78,
+   "score": 0.856,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.32,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「歡快」；第二次出現：換個角度看見新細節；延續上一鏡的移動方向；破圖檢查：拉伸 1.7%→0.6%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 1.74
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.217,
+      "green_pct": 0.61
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S023",
+   "index": 23,
+   "page_id": "p07",
+   "occurrence": 2,
+   "start": 152.1,
+   "duration": 7.9,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "calm",
+   "lyrics": "自由青春　慢了半拍",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.183,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.399,
+   "target_energy": 0.53,
+   "score": 0.743,
+   "score_parts": {
+    "emotion": 0.85,
+    "energy": 0.73,
+    "continuity": 0.95,
+    "variety": 0.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「平靜」；歌詞關鍵：慢；第二次出現：換個角度看見新細節；延續上一鏡的移動方向",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.183,
+      "green_pct": 0.81
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S024",
+   "index": 24,
+   "page_id": "p15",
+   "occurrence": 2,
+   "start": 158.4,
+   "duration": 7.6,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "tender",
+   "lyrics": "我的愛　散了卻還在 等著再回來",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.85,
+    "dir": [
+     1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.501,
+   "target_energy": 0.59,
+   "score": 0.857,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.81,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "副歌／強調；情緒「溫柔」；歌詞關鍵：愛；第二次出現：換個角度看見新細節",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 0.77
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S025",
+   "index": 25,
+   "page_id": "p16b",
+   "occurrence": 1,
+   "start": 164.4,
+   "duration": 15.88,
+   "section": "outro",
+   "narrative_role": "resolve",
+   "emotion": "resolve",
+   "lyrics": "再回來",
+   "camera": {
+    "move": "pull_out",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.12
+    }
+   },
+   "energy": 0.198,
+   "target_energy": 0.11,
+   "score": 0.905,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.83,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "尾聲／收束；情緒「收束」",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.2,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.58
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "verify if-normals-story",
+      "timestamp": "2026-11-27T10:16:56"
+    },
+    "S2": {
+      "state": "done",
+      "command": "verify if-normals-story",
+      "timestamp": "2026-11-27T10:16:56"
+    },
+    "S3": {
+      "state": "done",
+      "command": "verify if-normals-story",
+      "timestamp": "2026-11-27T10:16:56"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve if-normals-story G1 --user-approved",
+      "timestamp": "2026-11-27T10:15:36",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:15:36",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S5": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:15:39",
+      "depth_input_hash": "e024f055a92492d431579737851f6865949cc83cfbe9b972bba0be364e71908b"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve if-normals-story G2 --user-approved",
+      "timestamp": "2026-11-27T10:15:48",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:15:48",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S7": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:15:49"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    },
+    "S9": {
+      "state": "done",
+      "command": "python -X utf8 tools/pipeline/make_hires_timeline.py if-normals-story; python -X utf8 tools/local_depth_hires.py if-normals-story --fps 60 --ssaa 2.0 --outdir 02-mv/if-normals-story/depth_local1080; python -X utf8 tools/render_mv.py 02-mv/if-normals-story/timeline_hires.json --height 1080 --depth-dir 02-mv/if-normals-story/depth_local1080 --out 02-mv/if-normals-story/preview/mv_local_depth_1080p.mp4 (cover: upscale_book.py --stage-root scratch 4x -> _hires_stage/if-normals-story/out/cover.webp; book_cover added to timeline_hires.json)",
+      "timestamp": "2026-11-29T09:55:51"
+    },
+    "G3": {
+      "state": "done",
+      "command": "approve if-normals-story G3 --user-approved",
+      "timestamp": "2026-11-29T09:56:26",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-29T09:56:26",
+      "note": "使用者 2026-11-29 看過 1080p（preview/mv_local_depth_1080p.mp4）後說：四本都可以"
+    }
+  }
+}

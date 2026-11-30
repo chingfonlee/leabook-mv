@@ -1,0 +1,35 @@
+   0.0s / 260.0s
+  10.0s / 260.0s
+  20.0s / 260.0s
+  30.0s / 260.0s
+  40.0s / 260.0s
+  50.0s / 260.0s
+  60.0s / 260.0s
+  70.0s / 260.0s
+  80.0s / 260.0s
+  90.0s / 260.0s
+ 100.0s / 260.0s
+ 110.0s / 260.0s
+ 120.0s / 260.0s
+ 130.0s / 260.0s
+ 140.0s / 260.0s
+ 150.0s / 260.0s
+ 160.0s / 260.0s
+ 170.0s / 260.0s
+ 180.0s / 260.0s
+ 190.0s / 260.0s
+ 200.0s / 260.0s
+ 210.0s / 260.0s
+ 220.0s / 260.0s
+ 230.0s / 260.0s
+ 240.0s / 260.0s
+ 250.0s / 260.0s
+ 260.0s / 260.0s
+done -> 02-mv\dear-xiao-yangtao\preview\mv_local_depth_1080p.mp4
+[vost#0:0/rawvideo @ 000001927f7ead80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 000001927f7ea880] Error muxing a packet
+[out#0/rawvideo @ 000001927f7ea880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 000001927f7ea880] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 000001927f7ea880] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 000001927f7ea880] Error closing file: Broken pipe

@@ -1,0 +1,67 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "verify the-people-i-love-the-songs-i-love",
+      "timestamp": "2026-11-27T10:17:00"
+    },
+    "S2": {
+      "state": "done",
+      "command": "verify the-people-i-love-the-songs-i-love",
+      "timestamp": "2026-11-27T10:17:00"
+    },
+    "S3": {
+      "state": "done",
+      "command": "verify the-people-i-love-the-songs-i-love",
+      "timestamp": "2026-11-27T10:17:00"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve the-people-i-love-the-songs-i-love G1 --user-approved",
+      "timestamp": "2026-11-27T10:16:18",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:18",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S5": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:22",
+      "depth_input_hash": "93668d5fde22cb655bd7539a4d4aeee56a5a0e695bcca404a3288144d980ed6e"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve the-people-i-love-the-songs-i-love G2 --user-approved",
+      "timestamp": "2026-11-27T10:16:32",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:32",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S7": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:33"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    },
+    "S9": {
+      "state": "done",
+      "command": "python -X utf8 tools/pipeline/make_hires_timeline.py the-people-i-love-the-songs-i-love; python -X utf8 tools/local_depth_hires.py the-people-i-love-the-songs-i-love --fps 60 --ssaa 2.0 --outdir 02-mv/the-people-i-love-the-songs-i-love/depth_local1080; python -X utf8 tools/render_mv.py 02-mv/the-people-i-love-the-songs-i-love/timeline_hires.json --height 1080 --depth-dir 02-mv/the-people-i-love-the-songs-i-love/depth_local1080 --out 02-mv/the-people-i-love-the-songs-i-love/preview/mv_local_depth_1080p.mp4",
+      "timestamp": "2026-11-29T09:58:17"
+    },
+    "G3": {
+      "state": "done",
+      "command": "approve the-people-i-love-the-songs-i-love G3 --user-approved",
+      "timestamp": "2026-11-29T09:58:52",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-29T09:58:52",
+      "note": "使用者 2026-11-29 看過 1080p（preview/mv_local_depth_1080p.mp4）後說：四本都可以"
+    }
+  }
+}

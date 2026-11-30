@@ -1,0 +1,34 @@
+download retry 1/3: LOCAL_TIMEOUT
+pack pack_01.tgz OK (3 files, 0.0 MB)
+pack pack_02.tgz OK (3 files, 0.0 MB)
+pack pack_03.tgz OK (1 files, 0.0 MB)
+GETPACKS OK packs=3 new=3 -> C:\Users\user\AppData\Local\Temp\preflight_91ic5_o8\local_out
+GETPACKS OK packs=3 new=0 -> C:\Users\user\AppData\Local\Temp\preflight_91ic5_o8\local_out
+download retry 1/3: sha256 mismatch 8589dcf23100e1309816efe18bbab009d0274c678df54728e607826e6fec3913 != a9b9dd20e403d49756d846251a32515df9d1
+download retry 2/3: sha256 mismatch 8589dcf23100e1309816efe18bbab009d0274c678df54728e607826e6fec3913 != a9b9dd20e403d49756d846251a32515df9d1
+download retry 3/3: sha256 mismatch 8589dcf23100e1309816efe18bbab009d0274c678df54728e607826e6fec3913 != a9b9dd20e403d49756d846251a32515df9d1
+BG OK (confirmed by log)
+bg launch attempt 1/3 not confirmed: Executed
+bg launch attempt 2/3 not confirmed: Executed
+bg launch attempt 3/3 not confirmed: Executed
+BG FAILED
+tail: cannot open '/content/x.log': No such file or directory
+PREFLIGHT OK (syntax, VM driver with stubs, packing, verified/idempotent/tamper-proof/retried download)
+[11:41:53 +  0.0 min] -> 
+[11:41:59 +  0.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+pack pack_01.tgz OK (9 files, 16.0 MB)
+GETPACKS OK packs=1 new=1 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill2
+[11:42:14 +  0.4 min] -> -count_frames -select_streams v:0
+[11:42:15 +  0.4 min] -> -count_frames -select_streams v:0
+[11:42:16 +  0.4 min] -> -count_frames -select_streams v:0
+[11:42:18 +  0.5 min] -> -count_frames -select_streams v:0
+[11:42:20 +  0.5 min] -> -count_frames -select_streams v:0
+[11:42:21 +  0.5 min] -> -count_frames -select_streams v:0
+[11:42:24 +  0.6 min] -> -count_frames -select_streams v:0
+[11:42:25 +  0.6 min] -> -count_frames -select_streams v:0
+[11:42:26 +  0.6 min] -> -count_frames -select_streams v:0
+[11:42:27 +  0.6 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+Active assignments: 0
+STOP CONFIRMED: 'rescue-dr1128b' is not in `colab sessions`
+[11:42:53 +  1.0 min] -> 
+units 515.44 -> 515.44 (used 0.00)

@@ -1,0 +1,481 @@
+#!/usr/bin/env python3
+"""One command: DepthFlow clips for a whole book on a Colab L4 (GPU/EGL, ssaa 2.0), with every safety net.
+
+  python -X utf8 tools/colab_depthflow_book.py IMAGES_DIR --dur 5 [--height 480]   # generic: every image in the folder -> IMAGES_DIR/depth/shot_NN.mp4 (+ index.txt)
+  python -X utf8 tools/colab_depthflow_book.py 02-mv/<book>/timeline.json [--height 480] [--fps 60] [--ssaa 2.0]
+         [--strength 1.0] [--only 0,3,5] [--redo] [-s SESSION] [--gpu T4] [--outdir DIR]
+         python -X utf8 tools/colab_depthflow_book.py --preflight-only
+         python -X utf8 tools/colab_depthflow_book.py --download-only -s SESSION [--outdir DIR]
+
+Flow: PRE-FLIGHT (0 units, ~1 s: syntax + the real VM driver with stubs + the real download code on a fake VM; abort if it fails)
+-> crop/resize every shot locally -> start a GPU (T4 default, L4 fallback; retries; tight watchdogs; orphan check) -> putdir -> prep
+(venv + NVIDIA EGL, refuses a software-GL VM) -> run (depth maps once, parallel clean render processes, packs of <=20 MB written as
+they finish) -> packs are downloaded WHILE rendering (sha256 + tar CRC each, retried, idempotent) -> check every clip -> stop.
+If the render finished but the download failed, the VM is KEPT with a short fuse and `--download-only -s NAME` rescues the files
+(the finished clips exist only on the VM). If the render itself failed, any packs are salvaged and the VM is stopped. Output: --outdir (default <book>/depth; <book>/depth_gpu1080 and --height 1080 when the timeline is timeline_hires.json, i.e. has hires_dir: shots are then read from <hires_dir>/<key>.webp, no pages/crops)/shot_XX.mp4 (what render_mv.py --depth reads). Shots whose clip already exists locally are skipped
+unless --redo. Camera = tools/depth_clips.py (vertical pan on near-square crops, alternating direction/dolly), or with
+--camera camera_script.json the per-shot narrative moves of tools/camera_planner.py (see CAMERA-NARRATIVE.md).
+"""
+import argparse, json, re, shutil, subprocess, sys, tempfile, time
+from pathlib import Path
+
+from PIL import Image
+
+HERE = Path(__file__).resolve().parent
+L4 = [sys.executable, "-X", "utf8", str(HERE / "colab_l4.py")]
+
+
+T0 = time.time()
+
+
+def stamp(msg):
+    print(f"[{time.strftime('%H:%M:%S')} +{(time.time()-T0)/60:5.1f} min] {msg}", flush=True)
+
+
+def run(args, check=True, tail=None):
+    stamp("-> " + " ".join(str(x) for x in args[3:6])[:70])
+    r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    out = (r.stdout or "") + (r.stderr or "")
+    if tail:
+        print("\n".join(out.strip().splitlines()[-tail:]), flush=True)
+    if check and r.returncode:
+        raise RuntimeError(f"{' '.join(map(str, args[3:6]))} failed (rc {r.returncode}):\n{out[-600:]}")
+    return out
+
+
+def _ub():
+    """tools/pipeline/upscale_book.py has the tested watchdog/session helpers (pid_state, watchdog_identity, parse_start, ...): reuse, don't copy."""
+    sp = str(HERE / "pipeline")
+    if sp not in sys.path:
+        sys.path.insert(0, sp)
+    import upscale_book
+    return upscale_book
+
+
+def list_sessions():
+    """Text of `colab sessions`, or None when it cannot be read (then we neither start nor force-stop anything)."""
+    try:
+        r = subprocess.run(["colab", "sessions"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90,
+                           stdin=subprocess.DEVNULL)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    out = (r.stdout or "") + (r.stderr or "")
+    return None if r.returncode and "No active sessions" not in out else out
+
+
+def session_listed(listing, name):
+    return _ub().session_has(listing, name)
+
+
+def orphan_check(name):
+    """A failed `new` can leave a billed allocation the CLI does not know about (googlecolab/google-colab-cli#263).
+    Only force-stops a session that `colab sessions` really lists under OUR name (never someone else's VM)."""
+    out = run(["colab", "usage"], check=False)
+    m = re.search(r"Active assignments:\s*(\d+)", out)
+    if m and int(m.group(1)) > 0:
+        ls = list_sessions()
+        if ls is None or not session_listed(ls, name):
+            print(f"WARNING: Active assignments={m.group(1)} but '{name}' is not listed by `colab sessions` "
+                  f"({'unreadable' if ls is None else 'not listed'}): NOT force-stopping anything. Check by hand: colab sessions / colab usage", flush=True)
+            return
+        print(f"WARNING: Active assignments={m.group(1)} after a failed start - trying to stop '{name}'", flush=True)
+        run(L4 + ["stop", "-s", name, "--force"], check=False, tail=2)
+
+
+class StartCheckFailed(RuntimeError):
+    """The VM came up but is not what was asked for / has no watchdogs: stop it at once (no salvage, nothing is on it)."""
+
+
+def gpu_ok(want, actual):
+    """T4 must be 'Tesla T4', L4 must be 'NVIDIA L4' (not L40/L40S); any other name must appear in the nvidia-smi name."""
+    actual, w = actual or "", (want or "").strip().upper()
+    if w == "T4":
+        return re.search(r"Tesla T4(?!\w)", actual) is not None
+    if w == "L4":
+        return re.search(r"NVIDIA L4(?!\w)", actual) is not None
+    return bool(w) and w in actual.upper()
+
+
+def verify_start(S, want, out):
+    """After a VM start: real GPU model (from the VM's nvidia-smi line) == the requested one, and BOTH watchdogs are really running.
+    Raises StartCheckFailed (the caller's finally then stops the VM). Returns the actual GPU name."""
+    ub = _ub()
+    actual = ub.parse_gpu(out)
+    if not actual:
+        raise StartCheckFailed("cannot read the real GPU model from the VM's nvidia-smi line")
+    stamp(f"GPU requested={want} ACTUAL='{actual}'")
+    if not gpu_ok(want, actual):
+        raise StartCheckFailed(f"WRONG GPU: requested {want}, the VM has '{actual}'")
+    ps = ub.parse_start(out)
+    probs = []
+    if not ps["vmwd"]:
+        probs.append("start output has no 'VMWD THREAD_STARTED' / 'VMWD ALREADY_RUNNING' (VM watchdog not started)")
+    probs += ub.local_watchdog_problems(S, ps["local_pid"])
+    if ps["local_pid"] is not None:
+        who = ub.watchdog_identity(ps["local_pid"], S)
+        if who != "yes":
+            probs.append(f"pid {ps['local_pid']} is not a live 'colab_watchdog.py -s {S}' process ({who})")
+    if probs:
+        raise StartCheckFailed("WATCHDOG CHECK FAILED: " + "; ".join(probs))
+    stamp(f"watchdogs verified (VM thread started, local watchdog pid {ps['local_pid']} is colab_watchdog.py -s {S})")
+    return actual
+
+
+def fallback_of(a):
+    """--fallback-gpu none/off/'' or --no-fallback = no fallback GPU (PowerShell eats an empty string, hence 'none')."""
+    if a.no_fallback or (a.fallback_gpu or "").strip().lower() in ("", "none", "off", "no"):
+        return None
+    return a.fallback_gpu.strip()
+
+
+def units():
+    m = re.search(r"balance:\s*([\d.]+)", run(["colab", "usage"], check=False))
+    return float(m.group(1)) if m else None
+
+
+NL, TAB = chr(10), chr(9)
+
+
+def build_pack_images(folder, a, pack):
+    """Generic mode: a folder of images -> one 2.5D clip each (shot_NN.mp4, NN = position in the sorted file list). --dur seconds per clip."""
+    folder = Path(folder)
+    outdir = Path(a.outdir) if a.outdir else folder / "depth"
+    files = sorted(f for f in folder.iterdir() if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"))
+    (pack / "shots").mkdir(parents=True)
+    only = {int(x) for x in a.only.split(",")} if a.only else None
+    rows = []
+    for i, f in enumerate(files):
+        if (only is not None and i not in only) or (not a.redo and (outdir / f"shot_{i:02d}.mp4").exists()):
+            continue
+        img = Image.open(f).convert("RGB")
+        s = a.height / img.height
+        w, h = int(round(img.width * s / 2)) * 2, int(round(img.height * s / 2)) * 2
+        img.resize((w, h), Image.LANCZOS).save(pack / "shots" / f"shot_{i:02d}.png")
+        dx, dy = (0.0, 1.0) if w / h <= 16 / 9 else (1.0, 0.0)
+        if (i // 2) % 2:
+            dx, dy = -dx, -dy
+        rows.append((i, f"/content/book/shots/shot_{i:02d}.png", f"{a.dur:.3f}", a.fps, dx, dy, int(i % 2 == 0), a.ssaa, a.strength))
+    (outdir / "index.txt").parent.mkdir(parents=True, exist_ok=True)
+    (outdir / "index.txt").write_text(NL.join(f"shot_{i:02d}.mp4"+TAB+f.name for i, f in enumerate(files)) + NL, encoding="utf-8")
+    (pack / "jobs.tsv").write_text(NL.join(TAB.join(map(str, r)) for r in rows) + NL, newline=NL)
+    return outdir, [r[0] for r in rows]
+
+
+def build_pack(tl_path, a, pack):
+    if Path(tl_path).is_dir():
+        return build_pack_images(tl_path, a, pack)
+    T = json.load(open(tl_path, encoding="utf-8"))
+    book = Path(tl_path).parent
+    hires = bool(T.get("hires_dir"))      # S9: timeline_hires.json -> read the upscaled, already-cropped <hires_dir>/<key>.webp
+    outdir = Path(a.outdir) if a.outdir else book / ("depth_gpu1080" if hires else "depth")
+    (pack / "shots").mkdir(parents=True)
+
+    def _rel(p):
+        p = Path(p)
+        return p if p.is_absolute() else ((Path.cwd() / p) if (Path.cwd() / p).exists() else (book.parent.parent / p))
+    pages = _rel(T["hires_dir"] if hires else T["pages_dir"])
+    if hires and not pages.is_dir():
+        raise SystemExit(f"hires_dir not found: {pages}")
+    only = {int(x) for x in a.only.split(",")} if a.only else None
+    cams = None
+    if getattr(a, "camera", None):                       # camera_script.json from tools/camera_planner.py
+        cams = {r["index"]: r["camera"] for r in json.load(open(a.camera, encoding="utf-8"))["shots"]}
+    rows = []
+    END = float(T["end"])
+    for i, (start, key) in enumerate(T["shots"]):
+        if only is not None and i not in only:
+            continue
+        if not a.redo and (outdir / f"shot_{i:02d}.mp4").exists():
+            continue
+        end = T["shots"][i + 1][0] if i + 1 < len(T["shots"]) else END
+        dur = (end - start) + a.xfade
+        if hires:
+            img = Image.open(pages / f"{key}.webp").convert("RGB")
+        else:
+            x0, y0, x1, y1 = T["crops"][key]
+            img = Image.open(pages / f"page-{key[1:3]}.webp").convert("RGB").crop((x0, y0, x1, y1))
+        s = a.height / img.height
+        w, h = int(round(img.width * s / 2)) * 2, int(round(img.height * s / 2)) * 2
+        img.resize((w, h), Image.LANCZOS).save(pack / "shots" / f"shot_{i:02d}.png")
+        vertical = w / h <= 16 / 9                       # same rule as depth_clips.py / render_mv.py
+        dx, dy = (0.0, 1.0) if vertical else (1.0, 0.0)
+        if (i // 2) % 2:
+            dx, dy = -dx, -dy
+        row = [i, f"/content/book/shots/shot_{i:02d}.png", f"{dur:.3f}", a.fps, dx, dy, int(i % 2 == 0), a.ssaa, a.strength]
+        if cams is not None:                             # --camera: narrative camera spec instead of the Drift rule
+            (pack / "specs").mkdir(exist_ok=True)
+            (pack / "specs" / f"shot_{i:02d}.json").write_text(json.dumps(cams[i]), encoding="utf-8")
+            row.append(f"/content/book/specs/shot_{i:02d}.json")
+        rows.append(tuple(row))
+    (pack / "jobs.tsv").write_text("\n".join("\t".join(map(str, r)) for r in rows) + "\n", newline="\n")
+    return outdir, [r[0] for r in rows]
+
+
+def expected_from_pack(pack):
+    """{shot index: [width, height, frames]} from the pack that was uploaded: png size and round(dur*fps) from jobs.tsv."""
+    exp = {}
+    for line in (Path(pack) / "jobs.tsv").read_text(encoding="utf-8").splitlines():
+        c = line.split(TAB)
+        if len(c) < 4:
+            continue
+        with Image.open(Path(pack) / "shots" / f"shot_{int(c[0]):02d}.png") as im:
+            exp[int(c[0])] = [im.width, im.height, int(round(float(c[2]) * float(c[3])))]
+    return exp
+
+
+def check_clips(outdir, idxs, expect=None, tol=1):
+    """A clip is bad when missing/empty/unreadable, or (with `expect`) its size != the pack image's or its frame count differs from round(dur*fps) by > tol."""
+    bad = []
+    for i in idxs:
+        f = outdir / f"shot_{i:02d}.mp4"
+        out = run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries", "stream=nb_read_frames,width,height",
+                   "-of", "default=nw=1", str(f)], check=False)
+        kv = dict(l.strip().split("=", 1) for l in out.splitlines() if "=" in l)
+        nb = kv.get("nb_read_frames", "")
+        if not f.exists() or not nb.isdigit() or int(nb) == 0:
+            bad.append(i); continue
+        e = (expect or {}).get(i) or (expect or {}).get(str(i))
+        if e:
+            got = (kv.get("width"), kv.get("height"), int(nb))
+            if got[:2] != (str(e[0]), str(e[1])) or abs(got[2] - e[2]) > tol:
+                print(f"clip shot_{i:02d}: WRONG size/frames: got {got[0]}x{got[1]} {got[2]} frames, expected {e[0]}x{e[1]} {e[2]} frames (+-{tol})", flush=True)
+                bad.append(i)
+    return bad
+
+
+def state_file(session):
+    return HERE / f".colab_book_{session}.json"
+
+
+def vm_log_state(S, log):
+    """One cheap VM call: ('done'|'failed'|'running', last line)."""
+    out = run(L4 + ["sh", "-s", S, f"tail -n 2 {log} 2>&1 | cut -c1-160; grep -c -a ALL_DONE {log}; grep -c -a FAILED {log}", "--timeout", "45"], check=False)
+    lines = [l.strip() for l in out.strip().splitlines() if l.strip()]
+    nums = [l for l in lines if l.isdigit()][-2:]
+    ok, bad = (int(nums[0]), int(nums[1])) if len(nums) == 2 else (0, 0)
+    last = next((l for l in reversed(lines) if not l.isdigit()), "")
+    return ("done" if ok else "failed" if bad else "running"), last
+
+
+def fetch(S, outdir, partial, tries=3):
+    """getpacks with retries (idempotent: already fetched packs are skipped). Raises after the last try."""
+    for attempt in range(1, tries + 1):
+        try:
+            return run(L4 + ["getpacks", "-s", S, str(outdir)] + (["--partial"] if partial else []), tail=2)
+        except RuntimeError as e:
+            print(f"getpacks attempt {attempt}/{tries} failed: {str(e)[-200:]}", flush=True)
+            if attempt == tries:
+                raise
+            time.sleep(8)
+
+
+def stop_and_confirm(S):
+    """Stop the VM, then require that `colab sessions` no longer lists our name. Returns True only when that is verified."""
+    out = run(L4 + ["stop", "-s", S], check=False)
+    print(out.strip().splitlines()[-1] if out.strip() else "")
+    refused = "STOP REFUSED" in out
+    if refused:
+        print(f"!!! STOP REFUSED: the VM '{S}' holds files that were NOT verified-downloaded and is STILL RUNNING (billing). "
+              f"Rescue: python -X utf8 tools/colab_depthflow_book.py --download-only -s {S}   (or give up on them: "
+              f"python -X utf8 tools/colab_l4.py stop -s {S} --force)", flush=True)
+    ls = None
+    for attempt in (1, 2):
+        ls = list_sessions()
+        if ls is not None and not session_listed(ls, S):
+            print(f"STOP CONFIRMED: '{S}' is not in `colab sessions`", flush=True)
+            return True
+        if refused or attempt == 2:
+            break
+        print(f"'{S}' still listed after stop - retrying `colab stop` once", flush=True)
+        run(["colab", "stop", "-s", S], check=False)
+    print(f"!!! STOP NOT CONFIRMED for '{S}' ({'sessions unreadable' if ls is None else 'still listed'}). Do it by hand NOW: "
+          f"colab stop -s {S}   then   colab sessions   (the two watchdogs are the only fallback)", flush=True)
+    return False
+
+
+def final_report(S, started, u0, pack):
+    confirmed = stop_and_confirm(S) if started else True
+    u1 = units()
+    if u0 is not None and u1 is not None:
+        print(f"units {u0} -> {u1} (used {u0 - u1:.2f})")
+    if pack:
+        shutil.rmtree(pack, ignore_errors=True)
+    return confirmed
+
+
+VM_LOGS = ["/content/book_run.log", "/content/prep_times.log", "/content/watchdog.log"]
+
+
+def save_vm_logs(S, outdir, gpu=None):
+    """Best effort, before stop: VM logs -> <outdir>_vm_logs/ (plain `colab download`: does NOT touch the stop guard's last-verified-download time)."""
+    try:
+        import colab_l4
+        d = Path(str(outdir) + "_vm_logs")
+        d.mkdir(parents=True, exist_ok=True)
+        if gpu:
+            (d / "gpu.txt").write_text(f"{gpu}\n", encoding="utf-8")
+        for rem in VM_LOGS:
+            dst = d / Path(rem).name
+            o = colab_l4.colab(["download", "-s", S, rem, str(dst.resolve())], timeout=60)
+            if "Downloaded" in o and dst.exists():
+                print(f"saved VM log {dst}", flush=True)
+            else:
+                print(f"WARNING: could not save {rem} ({o.strip()[-100:]!r})", flush=True)
+                if o == "LOCAL_TIMEOUT":
+                    break
+    except BaseException as e:      # never block the stop
+        print(f"WARNING: saving VM logs failed: {type(e).__name__}: {e}", flush=True)
+
+
+def download_only(a):
+    """Rescue: a VM that already finished rendering is still up (the download had failed). Fetch, verify, then stop."""
+    S = a.session
+    st = json.loads(state_file(S).read_text()) if state_file(S).exists() else {}
+    outdir = Path(a.outdir or st.get("outdir", ""))
+    idxs = st.get("idxs", [])
+    if not str(outdir) or str(outdir) == ".":
+        sys.exit("need --outdir (no saved state for this session)")
+    u0, ok, confirmed = units(), False, True
+    try:
+        fetch(S, outdir, partial=False)
+        bad = check_clips(outdir, idxs, st.get("expect")) if idxs else []
+        if bad:
+            raise RuntimeError(f"clips missing/empty: {bad}")
+        ok = True
+    except BaseException as e:
+        print(f"RESCUE FAILED: {e}", flush=True)
+    finally:
+        if ok:
+            confirmed = final_report(S, True, u0, None)
+        else:
+            print(f"VM '{S}' NOT stopped (the files are still on it). Its fuses stop it automatically; retry: "
+                  f"python -X utf8 tools/colab_depthflow_book.py --download-only -s {S} --outdir {outdir}", flush=True)
+    sys.exit((0 if confirmed else 4) if ok else 1)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("timeline", nargs="?"); ap.add_argument("-s", "--session", default="book")
+    ap.add_argument("--height", type=int, default=None, help="default 480 (1080 when the timeline has hires_dir)"); ap.add_argument("--fps", type=float, default=60)
+    ap.add_argument("--ssaa", type=float, default=2.0); ap.add_argument("--strength", type=float, default=1.0)
+    ap.add_argument("--xfade", type=float, default=1.6); ap.add_argument("--dur", type=float, default=5.0, help="images-folder mode: seconds per clip"); ap.add_argument("--only", default=None)
+    ap.add_argument("--camera", default=None, help="camera_script.json (tools/camera_planner.py): per-shot narrative camera moves")
+    ap.add_argument("--redo", action="store_true"); ap.add_argument("--outdir", default=None, help="default <book>/depth")
+    ap.add_argument("--start-tries", type=int, default=6); ap.add_argument("--timeout-min", type=float, default=15)
+    ap.add_argument("--gpu", default="T4", help="DepthFlow renders 280 fps and needs little VRAM: T4 costs ~1/3 of L4 and is easier to get")
+    ap.add_argument("--fallback-gpu", default="L4", help="GPU for the last 2 start attempts when --gpu is not available (default L4: a T4 request can end on an L4). "
+                    "'none' (or off / empty) disables the fallback")
+    ap.add_argument("--no-fallback", action="store_true", help="same as --fallback-gpu none: only ever start --gpu (the real GPU model is asserted after start either way)")
+    ap.add_argument("--pack-mb", type=float, default=20)
+    ap.add_argument("--preflight-only", action="store_true", help="run only the zero-compute local pre-flight")
+    ap.add_argument("--download-only", action="store_true", help="rescue: fetch from a VM that is still up, then stop it")
+    a = ap.parse_args()
+
+    from colab_preflight import run_preflight       # 0 units, ~1 s: a code bug must show up HERE, not after a 5-minute render
+    if not run_preflight():
+        sys.exit("pre-flight failed - no VM was started")
+    if a.preflight_only:
+        return
+    if a.download_only:
+        return download_only(a)
+    if not a.timeline:
+        sys.exit("timeline.json is required")
+
+    if a.height is None:
+        try:
+            hi = Path(a.timeline).is_file() and bool(json.load(open(a.timeline, encoding="utf-8")).get("hires_dir"))
+        except Exception:
+            hi = False
+        a.height = 1080 if hi else 480
+    pack = Path(tempfile.mkdtemp(prefix="book_pack_"))
+    outdir, idxs = build_pack(a.timeline, a, pack)
+    if not idxs:
+        print("nothing to do (all clips exist; use --redo)"); return
+    print(f"{len(idxs)} clips to render at {a.height}p, fps {a.fps}, ssaa {a.ssaa}: {idxs}", flush=True)
+    S = a.session
+    ls = list_sessions()                   # the name must be free: never start on / force-stop a VM that is not ours
+    if ls is None:
+        shutil.rmtree(pack, ignore_errors=True); sys.exit("`colab sessions` unreadable: not starting (nothing started, nothing stopped)")
+    if session_listed(ls, S):
+        shutil.rmtree(pack, ignore_errors=True)
+        sys.exit(f"session '{S}' already exists in `colab sessions` (maybe a rescue VM: --download-only -s {S}). Refusing: pick another -s NAME; nothing started, nothing stopped")
+    ub = _ub()
+    pf = ub.pid_file_for(S)
+    if pf.exists():                        # colab_l4 start would taskkill whatever pid this file holds
+        pid = pf.read_text().strip()
+        if pid.isdigit() and ub.watchdog_identity(pid, S) != "no":
+            shutil.rmtree(pack, ignore_errors=True)
+            sys.exit(f"{pf.name} exists and pid {pid} looks like a live (or unreadable) watchdog for '{S}': refusing to start")
+        pf.unlink(missing_ok=True); print(f"removed stale {pf.name} (pid {pid} is not a watchdog for '{S}')", flush=True)
+    expect = expected_from_pack(pack)
+    state_file(S).write_text(json.dumps({"outdir": str(outdir), "idxs": idxs, "expect": expect}))
+    u0, ok, started, remote_done, keep_vm, confirmed, actual_gpu, t_boot = units(), False, False, False, False, True, None, time.time()
+    fb = fallback_of(a)
+    try:
+        gpus = [a.gpu] * max(a.start_tries - 2, 1) + [fb] * 2 if fb and fb != a.gpu else [a.gpu] * a.start_tries
+        for t, gpu in enumerate(gpus, 1):
+            # short-lived job: tight watchdogs (a hung call here costs at most a few minutes, not the 20/15-minute defaults)
+            out = run(L4 + ["start", "-s", S, "--gpu", gpu, "--no-hf", "--vm-hb-min", "5", "--vm-max-min", "45",
+                            "--local-idle-min", "4", "--local-max-min", "50"], check=False)
+            if "START_OK" in out and "START_FAILED" not in out:
+                started = True; print(f"VM started (requested {gpu}):", [l for l in out.splitlines() if "MiB" in l][:1]); break
+            print(f"start attempt {t}/{len(gpus)} ({gpu}) failed ({out.strip().splitlines()[-1][:90] if out.strip() else ''})", flush=True)
+            orphan_check(S)
+            time.sleep(20)
+        if not started:
+            sys.exit("could not get a GPU (Service Unavailable); nothing was started, no units used")
+        actual_gpu = verify_start(S, gpu, out)          # raises -> finally stops the VM
+        run(L4 + ["putdir", "-s", S, str(pack), "/content/book"], tail=1)
+        run(L4 + ["putdir", "-s", S, str(HERE / "colab_setup"), "/content/colab_setup"], tail=1)
+        run(L4 + ["bg", "-s", S, "bash /content/colab_setup/depthflow_book.sh prep", "/content/book_prep.log"], tail=1)
+        run(L4 + ["wait", "-s", S, "/content/book_prep.log", "ALL_DONE", "--timeout-min", "10", "--fail", "FAILED", "--tail", "8"], tail=9)
+        run(L4 + ["bg", "-s", S, f"PACK_MB={a.pack_mb} bash /content/colab_setup/depthflow_book.sh run", "/content/book_run.log"], tail=1)
+        # pull each pack as soon as it exists (fail fast on a download bug; nothing finished is ever lost), poll the run log
+        t_end = time.time() + a.timeout_min * 60
+        while True:
+            state, last = vm_log_state(S, "/content/book_run.log")
+            if state == "failed":
+                raise RuntimeError(f"render failed on the VM: {last}")
+            fetch(S, outdir, partial=True)
+            if state == "done":
+                remote_done = True; break
+            if time.time() > t_end:
+                raise RuntimeError("render timeout")
+            time.sleep(10)
+        fetch(S, outdir, partial=False)                      # final sweep: every pack in packs.txt present and verified
+        bad = check_clips(outdir, idxs, expect)
+        if bad:
+            raise RuntimeError(f"clips missing/empty/wrong size or frame count after download: {bad}")
+        ok = True
+    except BaseException as e:                              # includes KeyboardInterrupt / sys.exit
+        print(f"FAILED: {e}", flush=True)
+        if started and not isinstance(e, StartCheckFailed):
+            if remote_done:
+                keep_vm = True              # finished clips exist ONLY on the VM: never destroy them because the download failed
+            else:                           # render failed / never finished: salvage any packs, then stop
+                try:
+                    fetch(S, outdir, partial=True, tries=2)
+                except BaseException:
+                    pass
+    finally:
+        if started:
+            save_vm_logs(S, outdir, actual_gpu)
+        if keep_vm:
+            print(f"RESCUE: render finished but the download failed. VM '{S}' is KEPT (short fuse: heartbeat 5 min, hard stop 12 min).", flush=True)
+            run(L4 + ["fuse", "-s", S, "--min", "12"], check=False, tail=1)
+            print(f"fix the problem, then: python -X utf8 tools/colab_depthflow_book.py --download-only -s {S}", flush=True)
+            u1 = units()
+            print(f"units {u0} -> {u1}", flush=True)
+        else:
+            confirmed = final_report(S, started, u0, None)
+        if started:
+            stamp(f"total since VM start request: {(time.time() - t_boot) / 60:.1f} min (GPU {actual_gpu})")
+        shutil.rmtree(pack, ignore_errors=True)
+    print("BOOK_DEPTH_OK" if ok else "BOOK_DEPTH_INCOMPLETE (re-run; finished clips are skipped)")
+    if not confirmed:
+        print("!!! exit code 4: the VM may still be running", flush=True)
+    sys.exit((0 if confirmed else 4) if ok else 1)
+
+
+if __name__ == "__main__":
+    main()

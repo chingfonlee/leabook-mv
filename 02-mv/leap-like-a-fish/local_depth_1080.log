@@ -1,0 +1,42 @@
+book leap-like-a-fish | hires_dir C:\Users\user\claudecode\leabook-MV\_hires_stage\leap-like-a-fish\out (x4) | depth depthflow/large | stretch_max 1.5 | 1080p 60fps ssaa 2.0
+[22:12:14 + 0.0min] [1/3] preparing 30 images (1080p) from the upscaled pages
+[22:12:24 + 0.2min]       images 10/30
+[22:12:31 + 0.3min]       images 20/30
+[22:12:34 + 0.3min]       images 30/30
+[22:12:34 + 0.3min] [2/3] depth maps for 30 shots, large model loaded once (no output until done; ~1-2 min for 30 shots incl. ~25 s warm-up)
+DEPTH_OK 30 maps in 29.5s (large)
+[22:13:06 + 0.9min]       depth done in 32s
+[22:13:06 + 0.9min] [3/3] rendering 30 clips at 60fps ssaa 2.0
+[22:13:21 + 1.1min]   [1/30] shot_00 p01 breathing      1786x1080 516f depth [518, 854] 13.5s  (eta ~17.1 min)
+[22:13:36 + 1.4min]   [2/30] shot_01 p01b drift          1440x1080 564f depth [518, 686] 13.3s  (eta ~11.7 min)
+[22:13:47 + 1.5min]   [3/30] shot_02 p07 push_in        1104x1080 504f depth [518, 532] 9.6s  (eta ~9.2 min)
+[22:14:00 + 1.8min]   [4/30] shot_03 p09 micro_orbit    1104x1080 540f depth [518, 532] 11.6s  (eta ~8.0 min)
+[22:14:09 + 1.9min]   [5/30] shot_04 p05 push_in        1122x1080 402f depth [518, 532] 8.6s  (eta ~7.0 min)
+[22:14:19 + 2.1min]   [6/30] shot_05 p04 sink           1104x1080 438f depth [518, 532] 8.3s  (eta ~6.2 min)
+[22:14:31 + 2.3min]   [7/30] shot_06 p06 drift          1104x1080 558f depth [518, 532] 11.4s  (eta ~5.8 min)
+[22:14:40 + 2.4min]   [8/30] shot_07 p17 push_in        1094x1080 348f depth [518, 518] 7.9s  (eta ~5.3 min)
+[22:14:56 + 2.7min]   [9/30] shot_08 p03 focus_shift    1068x1080 552f depth [518, 518] 13.7s  (eta ~5.1 min)
+[22:15:09 + 2.9min]   [10/30] shot_09 p08 push_in        1104x1080 540f depth [518, 532] 10.3s  (eta ~4.8 min)
+[22:15:20 + 3.1min]   [11/30] shot_10 p14 rise           1104x1080 492f depth [518, 532] 10.1s  (eta ~4.4 min)
+[22:15:30 + 3.3min]   [12/30] shot_11 p12 micro_orbit    1104x1080 390f depth [518, 532] 9.2s  (eta ~4.1 min)
+[22:15:43 + 3.5min]   [13/30] shot_12 p10 diagonal_push  1104x1080 552f depth [518, 532] 11.0s  (eta ~3.9 min)
+[22:15:52 + 3.6min]   [14/30] shot_13 p16 drift          1104x1080 378f depth [518, 532] 8.4s  (eta ~3.6 min)
+[22:16:05 + 3.8min]   [15/30] shot_14 p01b diagonal_push  1440x1080 426f depth [518, 686] 11.1s  (eta ~3.3 min)
+[22:16:20 + 4.1min]   [16/30] shot_15 p02 pull_out       1328x1080 684f depth [518, 630] 13.7s  (eta ~3.1 min)
+[22:16:34 + 4.3min]   [17/30] shot_16 p15 push_in        1104x1080 522f depth [518, 532] 11.6s  (eta ~2.9 min)
+[22:16:45 + 4.5min]   [18/30] shot_17 p11 depth_reveal   1104x1080 504f depth [518, 532] 10.2s  (eta ~2.7 min)
+[22:16:57 + 4.7min]   [19/30] shot_18 p13 focus_shift    1104x1080 360f depth [518, 532] 10.4s  (eta ~2.4 min)
+[22:17:09 + 4.9min]   [20/30] shot_19 p09 focus_shift    1104x1080 336f depth [518, 532] 10.7s  (eta ~2.2 min)
+[22:17:21 + 5.1min]   [21/30] shot_20 p17 dolly_zoom     1094x1080 594f depth [518, 518] 10.7s  (eta ~2.0 min)
+[22:17:33 + 5.3min]   [22/30] shot_21 p07 rise           1104x1080 600f depth [518, 532] 10.5s  (eta ~1.7 min)
+[22:17:45 + 5.5min]   [23/30] shot_22 p14 diagonal_push  1104x1080 510f depth [518, 532] 10.2s  (eta ~1.5 min)
+[22:17:55 + 5.7min]   [24/30] shot_23 p03 micro_orbit    1068x1080 384f depth [518, 518] 8.5s  (eta ~1.3 min)
+[22:18:08 + 5.9min]   [25/30] shot_24 p12 diagonal_push  1104x1080 564f depth [518, 532] 11.6s  (eta ~1.1 min)
+[22:18:16 + 6.0min]   [26/30] shot_25 p05 breathing      1122x1080 324f depth [518, 532] 7.8s  (eta ~0.8 min)
+[22:18:29 + 6.3min]   [27/30] shot_26 p15 drift          1104x1080 516f depth [518, 532] 11.6s  (eta ~0.6 min)
+[22:18:44 + 6.5min]   [28/30] shot_27 p01 diagonal_push  1786x1080 510f depth [518, 854] 13.5s  (eta ~0.4 min)
+[22:18:54 + 6.7min]   [29/30] shot_28 p02 hold           1328x1080 336f depth [518, 630] 8.6s  (eta ~0.2 min)
+[22:19:04 + 6.8min]   [30/30] shot_29 p16 pull_out       1104x1080 394f depth [518, 532] 8.7s  (eta ~0.0 min)
+depth 31.6s, total 409.8s -> 02-mv\leap-like-a-fish\depth_local1080
+LOCAL_DEPTH_1080_OK 30 shots
+EXIT=0

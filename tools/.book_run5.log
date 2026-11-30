@@ -1,0 +1,57 @@
+3 clips to render at 480p, fps 60, ssaa 2.0: [1, 5, 7]
+[23:29:19 +  0.0 min] -> 
+[23:29:23 +  0.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+VM started (T4): ['Tesla T4, 15360 MiB, 580.82.07']
+[23:29:44 +  0.4 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/book (4 files)
+[23:30:07 +  0.8 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/colab_setup (22 files)
+[23:30:21 +  1.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[23:30:25 +  1.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+[report] total_sec=150
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 2.9 min
+[23:33:17 +  4.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[23:33:20 +  4.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+packed 3 clips into 1 pack(s)
+ALL_DONE
+WAIT OK (ALL_DONE) after 0.8 min
+[23:34:11 +  4.9 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+  File "C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py", line 269, in cmd_getpacks
+    download_verified(a.session, f"/content/deliver/{name}", tgz, expected_sha=sha)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: download_verified() got an unexpected keyword argument 'expected_sha'
+FAILED: C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s failed (rc 1):
+Traceback (most recent call last):
+  File "C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py", line 348, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py", line 344, in main
+    a.f(a)
+    ~~~^^^
+  File "C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py", line 269, in cmd_getpacks
+    download_verified(a.session, f"/content/deliver/{name}", tgz, expected_sha=sha)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: download_verified() got an unexpected keyword argument 'expected_sha'
+
+[23:34:15 +  4.9 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+    download_verified(a.session, f"/content/deliver/{name}", tgz, expected_sha=sha)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: download_verified() got an unexpected keyword argument 'expected_sha'
+[23:34:20 +  5.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+STOP REFUSED: /content/deliver 有比上次驗證下載更新的檔案:
+  /content/deliver/pack_01.tgz
+  /content/deliver/depth/shot_05.mp4
+  /content/deliver/depth/shot_07.mp4
+  /content/deliver/depth/shot_01.mp4
+  /content/deliver/packs.txt
+先用 get/getdir 下載（會比對 sha256），或確定不要了再加 --force。
+[23:34:24 +  5.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+Active assignments: 0
+[23:34:30 +  5.2 min] -> 
+sessions: [colab] No active sessions found on server.
+[23:34:33 +  5.2 min] -> 
+units 518.42 -> 518.33 (used 0.09)
+BOOK_DEPTH_INCOMPLETE (re-run; finished clips are skipped)

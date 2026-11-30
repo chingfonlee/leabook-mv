@@ -1,0 +1,58 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "verify dear-xiao-yangtao",
+      "timestamp": "2026-11-27T10:16:57"
+    },
+    "S2": {
+      "state": "done",
+      "command": "verify dear-xiao-yangtao",
+      "timestamp": "2026-11-27T10:16:57"
+    },
+    "S3": {
+      "state": "done",
+      "command": "verify dear-xiao-yangtao",
+      "timestamp": "2026-11-27T10:16:57"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve dear-xiao-yangtao G1 --user-approved",
+      "timestamp": "2026-11-27T10:15:49",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:15:49",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S5": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:15:53",
+      "depth_input_hash": "0e4c38ee9e45d48327b9e79c250285885ec0eb1fc614108d4283e8c2b9c0f5d7"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve dear-xiao-yangtao G2 --user-approved",
+      "timestamp": "2026-11-27T10:16:02",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:02",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S7": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:04"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    },
+    "S9": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    }
+  }
+}

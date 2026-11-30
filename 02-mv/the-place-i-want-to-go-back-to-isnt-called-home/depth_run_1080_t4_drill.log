@@ -1,0 +1,77 @@
+download retry 1/3: LOCAL_TIMEOUT
+pack pack_01.tgz OK (3 files, 0.0 MB)
+pack pack_02.tgz OK (3 files, 0.0 MB)
+pack pack_03.tgz OK (1 files, 0.0 MB)
+GETPACKS OK packs=3 new=3 -> C:\Users\user\AppData\Local\Temp\preflight_vvsmo_1_\local_out
+GETPACKS OK packs=3 new=0 -> C:\Users\user\AppData\Local\Temp\preflight_vvsmo_1_\local_out
+download retry 1/3: sha256 mismatch 6abaa6d1dabdafc6d4140e5b597bd82a51d112f852d178c21256b53e1e9eb7fa != 85180abee7529c6ea62e657df369deaf1c94
+download retry 2/3: sha256 mismatch 6abaa6d1dabdafc6d4140e5b597bd82a51d112f852d178c21256b53e1e9eb7fa != 85180abee7529c6ea62e657df369deaf1c94
+download retry 3/3: sha256 mismatch 6abaa6d1dabdafc6d4140e5b597bd82a51d112f852d178c21256b53e1e9eb7fa != 85180abee7529c6ea62e657df369deaf1c94
+BG OK (confirmed by log)
+bg launch attempt 1/3 not confirmed: Executed
+bg launch attempt 2/3 not confirmed: Executed
+bg launch attempt 3/3 not confirmed: Executed
+BG FAILED
+tail: cannot open '/content/x.log': No such file or directory
+PREFLIGHT OK (syntax, VM driver with stubs, packing, verified/idempotent/tamper-proof/retried download)
+9 clips to render at 1080p, fps 60, ssaa 2.0: [0, 1, 2, 3, 4, 5, 6, 7, 12]
+[11:29:09 +  0.3 min] -> 
+[11:29:15 +  0.4 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+VM started (requested T4): ['Tesla T4, 15360 MiB, 580.82.07']
+[11:29:49 +  1.0 min] GPU requested=T4 ACTUAL='Tesla T4'
+[11:29:52 +  1.0 min] watchdogs verified (VM thread started, local watchdog pid 13752 is colab_watchdog.py -s rescue-dr1128a)
+[11:29:52 +  1.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/book (10 files)
+[11:30:24 +  1.6 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/colab_setup (27 files)
+[11:30:53 +  2.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[11:31:00 +  2.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+[prep-time] egl libs 15s
+[prep-time] depthflow env 36s
+[prep-time] gl check 1s
+GL renderer: Tesla T4/PCIe/SSE2
+[report] gl_renderer=Tesla T4/PCIe/SSE2
+[report] status=OK
+[report] total_sec=37
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 1.0 min
+[11:31:59 +  3.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[11:32:06 +  3.3 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[11:32:12 +  3.4 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=0 new=0 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill
+[11:32:28 +  3.6 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[11:32:34 +  3.7 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=0 new=0 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill
+[11:32:57 +  4.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[11:33:09 +  4.3 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=0 new=0 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill
+[11:33:25 +  4.6 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[11:33:32 +  4.7 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=0 new=0 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill
+[11:33:49 +  5.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py sh -s
+[11:33:55 +  5.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+pack pack_01.tgz OK (9 files, 16.0 MB)
+GETPACKS OK packs=1 new=1 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill
+[11:34:12 +  5.4 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getpacks -s
+GETPACKS OK packs=1 new=0 -> 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill
+[11:34:19 +  5.5 min] -> -count_frames -select_streams v:0
+[11:34:20 +  5.5 min] -> -count_frames -select_streams v:0
+[11:34:22 +  5.5 min] -> -count_frames -select_streams v:0
+[11:34:24 +  5.6 min] -> -count_frames -select_streams v:0
+[11:34:26 +  5.6 min] -> -count_frames -select_streams v:0
+[11:34:27 +  5.6 min] -> -count_frames -select_streams v:0
+[11:34:29 +  5.6 min] -> -count_frames -select_streams v:0
+[11:34:31 +  5.7 min] -> -count_frames -select_streams v:0
+[11:34:32 +  5.7 min] -> -count_frames -select_streams v:0
+saved VM log 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill_vm_logs\book_run.log
+saved VM log 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill_vm_logs\prep_times.log
+saved VM log 02-mv\the-place-i-want-to-go-back-to-isnt-called-home\depth_gpu1080_t4_drill_vm_logs\watchdog.log
+[11:34:51 +  6.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py stop -s
+Active assignments: 0
+STOP CONFIRMED: 'rescue-dr1128a' is not in `colab sessions`
+[11:35:17 +  6.4 min] -> 
+units 515.56 -> 515.47 (used 0.09)
+[11:35:23 +  6.5 min] total since VM start request: 6.1 min (GPU Tesla T4)
+BOOK_DEPTH_OK

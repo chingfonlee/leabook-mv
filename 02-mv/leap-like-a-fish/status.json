@@ -1,0 +1,67 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "verify leap-like-a-fish",
+      "timestamp": "2026-11-27T10:16:58"
+    },
+    "S2": {
+      "state": "done",
+      "command": "verify leap-like-a-fish",
+      "timestamp": "2026-11-27T10:16:59"
+    },
+    "S3": {
+      "state": "done",
+      "command": "verify leap-like-a-fish",
+      "timestamp": "2026-11-27T10:16:59"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve leap-like-a-fish G1 --user-approved",
+      "timestamp": "2026-11-27T10:16:04",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:04",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S5": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:07",
+      "depth_input_hash": "20f5b786915b48a927e4993f2d5f1b603e86b6326ea27009d4f78a357d6ab8d6"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve leap-like-a-fish G2 --user-approved",
+      "timestamp": "2026-11-27T10:16:17",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-27T10:16:17",
+      "note": "backfill 2026-11-27: records the user earlier chat approval; recorded time is the backfill time, not the original approval time"
+    },
+    "S7": {
+      "state": "done",
+      "command": "backfill from existing artifacts (2026-11-27)",
+      "timestamp": "2026-11-27T10:16:18"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    },
+    "S9": {
+      "state": "done",
+      "command": "python -X utf8 tools/pipeline/make_hires_timeline.py leap-like-a-fish; python -X utf8 tools/local_depth_hires.py leap-like-a-fish --fps 60 --ssaa 2.0 --outdir 02-mv/leap-like-a-fish/depth_local1080; python -X utf8 tools/render_mv.py 02-mv/leap-like-a-fish/timeline_hires.json --height 1080 --depth-dir 02-mv/leap-like-a-fish/depth_local1080 --out 02-mv/leap-like-a-fish/preview/mv_local_depth_1080p.mp4",
+      "timestamp": "2026-11-29T09:57:08"
+    },
+    "G3": {
+      "state": "done",
+      "command": "approve leap-like-a-fish G3 --user-approved",
+      "timestamp": "2026-11-29T09:57:39",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-11-29T09:57:39",
+      "note": "使用者 2026-11-29 看過 1080p（preview/mv_local_depth_1080p.mp4）後說：四本都可以"
+    }
+  }
+}

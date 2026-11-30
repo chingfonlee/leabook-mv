@@ -1,0 +1,18 @@
+3 clips to render at 480p, fps 60, ssaa 2.0: [1, 5, 7]
+start attempt 1/6 failed (START_FAILED: 沒有開到 VM，不啟動 watchdog); retry in 60 s
+VM started: ['NVIDIA L4, 23034 MiB, 580.82.07']
+PUTDIR OK -> /content/book (4 files)
+PUTDIR OK -> /content/colab_setup (20 files)
+BG OK
+[report] total_sec=61
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 1.2 min
+BG OK
+rendered=3 skipped=0 total_sec=37
+ALL_DONE
+WAIT OK (ALL_DONE) after 0.7 min
+GETDIR OK /content/deliver/depth -> 02-mv\if-normals-story\depth_gpu480_test3 sha256 464fdec8fb2794a124af9d71c18673614bea30ee2827a3494a020b6c90b4fe55 files=3
+subprocess.TimeoutExpired: Command '['C:\\Users\\user\\.local\\bin\\colab.EXE', 'exec', '-s', 'book']' timed out after 300 seconds
+sessions: [colab] No active sessions found on server.
+units 520.24 -> 519.29 (used 0.95)
+BOOK_DEPTH_OK

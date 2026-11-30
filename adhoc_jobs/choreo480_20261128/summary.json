@@ -1,0 +1,5657 @@
+{
+  "status": "complete",
+  "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+  "height": 480,
+  "fps": 60,
+  "books": [
+    {
+      "book": "dear-xiao-yangtao",
+      "title": "親愛的小楊桃",
+      "technical_validation": "passed",
+      "visual_acceptance": "pending user review",
+      "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+      "profile": {
+        "style": "柔和彩色鉛筆、背景單純、主體大",
+        "depth_model": "small",
+        "depth_method": "depthflow",
+        "stretch_max": 1.5,
+        "tested": "2026-11-28 p03/p01（1080）＋全書 34 鏡頭破圖檢查",
+        "notes": "large 只多分開手指；fusion 略銳利但無實益；1.5% 時 12/34 鏡頭被調降，目視拉伸消失"
+      },
+      "actions": [
+        {
+          "note": "沿用既有 camera_script.json，未重跑規劃器。"
+        },
+        {
+          "note": "沿用已套用的破圖檢查，未重跑。"
+        },
+        {
+          "note": "沿用本次對話先前已完成的小楊桃 34 鏡；未覆蓋任何既有深度圖或影片。原渲染 248.05 秒。"
+        }
+      ],
+      "shot_count": 34,
+      "npy_count": 34,
+      "shot_mp4_count": 34,
+      "grid": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1440,
+            "height": 6408,
+            "r_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "7.166667"
+        }
+      },
+      "depth_shapes": [
+        [
+          448,
+          518
+        ],
+        [
+          518,
+          462
+        ],
+        [
+          518,
+          476
+        ],
+        [
+          518,
+          518
+        ],
+        [
+          518,
+          616
+        ],
+        [
+          518,
+          910
+        ]
+      ],
+      "flags": {
+        "FIX": [
+          {
+            "shot_id": "S007",
+            "page_id": "p08",
+            "first_pct": 2.41,
+            "last_pct": 1.28
+          },
+          {
+            "shot_id": "S008",
+            "page_id": "p15",
+            "first_pct": 3.9,
+            "last_pct": 0.8
+          },
+          {
+            "shot_id": "S011",
+            "page_id": "p16",
+            "first_pct": 1.61,
+            "last_pct": 0.65
+          },
+          {
+            "shot_id": "S016",
+            "page_id": "p12",
+            "first_pct": 1.52,
+            "last_pct": 0.34
+          },
+          {
+            "shot_id": "S017",
+            "page_id": "p18",
+            "first_pct": 3.69,
+            "last_pct": 1.18
+          },
+          {
+            "shot_id": "S020",
+            "page_id": "p15",
+            "first_pct": 2.63,
+            "last_pct": 1.09
+          },
+          {
+            "shot_id": "S021",
+            "page_id": "p05",
+            "first_pct": 3.11,
+            "last_pct": 0.82
+          },
+          {
+            "shot_id": "S026",
+            "page_id": "p12",
+            "first_pct": 1.52,
+            "last_pct": 0.33
+          },
+          {
+            "shot_id": "S027",
+            "page_id": "p18",
+            "first_pct": 3.69,
+            "last_pct": 1.18
+          },
+          {
+            "shot_id": "S028",
+            "page_id": "p14",
+            "first_pct": 2.03,
+            "last_pct": 0.97
+          },
+          {
+            "shot_id": "S029",
+            "page_id": "p13",
+            "first_pct": 1.93,
+            "last_pct": 0.82
+          },
+          {
+            "shot_id": "S031",
+            "page_id": "p10",
+            "first_pct": 3.51,
+            "last_pct": 0.93
+          }
+        ],
+        "THN": [],
+        "!!": []
+      },
+      "move_counts": {
+        "breathing": 1,
+        "drift": 5,
+        "push_in": 2,
+        "focus_shift": 4,
+        "diagonal_push": 9,
+        "micro_orbit": 5,
+        "dolly_zoom": 2,
+        "rise": 3,
+        "depth_reveal": 2,
+        "pull_out": 1
+      },
+      "warnings": [
+        "shot_01: depth [448, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_02: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_03: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_04: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_05: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_06: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_07: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_08: depth [518, 462] matches cached processor, outside prompt short-side 504–518",
+        "shot_09: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_10: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_11: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_12: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_13: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_15: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_16: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_18: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_19: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_20: depth [518, 462] matches cached processor, outside prompt short-side 504–518",
+        "shot_21: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_22: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_23: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_25: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_26: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_28: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_29: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_30: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_31: depth [518, 476] matches cached processor, outside prompt short-side 504–518",
+        "shot_32: depth [448, 518] matches cached processor, outside prompt short-side 504–518"
+      ],
+      "frames": [],
+      "output": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\dear-xiao-yangtao\\depth_choreo480",
+      "check_dir": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\dear-xiao-yangtao\\preview\\codex_check\\batch_20261128",
+      "shots": [
+        {
+          "shot_id": "S000",
+          "page_id": "p01",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            910
+          ],
+          "depth_range": [
+            0.005907690152525902,
+            0.9997693300247192
+          ],
+          "video": {
+            "width": 846,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.600000",
+            "nb_frames": "576"
+          },
+          "expected_duration": 9.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S001",
+          "page_id": "p01b",
+          "move": "drift",
+          "depth_shape": [
+            448,
+            518
+          ],
+          "depth_range": [
+            0.07452301681041718,
+            0.999338686466217
+          ],
+          "video": {
+            "width": 560,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.600000",
+            "nb_frames": "576"
+          },
+          "expected_duration": 9.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S002",
+          "page_id": "p10",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.013065540231764317,
+            0.999881386756897
+          ],
+          "video": {
+            "width": 438,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "10.100000",
+            "nb_frames": "606"
+          },
+          "expected_duration": 10.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S003",
+          "page_id": "p03",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0,
+            0.9999490976333618
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S004",
+          "page_id": "p05",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0001468478876631707,
+            0.999199628829956
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S005",
+          "page_id": "p06",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0018900245195254683,
+            0.9993555545806885
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.000000",
+            "nb_frames": "540"
+          },
+          "expected_duration": 9.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S006",
+          "page_id": "p07",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.06354805082082748,
+            0.9998655915260315
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S007",
+          "page_id": "p08",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0007106467965058982,
+            0.9999692440032959
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          },
+          "expected_duration": 7.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S008",
+          "page_id": "p15",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            462
+          ],
+          "depth_range": [
+            0.03865448385477066,
+            0.9998698234558105
+          ],
+          "video": {
+            "width": 426,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.000000",
+            "nb_frames": "540"
+          },
+          "expected_duration": 9.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S009",
+          "page_id": "p14",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.00023660052102059126,
+            0.9997638463973999
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S010",
+          "page_id": "p09",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0007043997175060213,
+            0.9999308586120605
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S011",
+          "page_id": "p16",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.022995149716734886,
+            0.9998657703399658
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S012",
+          "page_id": "p11",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0021619803737848997,
+            0.9992453455924988
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S013",
+          "page_id": "p04",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0012359211686998606,
+            0.9998718500137329
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S014",
+          "page_id": "p17",
+          "move": "dolly_zoom",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0008033915073610842,
+            0.9994326829910278
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.100000",
+            "nb_frames": "546"
+          },
+          "expected_duration": 9.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S015",
+          "page_id": "p13",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.001703555230051279,
+            0.9999600052833557
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S016",
+          "page_id": "p12",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.002292679389938712,
+            0.9999232292175293
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.500000",
+            "nb_frames": "570"
+          },
+          "expected_duration": 9.5,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S017",
+          "page_id": "p18",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.0011772095458582044,
+            0.9999176263809204
+          ],
+          "video": {
+            "width": 574,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.500000",
+            "nb_frames": "510"
+          },
+          "expected_duration": 8.5,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S018",
+          "page_id": "p10",
+          "move": "depth_reveal",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.013065540231764317,
+            0.999881386756897
+          ],
+          "video": {
+            "width": 438,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.700000",
+            "nb_frames": "522"
+          },
+          "expected_duration": 8.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S019",
+          "page_id": "p03",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0,
+            0.9999490976333618
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S020",
+          "page_id": "p15",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            462
+          ],
+          "depth_range": [
+            0.03865448385477066,
+            0.9998698234558105
+          ],
+          "video": {
+            "width": 426,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.200000",
+            "nb_frames": "492"
+          },
+          "expected_duration": 8.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S021",
+          "page_id": "p05",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0001468478876631707,
+            0.999199628829956
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "11.800000",
+            "nb_frames": "708"
+          },
+          "expected_duration": 11.8,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S022",
+          "page_id": "p11",
+          "move": "dolly_zoom",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0021619803737848997,
+            0.9992453455924988
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.700000",
+            "nb_frames": "522"
+          },
+          "expected_duration": 8.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S023",
+          "page_id": "p16",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.022995149716734886,
+            0.9998657703399658
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.000000",
+            "nb_frames": "540"
+          },
+          "expected_duration": 9.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S024",
+          "page_id": "p17",
+          "move": "depth_reveal",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0008033915073610842,
+            0.9994326829910278
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.600000",
+            "nb_frames": "576"
+          },
+          "expected_duration": 9.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S025",
+          "page_id": "p04",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0012359211686998606,
+            0.9998718500137329
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S026",
+          "page_id": "p12",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.002292679389938712,
+            0.9999232292175293
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.100000",
+            "nb_frames": "546"
+          },
+          "expected_duration": 9.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S027",
+          "page_id": "p18",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.0011772095458582044,
+            0.9999176263809204
+          ],
+          "video": {
+            "width": 574,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          },
+          "expected_duration": 7.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S028",
+          "page_id": "p14",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.00023660052102059126,
+            0.9997638463973999
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.700000",
+            "nb_frames": "522"
+          },
+          "expected_duration": 8.7,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S029",
+          "page_id": "p13",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.001703555230051279,
+            0.9999600052833557
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.600000",
+            "nb_frames": "576"
+          },
+          "expected_duration": 9.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S030",
+          "page_id": "p09",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.0007043997175060213,
+            0.9999308586120605
+          ],
+          "video": {
+            "width": 442,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S031",
+          "page_id": "p10",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            476
+          ],
+          "depth_range": [
+            0.013065540231764317,
+            0.999881386756897
+          ],
+          "video": {
+            "width": 438,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S032",
+          "page_id": "p01b",
+          "move": "diagonal_push",
+          "depth_shape": [
+            448,
+            518
+          ],
+          "depth_range": [
+            0.07452301681041718,
+            0.999338686466217
+          ],
+          "video": {
+            "width": 560,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.200000",
+            "nb_frames": "432"
+          },
+          "expected_duration": 7.2,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S033",
+          "page_id": "p01",
+          "move": "pull_out",
+          "depth_shape": [
+            518,
+            910
+          ],
+          "depth_range": [
+            0.005907690152525902,
+            0.9997693300247192
+          ],
+          "video": {
+            "width": 846,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "24.366667",
+            "nb_frames": "1462"
+          },
+          "expected_duration": 24.36,
+          "flag": "OK"
+        }
+      ]
+    },
+    {
+      "book": "the-place-i-want-to-go-back-to-isnt-called-home",
+      "title": "我想回去的地方不叫家",
+      "technical_validation": "passed",
+      "visual_acceptance": "pending user review",
+      "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+      "profile": {
+        "style": "墨線水彩、高反差、景深大、人群多",
+        "depth_model": "large",
+        "depth_method": "depthflow",
+        "stretch_max": 3.0,
+        "tested": "2026-11-28 p09/p12/p10（1080）",
+        "notes": "large 明顯多出人群與建築層次；fusion 在粗墨線上產生鋸齒，勿用；一般運鏡拉伸 2–5%，1.5% 會把人群鏡頭壓到幾乎不動"
+      },
+      "actions": [
+        {
+          "note": "沿用既有 camera_script.json，未重跑規劃器。"
+        },
+        {
+          "command": [
+            "tools/camera_stretch_check.py",
+            "02-mv/the-place-i-want-to-go-back-to-isnt-called-home/camera_script.json",
+            "--apply"
+          ],
+          "seconds": 127.21
+        },
+        {
+          "command": [
+            "tools/camera_render_local.py",
+            "02-mv/the-place-i-want-to-go-back-to-isnt-called-home/camera_script.json",
+            "--height",
+            "480",
+            "--fps",
+            "60"
+          ],
+          "seconds": 259.15
+        }
+      ],
+      "shot_count": 42,
+      "npy_count": 42,
+      "shot_mp4_count": 42,
+      "grid": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1440,
+            "height": 7476,
+            "r_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "3.466667"
+        }
+      },
+      "depth_shapes": [
+        [
+          504,
+          518
+        ],
+        [
+          518,
+          322
+        ],
+        [
+          518,
+          504
+        ],
+        [
+          518,
+          686
+        ],
+        [
+          518,
+          826
+        ]
+      ],
+      "flags": {
+        "FIX": [
+          {
+            "shot_id": "S002",
+            "page_id": "p11",
+            "first_pct": 3.19,
+            "last_pct": 2.3
+          },
+          {
+            "shot_id": "S005",
+            "page_id": "p05",
+            "first_pct": 3.56,
+            "last_pct": 2.75
+          },
+          {
+            "shot_id": "S014",
+            "page_id": "p11",
+            "first_pct": 4.74,
+            "last_pct": 2.53
+          },
+          {
+            "shot_id": "S016",
+            "page_id": "p16",
+            "first_pct": 6.66,
+            "last_pct": 2.53
+          },
+          {
+            "shot_id": "S018",
+            "page_id": "p05",
+            "first_pct": 3.85,
+            "last_pct": 2.68
+          },
+          {
+            "shot_id": "S019",
+            "page_id": "p14",
+            "first_pct": 3.39,
+            "last_pct": 2.8
+          },
+          {
+            "shot_id": "S020",
+            "page_id": "p03",
+            "first_pct": 3.8,
+            "last_pct": 2.71
+          },
+          {
+            "shot_id": "S027",
+            "page_id": "p17",
+            "first_pct": 4.23,
+            "last_pct": 2.18
+          },
+          {
+            "shot_id": "S028",
+            "page_id": "p16",
+            "first_pct": 6.66,
+            "last_pct": 2.53
+          },
+          {
+            "shot_id": "S031",
+            "page_id": "p03",
+            "first_pct": 6.7,
+            "last_pct": 2.03
+          },
+          {
+            "shot_id": "S036",
+            "page_id": "p16",
+            "first_pct": 5.74,
+            "last_pct": 2.77
+          }
+        ],
+        "THN": [],
+        "!!": []
+      },
+      "move_counts": {
+        "breathing": 4,
+        "drift": 9,
+        "push_in": 3,
+        "micro_orbit": 2,
+        "diagonal_push": 6,
+        "tremble": 3,
+        "depth_reveal": 2,
+        "dolly_zoom": 2,
+        "rise": 4,
+        "focus_shift": 5,
+        "sink": 1,
+        "pull_out": 1
+      },
+      "warnings": [
+        "shot_00: depth [518, 322] matches cached processor, outside prompt short-side 504–518",
+        "shot_38: depth [518, 322] matches cached processor, outside prompt short-side 504–518"
+      ],
+      "frames": [],
+      "output": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-place-i-want-to-go-back-to-isnt-called-home\\depth_choreo480",
+      "check_dir": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-place-i-want-to-go-back-to-isnt-called-home\\preview\\codex_check\\batch_20261128",
+      "shots": [
+        {
+          "shot_id": "S000",
+          "page_id": "p02",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            322
+          ],
+          "depth_range": [
+            0.004650923423469067,
+            0.9987644553184509
+          ],
+          "video": {
+            "width": 292,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S001",
+          "page_id": "p17",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0011283744825050235,
+            0.9997902512550354
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.100000",
+            "nb_frames": "546"
+          },
+          "expected_duration": 9.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S002",
+          "page_id": "p11",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.996508777141571
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S003",
+          "page_id": "p03",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999152421951294
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.300000",
+            "nb_frames": "498"
+          },
+          "expected_duration": 8.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S004",
+          "page_id": "p04",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998372197151184
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.500000",
+            "nb_frames": "330"
+          },
+          "expected_duration": 5.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S005",
+          "page_id": "p05",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9993274807929993
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S006",
+          "page_id": "p10",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00029688156791962683,
+            0.9997510313987732
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.100000",
+            "nb_frames": "306"
+          },
+          "expected_duration": 5.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S007",
+          "page_id": "p09",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9654404520988464
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.700000",
+            "nb_frames": "282"
+          },
+          "expected_duration": 4.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S008",
+          "page_id": "p07",
+          "move": "tremble",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9996536374092102
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S009",
+          "page_id": "p06",
+          "move": "depth_reveal",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998825192451477
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.700000",
+            "nb_frames": "282"
+          },
+          "expected_duration": 4.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S010",
+          "page_id": "p12",
+          "move": "tremble",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998165369033813
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S011",
+          "page_id": "p15",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999115467071533
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S012",
+          "page_id": "p17",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0011283744825050235,
+            0.9997902512550354
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.600000",
+            "nb_frames": "396"
+          },
+          "expected_duration": 6.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S013",
+          "page_id": "p08",
+          "move": "dolly_zoom",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0011121075367555022,
+            0.9993153214454651
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.100000",
+            "nb_frames": "306"
+          },
+          "expected_duration": 5.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S014",
+          "page_id": "p11",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.996508777141571
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.800000",
+            "nb_frames": "408"
+          },
+          "expected_duration": 6.8,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S015",
+          "page_id": "p13",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0002718138275668025,
+            0.9998641014099121
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S016",
+          "page_id": "p16",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            686
+          ],
+          "depth_range": [
+            0.0,
+            0.99933260679245
+          ],
+          "video": {
+            "width": 634,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.300000",
+            "nb_frames": "498"
+          },
+          "expected_duration": 8.3,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S017",
+          "page_id": "p04",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998372197151184
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S018",
+          "page_id": "p05",
+          "move": "sink",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9993274807929993
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.300000",
+            "nb_frames": "498"
+          },
+          "expected_duration": 8.3,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S019",
+          "page_id": "p14",
+          "move": "depth_reveal",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0001792349066818133,
+            0.9988088607788086
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S020",
+          "page_id": "p03",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999152421951294
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.800000",
+            "nb_frames": "528"
+          },
+          "expected_duration": 8.8,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S021",
+          "page_id": "p07",
+          "move": "rise",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9996536374092102
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.500000",
+            "nb_frames": "510"
+          },
+          "expected_duration": 8.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S022",
+          "page_id": "p10",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00029688156791962683,
+            0.9997510313987732
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S023",
+          "page_id": "p01b",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            826
+          ],
+          "depth_range": [
+            0.0,
+            0.9996113181114197
+          ],
+          "video": {
+            "width": 762,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.300000",
+            "nb_frames": "258"
+          },
+          "expected_duration": 4.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S024",
+          "page_id": "p12",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998165369033813
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          },
+          "expected_duration": 7.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S025",
+          "page_id": "p09",
+          "move": "tremble",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9654404520988464
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.900000",
+            "nb_frames": "474"
+          },
+          "expected_duration": 7.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S026",
+          "page_id": "p06",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998825192451477
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.100000",
+            "nb_frames": "306"
+          },
+          "expected_duration": 5.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S027",
+          "page_id": "p17",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0011283744825050235,
+            0.9997902512550354
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.800000",
+            "nb_frames": "408"
+          },
+          "expected_duration": 6.8,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S028",
+          "page_id": "p16",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            686
+          ],
+          "depth_range": [
+            0.0,
+            0.99933260679245
+          ],
+          "video": {
+            "width": 634,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.200000",
+            "nb_frames": "432"
+          },
+          "expected_duration": 7.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S029",
+          "page_id": "p08",
+          "move": "breathing",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0011121075367555022,
+            0.9993153214454651
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "3.500000",
+            "nb_frames": "210"
+          },
+          "expected_duration": 3.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S030",
+          "page_id": "p15",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999115467071533
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.300000",
+            "nb_frames": "498"
+          },
+          "expected_duration": 8.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S031",
+          "page_id": "p03",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999152421951294
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.200000",
+            "nb_frames": "432"
+          },
+          "expected_duration": 7.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S032",
+          "page_id": "p17",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0011283744825050235,
+            0.9997902512550354
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S033",
+          "page_id": "p12",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998165369033813
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S034",
+          "page_id": "p09",
+          "move": "dolly_zoom",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9654404520988464
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S035",
+          "page_id": "p14",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0001792349066818133,
+            0.9988088607788086
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.200000",
+            "nb_frames": "492"
+          },
+          "expected_duration": 8.2,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S036",
+          "page_id": "p16",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            686
+          ],
+          "depth_range": [
+            0.0,
+            0.99933260679245
+          ],
+          "video": {
+            "width": 634,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S037",
+          "page_id": "p10",
+          "move": "breathing",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00029688156791962683,
+            0.9997510313987732
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.700000",
+            "nb_frames": "282"
+          },
+          "expected_duration": 4.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S038",
+          "page_id": "p02",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            322
+          ],
+          "depth_range": [
+            0.004650923423469067,
+            0.9987644553184509
+          ],
+          "video": {
+            "width": 292,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.200000",
+            "nb_frames": "552"
+          },
+          "expected_duration": 9.2,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S039",
+          "page_id": "p07",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9996536374092102
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S040",
+          "page_id": "p17",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0011283744825050235,
+            0.9997902512550354
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "10.600000",
+            "nb_frames": "636"
+          },
+          "expected_duration": 10.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S041",
+          "page_id": "p01b",
+          "move": "pull_out",
+          "depth_shape": [
+            518,
+            826
+          ],
+          "depth_range": [
+            0.0,
+            0.9996113181114197
+          ],
+          "video": {
+            "width": 762,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "13.683333",
+            "nb_frames": "821"
+          },
+          "expected_duration": 13.68,
+          "flag": "OK"
+        }
+      ]
+    },
+    {
+      "book": "bouncing-jumping-me",
+      "title": "蹦蹦跳跳的我",
+      "technical_validation": "passed",
+      "visual_acceptance": "pending user review",
+      "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+      "profile": {
+        "style": "柔和水彩＋鉛筆、暖色或單色素描、背景單純",
+        "depth_model": "small",
+        "depth_method": "depthflow",
+        "stretch_max": 1.5,
+        "tested": "2026-11-28 style probe p16/p01/p11b",
+        "notes": "一般頁同小楊桃：3–5% 膝蓋腳邊拉伸，約 2% 微見，1–1.5% 乾淨；large 無益（p01 把牆影變亮帶）。p16 排球網＝細線結構，任何橫移都撕裂網線 → 破圖檢查會改用 push_in"
+      },
+      "actions": [
+        {
+          "note": "沿用既有 camera_script.json，未重跑規劃器。"
+        },
+        {
+          "command": [
+            "tools/camera_stretch_check.py",
+            "02-mv/bouncing-jumping-me/camera_script.json",
+            "--apply"
+          ],
+          "seconds": 150.25
+        },
+        {
+          "command": [
+            "tools/camera_render_local.py",
+            "02-mv/bouncing-jumping-me/camera_script.json",
+            "--height",
+            "480",
+            "--fps",
+            "60"
+          ],
+          "seconds": 192.64
+        }
+      ],
+      "shot_count": 35,
+      "npy_count": 35,
+      "shot_mp4_count": 35,
+      "grid": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1440,
+            "height": 6408,
+            "r_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "3.966667"
+        }
+      },
+      "depth_shapes": [
+        [
+          490,
+          518
+        ],
+        [
+          504,
+          518
+        ],
+        [
+          518,
+          182
+        ],
+        [
+          518,
+          518
+        ]
+      ],
+      "flags": {
+        "FIX": [
+          {
+            "shot_id": "S001",
+            "page_id": "p03",
+            "first_pct": 1.61,
+            "last_pct": 1.13
+          },
+          {
+            "shot_id": "S002",
+            "page_id": "p05",
+            "first_pct": 2.2,
+            "last_pct": 1.26
+          },
+          {
+            "shot_id": "S006",
+            "page_id": "p09",
+            "first_pct": 9.7,
+            "last_pct": 1.41
+          },
+          {
+            "shot_id": "S008",
+            "page_id": "p06",
+            "first_pct": 1.97,
+            "last_pct": 1.35
+          },
+          {
+            "shot_id": "S012",
+            "page_id": "p10",
+            "first_pct": 4.71,
+            "last_pct": 1.3
+          },
+          {
+            "shot_id": "S018",
+            "page_id": "p10",
+            "first_pct": 1.58,
+            "last_pct": 1.24
+          },
+          {
+            "shot_id": "S019",
+            "page_id": "p08",
+            "first_pct": 1.5,
+            "last_pct": 1.27
+          },
+          {
+            "shot_id": "S020",
+            "page_id": "p14",
+            "first_pct": 5.61,
+            "last_pct": 1.46
+          },
+          {
+            "shot_id": "S021",
+            "page_id": "p11",
+            "first_pct": 7.51,
+            "last_pct": 1.26
+          },
+          {
+            "shot_id": "S023",
+            "page_id": "p15",
+            "first_pct": 2.95,
+            "last_pct": 1.12
+          },
+          {
+            "shot_id": "S025",
+            "page_id": "p14",
+            "first_pct": 2.65,
+            "last_pct": 1.28
+          },
+          {
+            "shot_id": "S028",
+            "page_id": "p07",
+            "first_pct": 1.66,
+            "last_pct": 0.94
+          },
+          {
+            "shot_id": "S029",
+            "page_id": "p05",
+            "first_pct": 4.4,
+            "last_pct": 1.17
+          },
+          {
+            "shot_id": "S030",
+            "page_id": "p16",
+            "first_pct": 4.65,
+            "last_pct": 1.39
+          }
+        ],
+        "THN": [
+          {
+            "shot_id": "S003",
+            "page_id": "p11",
+            "first_pct": 5.85,
+            "last_pct": 2.63
+          },
+          {
+            "shot_id": "S010",
+            "page_id": "p16",
+            "first_pct": 16.04,
+            "last_pct": 4.47
+          },
+          {
+            "shot_id": "S011",
+            "page_id": "p09",
+            "first_pct": 9.75,
+            "last_pct": 2.45
+          },
+          {
+            "shot_id": "S026",
+            "page_id": "p09",
+            "first_pct": 9.29,
+            "last_pct": 2.42
+          },
+          {
+            "shot_id": "S027",
+            "page_id": "p11",
+            "first_pct": 5.88,
+            "last_pct": 2.62
+          }
+        ],
+        "!!": []
+      },
+      "move_counts": {
+        "breathing": 4,
+        "drift": 4,
+        "push_in": 9,
+        "micro_orbit": 3,
+        "depth_reveal": 3,
+        "focus_shift": 3,
+        "float": 2,
+        "rise": 1,
+        "diagonal_push": 1,
+        "pull_out": 3,
+        "hold": 2
+      },
+      "warnings": [
+        "shot_00: depth [490, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_33: depth [518, 182] matches cached processor, outside prompt short-side 504–518"
+      ],
+      "frames": [
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S003_p11_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S003_p11_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S003_p11_3.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S010_p16_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S010_p16_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S010_p16_3.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S011_p09_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S011_p09_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S011_p09_3.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S026_p09_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S026_p09_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S026_p09_3.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S027_p11_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S027_p11_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128\\S027_p11_3.jpg"
+      ],
+      "output": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\depth_choreo480",
+      "check_dir": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\bouncing-jumping-me\\preview\\codex_check\\batch_20261128",
+      "shots": [
+        {
+          "shot_id": "S000",
+          "page_id": "p01",
+          "move": "breathing",
+          "depth_shape": [
+            490,
+            518
+          ],
+          "depth_range": [
+            0.0002460966643411666,
+            0.9999599456787109
+          ],
+          "video": {
+            "width": 502,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.600000",
+            "nb_frames": "576"
+          },
+          "expected_duration": 9.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S001",
+          "page_id": "p03",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.01657952554523945,
+            0.9994603991508484
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S002",
+          "page_id": "p05",
+          "move": "breathing",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9987836480140686
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S003",
+          "page_id": "p11",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998773336410522
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.800000",
+            "nb_frames": "468"
+          },
+          "expected_duration": 7.8,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S004",
+          "page_id": "p04",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0005982677103020251,
+            0.9999798536300659
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S005",
+          "page_id": "p08",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9981476664543152
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.200000",
+            "nb_frames": "492"
+          },
+          "expected_duration": 8.2,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S006",
+          "page_id": "p09",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9992207884788513
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.100000",
+            "nb_frames": "426"
+          },
+          "expected_duration": 7.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S007",
+          "page_id": "p07",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.005588633939623833,
+            0.9998649954795837
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.900000",
+            "nb_frames": "294"
+          },
+          "expected_duration": 4.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S008",
+          "page_id": "p06",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.003939369227737188,
+            0.9997277855873108
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.900000",
+            "nb_frames": "354"
+          },
+          "expected_duration": 5.9,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S009",
+          "page_id": "p12",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.001004028134047985,
+            0.9991934895515442
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S010",
+          "page_id": "p16",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.999940812587738
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S011",
+          "page_id": "p09",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9992207884788513
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.200000",
+            "nb_frames": "312"
+          },
+          "expected_duration": 5.2,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S012",
+          "page_id": "p10",
+          "move": "depth_reveal",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00032113693305291235,
+            0.9993668794631958
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.100000",
+            "nb_frames": "306"
+          },
+          "expected_duration": 5.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S013",
+          "page_id": "p08",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9981476664543152
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.900000",
+            "nb_frames": "294"
+          },
+          "expected_duration": 4.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S014",
+          "page_id": "p03b",
+          "move": "float",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.002395437564700842,
+            0.9999156594276428
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.300000",
+            "nb_frames": "318"
+          },
+          "expected_duration": 5.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S015",
+          "page_id": "p05b",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.005173348356038332,
+            0.9999712109565735
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.900000",
+            "nb_frames": "294"
+          },
+          "expected_duration": 4.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S016",
+          "page_id": "p07b",
+          "move": "float",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.002066981978714466,
+            0.999977171421051
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.900000",
+            "nb_frames": "294"
+          },
+          "expected_duration": 4.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S017",
+          "page_id": "p09b",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.006381568964570761,
+            0.9999532699584961
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.700000",
+            "nb_frames": "282"
+          },
+          "expected_duration": 4.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S018",
+          "page_id": "p10",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00032113693305291235,
+            0.9993668794631958
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.000000",
+            "nb_frames": "240"
+          },
+          "expected_duration": 4.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S019",
+          "page_id": "p08",
+          "move": "depth_reveal",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9981476664543152
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S020",
+          "page_id": "p14",
+          "move": "rise",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0006469051004387438,
+            0.9999871850013733
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.300000",
+            "nb_frames": "258"
+          },
+          "expected_duration": 4.3,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S021",
+          "page_id": "p11",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998773336410522
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S022",
+          "page_id": "p13",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999867677688599
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.100000",
+            "nb_frames": "306"
+          },
+          "expected_duration": 5.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S023",
+          "page_id": "p15",
+          "move": "depth_reveal",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0021151145920157433,
+            0.9998679757118225
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.000000",
+            "nb_frames": "300"
+          },
+          "expected_duration": 5.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S024",
+          "page_id": "p12",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.001004028134047985,
+            0.9991934895515442
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.000000",
+            "nb_frames": "300"
+          },
+          "expected_duration": 5.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S025",
+          "page_id": "p14",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0006469051004387438,
+            0.9999871850013733
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.500000",
+            "nb_frames": "330"
+          },
+          "expected_duration": 5.5,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S026",
+          "page_id": "p09",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9992207884788513
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.700000",
+            "nb_frames": "282"
+          },
+          "expected_duration": 4.7,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S027",
+          "page_id": "p11",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998773336410522
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.300000",
+            "nb_frames": "318"
+          },
+          "expected_duration": 5.3,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S028",
+          "page_id": "p07",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.005588633939623833,
+            0.9998649954795837
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.000000",
+            "nb_frames": "300"
+          },
+          "expected_duration": 5.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S029",
+          "page_id": "p05",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9987836480140686
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.900000",
+            "nb_frames": "294"
+          },
+          "expected_duration": 4.9,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S030",
+          "page_id": "p16",
+          "move": "pull_out",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.999940812587738
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S031",
+          "page_id": "p11b",
+          "move": "hold",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998064637184143
+          ],
+          "video": {
+            "width": 480,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S032",
+          "page_id": "p13",
+          "move": "pull_out",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999867677688599
+          ],
+          "video": {
+            "width": 492,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S033",
+          "page_id": "p01b",
+          "move": "hold",
+          "depth_shape": [
+            518,
+            182
+          ],
+          "depth_range": [
+            0.03039652667939663,
+            0.9997930526733398
+          ],
+          "video": {
+            "width": 172,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S034",
+          "page_id": "p18",
+          "move": "pull_out",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00040457735303789377,
+            0.9999651312828064
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        }
+      ],
+      "provisional_note": "c18 缺少 focus，沿用使用者「暫定」設定，尚未視為視覺核可。"
+    },
+    {
+      "book": "if-normals-story",
+      "title": "如果",
+      "technical_validation": "passed",
+      "visual_acceptance": "pending user review",
+      "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+      "profile": {
+        "style": "日系漫畫線稿、白底黑白或淡彩、圓框",
+        "depth_model": "small",
+        "depth_method": "depthflow",
+        "stretch_max": 1.2,
+        "tested": "2026-11-28 style probe p05/p01/p09",
+        "notes": "乾淨線條＋平塗最容易看出拉伸：1.4% 頭髮已拉絲、1.3% 椅背微見，≤1% 乾淨；large 讓平塗區多出深度牆、拉伸變多（p01 1.5→3.2%）"
+      },
+      "actions": [
+        {
+          "command": [
+            "tools/camera_planner.py",
+            "02-mv/if-normals-story/timeline.json",
+            "--seed",
+            "7"
+          ],
+          "seconds": 0.17
+        },
+        {
+          "command": [
+            "tools/camera_stretch_check.py",
+            "02-mv/if-normals-story/camera_script.json",
+            "--apply"
+          ],
+          "seconds": 66.05
+        },
+        {
+          "command": [
+            "tools/camera_render_local.py",
+            "02-mv/if-normals-story/camera_script.json",
+            "--height",
+            "480",
+            "--fps",
+            "60"
+          ],
+          "seconds": 159.31
+        }
+      ],
+      "shot_count": 26,
+      "npy_count": 26,
+      "shot_mp4_count": 26,
+      "grid": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1440,
+            "height": 4806,
+            "r_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "4.666667"
+        }
+      },
+      "depth_shapes": [
+        [
+          462,
+          518
+        ],
+        [
+          476,
+          518
+        ],
+        [
+          490,
+          518
+        ],
+        [
+          504,
+          518
+        ],
+        [
+          518,
+          462
+        ],
+        [
+          518,
+          504
+        ],
+        [
+          518,
+          518
+        ],
+        [
+          518,
+          616
+        ],
+        [
+          518,
+          644
+        ]
+      ],
+      "flags": {
+        "FIX": [
+          {
+            "shot_id": "S005",
+            "page_id": "p05",
+            "first_pct": 3.93,
+            "last_pct": 1.07
+          },
+          {
+            "shot_id": "S006",
+            "page_id": "p04",
+            "first_pct": 2.74,
+            "last_pct": 0.77
+          },
+          {
+            "shot_id": "S010",
+            "page_id": "p14",
+            "first_pct": 2.85,
+            "last_pct": 1.15
+          },
+          {
+            "shot_id": "S012",
+            "page_id": "p11",
+            "first_pct": 1.58,
+            "last_pct": 0.59
+          },
+          {
+            "shot_id": "S013",
+            "page_id": "p15",
+            "first_pct": 1.27,
+            "last_pct": 0.7
+          },
+          {
+            "shot_id": "S020",
+            "page_id": "p11",
+            "first_pct": 1.58,
+            "last_pct": 0.59
+          },
+          {
+            "shot_id": "S021",
+            "page_id": "p03",
+            "first_pct": 1.66,
+            "last_pct": 0.43
+          },
+          {
+            "shot_id": "S022",
+            "page_id": "p13",
+            "first_pct": 1.74,
+            "last_pct": 0.61
+          }
+        ],
+        "THN": [
+          {
+            "shot_id": "S001",
+            "page_id": "p02",
+            "first_pct": 4.22,
+            "last_pct": 1.96
+          }
+        ],
+        "!!": []
+      },
+      "move_counts": {
+        "breathing": 2,
+        "push_in": 3,
+        "drift": 6,
+        "heartbeat": 2,
+        "diagonal_push": 4,
+        "micro_orbit": 5,
+        "sink": 3,
+        "pull_out": 1
+      },
+      "warnings": [
+        "shot_01: depth [518, 462] matches cached processor, outside prompt short-side 504–518",
+        "shot_08: depth [462, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_09: depth [490, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_14: depth [476, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_18: depth [490, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_22: depth [476, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_25: depth [462, 518] matches cached processor, outside prompt short-side 504–518"
+      ],
+      "frames": [
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\if-normals-story\\preview\\codex_check\\batch_20261128\\S001_p02_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\if-normals-story\\preview\\codex_check\\batch_20261128\\S001_p02_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\if-normals-story\\preview\\codex_check\\batch_20261128\\S001_p02_3.jpg"
+      ],
+      "output": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\if-normals-story\\depth_choreo480",
+      "check_dir": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\if-normals-story\\preview\\codex_check\\batch_20261128",
+      "shots": [
+        {
+          "shot_id": "S000",
+          "page_id": "p01",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.01249194610863924,
+            0.9998531937599182
+          ],
+          "video": {
+            "width": 482,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "12.600000",
+            "nb_frames": "756"
+          },
+          "expected_duration": 12.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S001",
+          "page_id": "p02",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            462
+          ],
+          "depth_range": [
+            0.017869185656309128,
+            0.9962823390960693
+          ],
+          "video": {
+            "width": 428,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.000000",
+            "nb_frames": "420"
+          },
+          "expected_duration": 7.0,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S002",
+          "page_id": "p06",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.006137429736554623,
+            0.99985271692276
+          ],
+          "video": {
+            "width": 494,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S003",
+          "page_id": "p03",
+          "move": "heartbeat",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0,
+            0.999958872795105
+          ],
+          "video": {
+            "width": 470,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          },
+          "expected_duration": 7.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S004",
+          "page_id": "p08",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0015678064664825797,
+            0.9997080564498901
+          ],
+          "video": {
+            "width": 476,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S005",
+          "page_id": "p05",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.013514085672795773,
+            0.9996345639228821
+          ],
+          "video": {
+            "width": 488,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S006",
+          "page_id": "p04",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.002655231859534979,
+            0.9999412894248962
+          ],
+          "video": {
+            "width": 462,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.800000",
+            "nb_frames": "408"
+          },
+          "expected_duration": 6.8,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S007",
+          "page_id": "p07",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.07238996773958206,
+            0.9996780157089233
+          ],
+          "video": {
+            "width": 570,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S008",
+          "page_id": "p09",
+          "move": "micro_orbit",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.002211984945461154,
+            0.9979033470153809
+          ],
+          "video": {
+            "width": 534,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S009",
+          "page_id": "p10",
+          "move": "push_in",
+          "depth_shape": [
+            490,
+            518
+          ],
+          "depth_range": [
+            0.0023698792792856693,
+            0.9998275637626648
+          ],
+          "video": {
+            "width": 514,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "10.700000",
+            "nb_frames": "642"
+          },
+          "expected_duration": 10.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S010",
+          "page_id": "p14",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.002143107121810317,
+            0.9993261098861694
+          ],
+          "video": {
+            "width": 486,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.700000",
+            "nb_frames": "282"
+          },
+          "expected_duration": 4.7,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S011",
+          "page_id": "p12",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.018991583958268166,
+            0.9997681975364685
+          ],
+          "video": {
+            "width": 494,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.500000",
+            "nb_frames": "450"
+          },
+          "expected_duration": 7.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S012",
+          "page_id": "p11",
+          "move": "sink",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.004000775050371885,
+            0.9996602535247803
+          ],
+          "video": {
+            "width": 494,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S013",
+          "page_id": "p15",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.010455658659338951,
+            0.9999222159385681
+          ],
+          "video": {
+            "width": 466,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.800000",
+            "nb_frames": "528"
+          },
+          "expected_duration": 8.8,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S014",
+          "page_id": "p13",
+          "move": "heartbeat",
+          "depth_shape": [
+            476,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9997668266296387
+          ],
+          "video": {
+            "width": 518,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.000000",
+            "nb_frames": "360"
+          },
+          "expected_duration": 6.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S015",
+          "page_id": "p08",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0015678064664825797,
+            0.9997080564498901
+          ],
+          "video": {
+            "width": 476,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.900000",
+            "nb_frames": "474"
+          },
+          "expected_duration": 7.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S016",
+          "page_id": "p16a",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            644
+          ],
+          "depth_range": [
+            0.0011707377852872014,
+            0.9999408721923828
+          ],
+          "video": {
+            "width": 592,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S017",
+          "page_id": "p17",
+          "move": "breathing",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0031367556657642126,
+            0.9998316764831543
+          ],
+          "video": {
+            "width": 488,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "17.500000",
+            "nb_frames": "1050"
+          },
+          "expected_duration": 17.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S018",
+          "page_id": "p10",
+          "move": "micro_orbit",
+          "depth_shape": [
+            490,
+            518
+          ],
+          "depth_range": [
+            0.0023698792792856693,
+            0.9998275637626648
+          ],
+          "video": {
+            "width": 514,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "4.900000",
+            "nb_frames": "294"
+          },
+          "expected_duration": 4.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S019",
+          "page_id": "p12",
+          "move": "sink",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.018991583958268166,
+            0.9997681975364685
+          ],
+          "video": {
+            "width": 494,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.000000",
+            "nb_frames": "420"
+          },
+          "expected_duration": 7.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S020",
+          "page_id": "p11",
+          "move": "sink",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.004000775050371885,
+            0.9996602535247803
+          ],
+          "video": {
+            "width": 494,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.200000",
+            "nb_frames": "492"
+          },
+          "expected_duration": 8.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S021",
+          "page_id": "p03",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0,
+            0.999958872795105
+          ],
+          "video": {
+            "width": 470,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.700000",
+            "nb_frames": "522"
+          },
+          "expected_duration": 8.7,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S022",
+          "page_id": "p13",
+          "move": "drift",
+          "depth_shape": [
+            476,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9997668266296387
+          ],
+          "video": {
+            "width": 518,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.900000",
+            "nb_frames": "354"
+          },
+          "expected_duration": 5.9,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S023",
+          "page_id": "p07",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.07238996773958206,
+            0.9996780157089233
+          ],
+          "video": {
+            "width": 570,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.900000",
+            "nb_frames": "474"
+          },
+          "expected_duration": 7.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S024",
+          "page_id": "p15",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.010455658659338951,
+            0.9999222159385681
+          ],
+          "video": {
+            "width": 466,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S025",
+          "page_id": "p16b",
+          "move": "pull_out",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.00435215188190341,
+            0.9995526671409607
+          ],
+          "video": {
+            "width": 536,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "15.883333",
+            "nb_frames": "953"
+          },
+          "expected_duration": 15.88,
+          "flag": "OK"
+        }
+      ]
+    },
+    {
+      "book": "leap-like-a-fish",
+      "title": "像魚一樣跳躍",
+      "technical_validation": "passed",
+      "visual_acceptance": "pending user review",
+      "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+      "profile": {
+        "style": "水彩、風景與景深、柔邊、雨夜暗景、多格分鏡",
+        "depth_model": "large",
+        "depth_method": "depthflow",
+        "stretch_max": 1.5,
+        "tested": "2026-11-28 style probe p09/p06/p13",
+        "notes": "large 抓到車窗後的女孩（small 把窗當一片平面），值得用；p13 多格頁 2.6% 頭髮背部嚴重拉伸、1.7% 可接受；p09 手抓鐵網＝細線結構 → 改用 push_in"
+      },
+      "actions": [
+        {
+          "command": [
+            "tools/camera_planner.py",
+            "02-mv/leap-like-a-fish/timeline.json",
+            "--seed",
+            "7"
+          ],
+          "seconds": 0.43
+        },
+        {
+          "command": [
+            "tools/camera_stretch_check.py",
+            "02-mv/leap-like-a-fish/camera_script.json",
+            "--apply"
+          ],
+          "seconds": 122.46
+        },
+        {
+          "command": [
+            "tools/camera_render_local.py",
+            "02-mv/leap-like-a-fish/camera_script.json",
+            "--height",
+            "480",
+            "--fps",
+            "60"
+          ],
+          "seconds": 194.59
+        }
+      ],
+      "shot_count": 30,
+      "npy_count": 30,
+      "shot_mp4_count": 30,
+      "grid": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1440,
+            "height": 5340,
+            "r_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "5.366667"
+        }
+      },
+      "depth_shapes": [
+        [
+          504,
+          518
+        ],
+        [
+          518,
+          518
+        ],
+        [
+          518,
+          630
+        ],
+        [
+          518,
+          686
+        ],
+        [
+          518,
+          854
+        ]
+      ],
+      "flags": {
+        "FIX": [
+          {
+            "shot_id": "S003",
+            "page_id": "p09",
+            "first_pct": 3.71,
+            "last_pct": 1.49
+          },
+          {
+            "shot_id": "S004",
+            "page_id": "p05",
+            "first_pct": 2.61,
+            "last_pct": 1.24
+          },
+          {
+            "shot_id": "S008",
+            "page_id": "p03",
+            "first_pct": 2.47,
+            "last_pct": 1.25
+          },
+          {
+            "shot_id": "S010",
+            "page_id": "p14",
+            "first_pct": 2.9,
+            "last_pct": 0.99
+          },
+          {
+            "shot_id": "S011",
+            "page_id": "p12",
+            "first_pct": 1.57,
+            "last_pct": 0.63
+          },
+          {
+            "shot_id": "S012",
+            "page_id": "p10",
+            "first_pct": 3.17,
+            "last_pct": 1.23
+          },
+          {
+            "shot_id": "S013",
+            "page_id": "p16",
+            "first_pct": 4.46,
+            "last_pct": 1.43
+          },
+          {
+            "shot_id": "S014",
+            "page_id": "p01b",
+            "first_pct": 1.78,
+            "last_pct": 0.87
+          },
+          {
+            "shot_id": "S017",
+            "page_id": "p11",
+            "first_pct": 2.89,
+            "last_pct": 1.32
+          },
+          {
+            "shot_id": "S018",
+            "page_id": "p13",
+            "first_pct": 2.52,
+            "last_pct": 1.28
+          },
+          {
+            "shot_id": "S019",
+            "page_id": "p09",
+            "first_pct": 6.91,
+            "last_pct": 1.14
+          },
+          {
+            "shot_id": "S021",
+            "page_id": "p07",
+            "first_pct": 2.23,
+            "last_pct": 1.42
+          },
+          {
+            "shot_id": "S022",
+            "page_id": "p14",
+            "first_pct": 2.72,
+            "last_pct": 0.84
+          },
+          {
+            "shot_id": "S023",
+            "page_id": "p03",
+            "first_pct": 3.39,
+            "last_pct": 1.31
+          },
+          {
+            "shot_id": "S024",
+            "page_id": "p12",
+            "first_pct": 3.84,
+            "last_pct": 1.32
+          },
+          {
+            "shot_id": "S025",
+            "page_id": "p05",
+            "first_pct": 2.53,
+            "last_pct": 1.36
+          },
+          {
+            "shot_id": "S026",
+            "page_id": "p15",
+            "first_pct": 3.23,
+            "last_pct": 1.04
+          },
+          {
+            "shot_id": "S027",
+            "page_id": "p01",
+            "first_pct": 5.07,
+            "last_pct": 1.25
+          }
+        ],
+        "THN": [
+          {
+            "shot_id": "S009",
+            "page_id": "p08",
+            "first_pct": 8.17,
+            "last_pct": 1.62
+          }
+        ],
+        "!!": []
+      },
+      "move_counts": {
+        "breathing": 2,
+        "drift": 4,
+        "push_in": 5,
+        "micro_orbit": 3,
+        "sink": 1,
+        "focus_shift": 3,
+        "rise": 2,
+        "diagonal_push": 5,
+        "pull_out": 2,
+        "depth_reveal": 1,
+        "dolly_zoom": 1,
+        "hold": 1
+      },
+      "warnings": [],
+      "frames": [
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\leap-like-a-fish\\preview\\codex_check\\batch_20261128\\S009_p08_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\leap-like-a-fish\\preview\\codex_check\\batch_20261128\\S009_p08_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\leap-like-a-fish\\preview\\codex_check\\batch_20261128\\S009_p08_3.jpg"
+      ],
+      "output": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\leap-like-a-fish\\depth_choreo480",
+      "check_dir": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\leap-like-a-fish\\preview\\codex_check\\batch_20261128",
+      "shots": [
+        {
+          "shot_id": "S000",
+          "page_id": "p01",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            854
+          ],
+          "depth_range": [
+            0.0,
+            0.9998108148574829
+          ],
+          "video": {
+            "width": 794,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S001",
+          "page_id": "p01b",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            686
+          ],
+          "depth_range": [
+            0.0,
+            0.9995672106742859
+          ],
+          "video": {
+            "width": 640,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.400000",
+            "nb_frames": "564"
+          },
+          "expected_duration": 9.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S002",
+          "page_id": "p07",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0016618822701275349,
+            0.9998996257781982
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S003",
+          "page_id": "p09",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.997995913028717
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.000000",
+            "nb_frames": "540"
+          },
+          "expected_duration": 9.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S004",
+          "page_id": "p05",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999634623527527
+          ],
+          "video": {
+            "width": 498,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.700000",
+            "nb_frames": "402"
+          },
+          "expected_duration": 6.7,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S005",
+          "page_id": "p04",
+          "move": "sink",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9982755780220032
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.300000",
+            "nb_frames": "438"
+          },
+          "expected_duration": 7.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S006",
+          "page_id": "p06",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.999299168586731
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.300000",
+            "nb_frames": "558"
+          },
+          "expected_duration": 9.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S007",
+          "page_id": "p17",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0010801039170473814,
+            0.9998761415481567
+          ],
+          "video": {
+            "width": 486,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.800000",
+            "nb_frames": "348"
+          },
+          "expected_duration": 5.8,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S008",
+          "page_id": "p03",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998171329498291
+          ],
+          "video": {
+            "width": 474,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.200000",
+            "nb_frames": "552"
+          },
+          "expected_duration": 9.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S009",
+          "page_id": "p08",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9994111061096191
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.000000",
+            "nb_frames": "540"
+          },
+          "expected_duration": 9.0,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S010",
+          "page_id": "p14",
+          "move": "rise",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999566078186035
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.200000",
+            "nb_frames": "492"
+          },
+          "expected_duration": 8.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S011",
+          "page_id": "p12",
+          "move": "micro_orbit",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998432993888855
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.500000",
+            "nb_frames": "390"
+          },
+          "expected_duration": 6.5,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S012",
+          "page_id": "p10",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998461008071899
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.200000",
+            "nb_frames": "552"
+          },
+          "expected_duration": 9.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S013",
+          "page_id": "p16",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00144105008803308,
+            0.9993987083435059
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.300000",
+            "nb_frames": "378"
+          },
+          "expected_duration": 6.3,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S014",
+          "page_id": "p01b",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            686
+          ],
+          "depth_range": [
+            0.0,
+            0.9995672106742859
+          ],
+          "video": {
+            "width": 640,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.100000",
+            "nb_frames": "426"
+          },
+          "expected_duration": 7.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S015",
+          "page_id": "p02",
+          "move": "pull_out",
+          "depth_shape": [
+            518,
+            630
+          ],
+          "depth_range": [
+            0.0,
+            0.9997223615646362
+          ],
+          "video": {
+            "width": 590,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "11.400000",
+            "nb_frames": "684"
+          },
+          "expected_duration": 11.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S016",
+          "page_id": "p15",
+          "move": "push_in",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.003003924386575818,
+            0.9868034720420837
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.700000",
+            "nb_frames": "522"
+          },
+          "expected_duration": 8.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S017",
+          "page_id": "p11",
+          "move": "depth_reveal",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0020050164312124252,
+            0.9998804926872253
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S018",
+          "page_id": "p13",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0001578176743350923,
+            0.9997377395629883
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.000000",
+            "nb_frames": "360"
+          },
+          "expected_duration": 6.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S019",
+          "page_id": "p09",
+          "move": "focus_shift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.997995913028717
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S020",
+          "page_id": "p17",
+          "move": "dolly_zoom",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0010801039170473814,
+            0.9998761415481567
+          ],
+          "video": {
+            "width": 486,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.900000",
+            "nb_frames": "594"
+          },
+          "expected_duration": 9.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S021",
+          "page_id": "p07",
+          "move": "rise",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0016618822701275349,
+            0.9998996257781982
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "10.000000",
+            "nb_frames": "600"
+          },
+          "expected_duration": 10.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S022",
+          "page_id": "p14",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999566078186035
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.500000",
+            "nb_frames": "510"
+          },
+          "expected_duration": 8.5,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S023",
+          "page_id": "p03",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998171329498291
+          ],
+          "video": {
+            "width": 474,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.400000",
+            "nb_frames": "384"
+          },
+          "expected_duration": 6.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S024",
+          "page_id": "p12",
+          "move": "diagonal_push",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9998432993888855
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.400000",
+            "nb_frames": "564"
+          },
+          "expected_duration": 9.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S025",
+          "page_id": "p05",
+          "move": "breathing",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.0,
+            0.9999634623527527
+          ],
+          "video": {
+            "width": 498,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.400000",
+            "nb_frames": "324"
+          },
+          "expected_duration": 5.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S026",
+          "page_id": "p15",
+          "move": "drift",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.003003924386575818,
+            0.9868034720420837
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S027",
+          "page_id": "p01",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            854
+          ],
+          "depth_range": [
+            0.0,
+            0.9998108148574829
+          ],
+          "video": {
+            "width": 794,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.500000",
+            "nb_frames": "510"
+          },
+          "expected_duration": 8.5,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S028",
+          "page_id": "p02",
+          "move": "hold",
+          "depth_shape": [
+            518,
+            630
+          ],
+          "depth_range": [
+            0.0,
+            0.9997223615646362
+          ],
+          "video": {
+            "width": 590,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S029",
+          "page_id": "p16",
+          "move": "pull_out",
+          "depth_shape": [
+            504,
+            518
+          ],
+          "depth_range": [
+            0.00144105008803308,
+            0.9993987083435059
+          ],
+          "video": {
+            "width": 490,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.566667",
+            "nb_frames": "394"
+          },
+          "expected_duration": 6.56,
+          "flag": "OK"
+        }
+      ]
+    },
+    {
+      "book": "the-people-i-love-the-songs-i-love",
+      "title": "我愛的人我愛的歌",
+      "technical_validation": "passed",
+      "visual_acceptance": "pending user review",
+      "method": "新敘事運鏡：歌詞情緒＋歌曲段落＋同頁出現次數；15 種運鏡候選",
+      "profile": {
+        "style": "日系賽璐珞動畫、清楚外框、白底樂譜紙",
+        "depth_model": "small",
+        "depth_method": "depthflow",
+        "stretch_max": 1.2,
+        "tested": "2026-11-28 style probe p12/p05/p14",
+        "notes": "3.5% 頭髮黑色拉絲、1.6% 仍可見、0.7% 乾淨；p14 衣服輪廓 3% 雙線、1.4% 可；large 無益；p12 羽球網＝細線結構 → push_in"
+      },
+      "actions": [
+        {
+          "command": [
+            "tools/camera_planner.py",
+            "02-mv/the-people-i-love-the-songs-i-love/timeline.json",
+            "--seed",
+            "7"
+          ],
+          "seconds": 0.18
+        },
+        {
+          "command": [
+            "tools/camera_stretch_check.py",
+            "02-mv/the-people-i-love-the-songs-i-love/camera_script.json",
+            "--apply"
+          ],
+          "seconds": 96.93
+        },
+        {
+          "command": [
+            "tools/camera_render_local.py",
+            "02-mv/the-people-i-love-the-songs-i-love/camera_script.json",
+            "--height",
+            "480",
+            "--fps",
+            "60"
+          ],
+          "seconds": 198.62
+        }
+      ],
+      "shot_count": 34,
+      "npy_count": 34,
+      "shot_mp4_count": 34,
+      "grid": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 1440,
+            "height": 6408,
+            "r_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "5.066667"
+        }
+      },
+      "depth_shapes": [
+        [
+          462,
+          518
+        ],
+        [
+          518,
+          406
+        ],
+        [
+          518,
+          504
+        ],
+        [
+          518,
+          602
+        ],
+        [
+          518,
+          616
+        ],
+        [
+          518,
+          868
+        ]
+      ],
+      "flags": {
+        "FIX": [
+          {
+            "shot_id": "S001",
+            "page_id": "p10",
+            "first_pct": 1.27,
+            "last_pct": 0.79
+          },
+          {
+            "shot_id": "S007",
+            "page_id": "p08",
+            "first_pct": 2.45,
+            "last_pct": 0.65
+          },
+          {
+            "shot_id": "S008",
+            "page_id": "p09",
+            "first_pct": 2.09,
+            "last_pct": 1.0
+          },
+          {
+            "shot_id": "S011",
+            "page_id": "p15",
+            "first_pct": 5.84,
+            "last_pct": 1.12
+          },
+          {
+            "shot_id": "S013",
+            "page_id": "p04",
+            "first_pct": 3.88,
+            "last_pct": 0.68
+          },
+          {
+            "shot_id": "S014",
+            "page_id": "p16",
+            "first_pct": 3.35,
+            "last_pct": 1.02
+          },
+          {
+            "shot_id": "S022",
+            "page_id": "p14",
+            "first_pct": 3.31,
+            "last_pct": 0.7
+          },
+          {
+            "shot_id": "S023",
+            "page_id": "p13",
+            "first_pct": 3.21,
+            "last_pct": 1.17
+          },
+          {
+            "shot_id": "S024",
+            "page_id": "p12",
+            "first_pct": 3.95,
+            "last_pct": 1.01
+          },
+          {
+            "shot_id": "S025",
+            "page_id": "p06",
+            "first_pct": 3.41,
+            "last_pct": 1.01
+          },
+          {
+            "shot_id": "S026",
+            "page_id": "p15",
+            "first_pct": 2.29,
+            "last_pct": 0.93
+          },
+          {
+            "shot_id": "S027",
+            "page_id": "p04",
+            "first_pct": 3.83,
+            "last_pct": 0.65
+          }
+        ],
+        "THN": [
+          {
+            "shot_id": "S012",
+            "page_id": "p12",
+            "first_pct": 8.38,
+            "last_pct": 1.88
+          }
+        ],
+        "!!": []
+      },
+      "move_counts": {
+        "breathing": 4,
+        "drift": 4,
+        "depth_reveal": 3,
+        "push_in": 2,
+        "rise": 1,
+        "pull_out": 2,
+        "focus_shift": 4,
+        "sink": 4,
+        "tremble": 1,
+        "diagonal_push": 6,
+        "micro_orbit": 2,
+        "hold": 1
+      },
+      "warnings": [
+        "shot_01: depth [462, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_08: depth [462, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_09: depth [462, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_11: depth [518, 406] matches cached processor, outside prompt short-side 504–518",
+        "shot_18: depth [462, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_23: depth [462, 518] matches cached processor, outside prompt short-side 504–518",
+        "shot_26: depth [518, 406] matches cached processor, outside prompt short-side 504–518",
+        "shot_33: depth [462, 518] matches cached processor, outside prompt short-side 504–518"
+      ],
+      "frames": [
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-people-i-love-the-songs-i-love\\preview\\codex_check\\batch_20261128\\S012_p12_1.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-people-i-love-the-songs-i-love\\preview\\codex_check\\batch_20261128\\S012_p12_2.jpg",
+        "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-people-i-love-the-songs-i-love\\preview\\codex_check\\batch_20261128\\S012_p12_3.jpg"
+      ],
+      "output": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-people-i-love-the-songs-i-love\\depth_choreo480",
+      "check_dir": "C:\\Users\\user\\claudecode\\leabook-MV\\02-mv\\the-people-i-love-the-songs-i-love\\preview\\codex_check\\batch_20261128",
+      "shots": [
+        {
+          "shot_id": "S000",
+          "page_id": "p02",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.0013520980719476938,
+            0.9988024234771729
+          ],
+          "video": {
+            "width": 570,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S001",
+          "page_id": "p10",
+          "move": "drift",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.017326952889561653,
+            0.9991666078567505
+          ],
+          "video": {
+            "width": 542,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.700000",
+            "nb_frames": "462"
+          },
+          "expected_duration": 7.7,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S002",
+          "page_id": "p05",
+          "move": "depth_reveal",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.010814709588885307,
+            0.9996386766433716
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S003",
+          "page_id": "p07",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0006533211562782526,
+            0.9995874762535095
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S004",
+          "page_id": "p03",
+          "move": "rise",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.003969802055507898,
+            0.9998622536659241
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.500000",
+            "nb_frames": "510"
+          },
+          "expected_duration": 8.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S005",
+          "page_id": "p06",
+          "move": "pull_out",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0024683449883013964,
+            0.9998985528945923
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.700000",
+            "nb_frames": "462"
+          },
+          "expected_duration": 7.7,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S006",
+          "page_id": "p14",
+          "move": "depth_reveal",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0014558584662154317,
+            0.9995735287666321
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.400000",
+            "nb_frames": "504"
+          },
+          "expected_duration": 8.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S007",
+          "page_id": "p08",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0005818300414830446,
+            0.9997851252555847
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.000000",
+            "nb_frames": "540"
+          },
+          "expected_duration": 9.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S008",
+          "page_id": "p09",
+          "move": "sink",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.0007390621467493474,
+            0.9999585151672363
+          ],
+          "video": {
+            "width": 542,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.700000",
+            "nb_frames": "522"
+          },
+          "expected_duration": 8.7,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S009",
+          "page_id": "p13",
+          "move": "tremble",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.0004172394401393831,
+            0.9990159869194031
+          ],
+          "video": {
+            "width": 542,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "10.000000",
+            "nb_frames": "600"
+          },
+          "expected_duration": 10.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S010",
+          "page_id": "p17",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0009109005331993103,
+            0.9999001026153564
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.400000",
+            "nb_frames": "384"
+          },
+          "expected_duration": 6.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S011",
+          "page_id": "p15",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            406
+          ],
+          "depth_range": [
+            0.012462232261896133,
+            0.9955878853797913
+          ],
+          "video": {
+            "width": 380,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          },
+          "expected_duration": 7.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S012",
+          "page_id": "p12",
+          "move": "push_in",
+          "depth_shape": [
+            518,
+            602
+          ],
+          "depth_range": [
+            0.0009901956655085087,
+            0.9968547821044922
+          ],
+          "video": {
+            "width": 564,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.300000",
+            "nb_frames": "558"
+          },
+          "expected_duration": 9.3,
+          "flag": "THN"
+        },
+        {
+          "shot_id": "S013",
+          "page_id": "p04",
+          "move": "sink",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.019922252744436264,
+            0.9991857409477234
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S014",
+          "page_id": "p16",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            602
+          ],
+          "depth_range": [
+            0.009053400717675686,
+            0.9996373653411865
+          ],
+          "video": {
+            "width": 564,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.100000",
+            "nb_frames": "426"
+          },
+          "expected_duration": 7.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S015",
+          "page_id": "p01b",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            868
+          ],
+          "depth_range": [
+            0.00032050537993200123,
+            0.9998248219490051
+          ],
+          "video": {
+            "width": 804,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.100000",
+            "nb_frames": "306"
+          },
+          "expected_duration": 5.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S016",
+          "page_id": "p02",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.0013520980719476938,
+            0.9988024234771729
+          ],
+          "video": {
+            "width": 570,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S017",
+          "page_id": "p07",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0006533211562782526,
+            0.9995874762535095
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.800000",
+            "nb_frames": "408"
+          },
+          "expected_duration": 6.8,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S018",
+          "page_id": "p09",
+          "move": "focus_shift",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.0007390621467493474,
+            0.9999585151672363
+          ],
+          "video": {
+            "width": 542,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.500000",
+            "nb_frames": "450"
+          },
+          "expected_duration": 7.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S019",
+          "page_id": "p05",
+          "move": "sink",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.010814709588885307,
+            0.9996386766433716
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.000000",
+            "nb_frames": "480"
+          },
+          "expected_duration": 8.0,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S020",
+          "page_id": "p08",
+          "move": "depth_reveal",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0005818300414830446,
+            0.9997851252555847
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S021",
+          "page_id": "p17",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0009109005331993103,
+            0.9999001026153564
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.300000",
+            "nb_frames": "378"
+          },
+          "expected_duration": 6.3,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S022",
+          "page_id": "p14",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0014558584662154317,
+            0.9995735287666321
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          },
+          "expected_duration": 7.4,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S023",
+          "page_id": "p13",
+          "move": "micro_orbit",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.0004172394401393831,
+            0.9990159869194031
+          ],
+          "video": {
+            "width": 542,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.600000",
+            "nb_frames": "456"
+          },
+          "expected_duration": 7.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S024",
+          "page_id": "p12",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            602
+          ],
+          "depth_range": [
+            0.0009901956655085087,
+            0.9968547821044922
+          ],
+          "video": {
+            "width": 564,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.100000",
+            "nb_frames": "486"
+          },
+          "expected_duration": 8.1,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S025",
+          "page_id": "p06",
+          "move": "sink",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0024683449883013964,
+            0.9998985528945923
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.200000",
+            "nb_frames": "312"
+          },
+          "expected_duration": 5.2,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S026",
+          "page_id": "p15",
+          "move": "focus_shift",
+          "depth_shape": [
+            518,
+            406
+          ],
+          "depth_range": [
+            0.012462232261896133,
+            0.9955878853797913
+          ],
+          "video": {
+            "width": 380,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "7.000000",
+            "nb_frames": "420"
+          },
+          "expected_duration": 7.0,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S027",
+          "page_id": "p04",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.019922252744436264,
+            0.9991857409477234
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "5.600000",
+            "nb_frames": "336"
+          },
+          "expected_duration": 5.6,
+          "flag": "FIX"
+        },
+        {
+          "shot_id": "S028",
+          "page_id": "p03",
+          "move": "drift",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.003969802055507898,
+            0.9998622536659241
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.600000",
+            "nb_frames": "396"
+          },
+          "expected_duration": 6.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S029",
+          "page_id": "p16",
+          "move": "breathing",
+          "depth_shape": [
+            518,
+            602
+          ],
+          "depth_range": [
+            0.009053400717675686,
+            0.9996373653411865
+          ],
+          "video": {
+            "width": 564,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "6.400000",
+            "nb_frames": "384"
+          },
+          "expected_duration": 6.4,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S030",
+          "page_id": "p01b",
+          "move": "micro_orbit",
+          "depth_shape": [
+            518,
+            868
+          ],
+          "depth_range": [
+            0.00032050537993200123,
+            0.9998248219490051
+          ],
+          "video": {
+            "width": 804,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "9.500000",
+            "nb_frames": "570"
+          },
+          "expected_duration": 9.5,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S031",
+          "page_id": "p02",
+          "move": "diagonal_push",
+          "depth_shape": [
+            518,
+            616
+          ],
+          "depth_range": [
+            0.0013520980719476938,
+            0.9988024234771729
+          ],
+          "video": {
+            "width": 570,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          },
+          "expected_duration": 8.9,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S032",
+          "page_id": "p17",
+          "move": "pull_out",
+          "depth_shape": [
+            518,
+            504
+          ],
+          "depth_range": [
+            0.0009109005331993103,
+            0.9999001026153564
+          ],
+          "video": {
+            "width": 472,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "8.600000",
+            "nb_frames": "516"
+          },
+          "expected_duration": 8.6,
+          "flag": "OK"
+        },
+        {
+          "shot_id": "S033",
+          "page_id": "p10",
+          "move": "hold",
+          "depth_shape": [
+            462,
+            518
+          ],
+          "depth_range": [
+            0.017326952889561653,
+            0.9991666078567505
+          ],
+          "video": {
+            "width": 542,
+            "height": 480,
+            "r_frame_rate": "60/1",
+            "duration": "12.316667",
+            "nb_frames": "739"
+          },
+          "expected_duration": 12.32,
+          "flag": "OK"
+        }
+      ]
+    }
+  ],
+  "protected_changed": [],
+  "existing_outputs_changed": []
+}

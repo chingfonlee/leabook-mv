@@ -1,0 +1,19 @@
+download retry 1/3: LOCAL_TIMEOUT
+pack pack_01.tgz OK (3 files, 0.0 MB)
+pack pack_02.tgz OK (3 files, 0.0 MB)
+pack pack_03.tgz OK (1 files, 0.0 MB)
+GETPACKS OK packs=3 new=3 -> C:\Users\user\AppData\Local\Temp\preflight_sis0_w3r\local_out
+GETPACKS OK packs=3 new=0 -> C:\Users\user\AppData\Local\Temp\preflight_sis0_w3r\local_out
+download retry 1/3: sha256 mismatch 67f90e4578239858b80c6d517905a13f7560db31081865b126942da3528b08a2 != 3878fefd98d98172156110655459a5fc0aef
+download retry 2/3: sha256 mismatch 67f90e4578239858b80c6d517905a13f7560db31081865b126942da3528b08a2 != 3878fefd98d98172156110655459a5fc0aef
+download retry 3/3: sha256 mismatch 67f90e4578239858b80c6d517905a13f7560db31081865b126942da3528b08a2 != 3878fefd98d98172156110655459a5fc0aef
+BG OK (confirmed by log)
+bg launch attempt 1/3 not confirmed: Executed
+bg launch attempt 2/3 not confirmed: Executed
+bg launch attempt 3/3 not confirmed: Executed
+BG FAILED
+tail: cannot open '/content/x.log': No such file or directory
+PREFLIGHT OK (syntax, VM driver with stubs, packing, verified/idempotent/tamper-proof/retried download)
+3 clips to render at 480p, fps 60, ssaa 2.0: [1, 5, 7]
+[00:13:41 +  0.0 min] -> 
+[00:13:44 +  0.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s

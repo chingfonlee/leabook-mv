@@ -1,0 +1,21 @@
+3 clips to render at 480p, fps 60, ssaa 2.0: [1, 5, 7]
+[22:00:39 +  0.0 min] -> 
+[22:00:42 +  0.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py start -s
+VM started: ['NVIDIA L4, 23034 MiB, 580.82.07']
+[22:05:16 +  4.6 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/book (tar: Error is not recoverable: exiting now files)
+[22:09:21 +  8.7 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py putdir -s
+PUTDIR OK -> /content/colab_setup (20 files)
+[22:09:36 +  9.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[22:09:39 +  9.0 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+[report] total_sec=116
+ALL_DONE depthflow
+WAIT OK (ALL_DONE) after 2.1 min
+[22:11:47 + 11.1 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py bg -s
+BG OK
+[22:11:50 + 11.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py wait -s
+rendered=0 skipped=0 total_sec=0
+ALL_DONE
+WAIT OK (ALL_DONE) after 0.0 min
+[22:11:53 + 11.2 min] -> C:\Users\user\claudecode\leabook-MV\tools\colab_l4.py getdir -s
