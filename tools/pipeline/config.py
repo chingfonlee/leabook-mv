@@ -172,6 +172,7 @@ BOOK_UPSCALE = {
     "leap-like-a-fish": {"mode": "4x"},
     "the-place-i-want-to-go-back-to-isnt-called-home": {"mode": "4x"},
     "dear-xiao-yangtao": {"mode": "2blend"},
+    "singing-in-the-sunshine": {"mode": "2blend"},
     "bouncing-jumping-me": {
         "mode": "2blend", "timeline": "timeline.json",
         "source_dir": r"C:\Users\user\claudecode\LeaBook\01_source\06-蹦蹦跳跳的我",

@@ -1,6 +1,16 @@
 # leabook-MV 進度摘要（2026-11-28 更新）
 
-## 2026-11-29 本機 1080p 深度＋S9／G3 登記（最新）
+## 2026-12-11 第七本《在陽光中歌唱》（singing-in-the-sunshine）全流程完成（最新）
+- 成品：`03-mv-out/singing-in-the-sunshine_480p.mp4`（S7）、`03-mv-out/singing-in-the-sunshine_1080p.mp4`（G3，164 MB）。S1–S9、G1／G2／G3 全 ok（使用者原話：「G1OK」「G2 OK」「G3 OK」）。
+- 資料：頁圖用既有 `01-src/books/singing-in-the-sunshine/page-01..18.webp`（page-01 已換成使用者原稿 cover.jpg 縮 1600×777，去掉游標；舊檔備份 `02-mv/<書>/page-01.webp.bak-with-cursor`）；歌／歌詞在 `_songs/singing-in-the-sunshine.mp3／.txt`；歌長 229.88 s，end 224.88＋fade 5。
+- S2：Whisper 只取時間，歌詞時間由人工依字級時間對齊（60 行），**未人工聽過核對**（使用者說「聽起來可以」）。
+- S3：36 鏡頭、30 個 crops；BPM 141.2、對拍 35 個換圖點。已知：頁面中央有淡接縫；p17／p18 沒用。
+- S8：2blend（使用者選），Colab T4，30 張＋封面，0.19 units（515.16→514.97）；`config.BOOK_UPSCALE` 已加此書。
+- 畫風：`camera_profile` small／stretch_max 1.5（probe p02／p13a／p01c；bgtex_q25 4.86 近 5.0 邊界）。運鏡**依每句歌詞與畫面逐鏡頭指定**（`timeline.json` 的 `camera_notes`），不依副歌（這首副歌歌詞每次不同，planner 抓不到）；七個鏡頭被 stretch_check 降強度。使用者要求第 32 鏡（p01c，約 3:15）不要心跳抖動，改 `micro_orbit`。段落備份：`camera_script.section-planned.json`、`camera_script.v1-heartbeat.json`、`timeline.json.pre-s31fix`；舊 G2 `preview/mv_cover_depth_gpu_480p_cover_v1_heartbeat.mp4`。
+- S9：本機 RTX 3050，36 clip（深度 small，60fps，ssaa 2.0，17.6 分）＋合成；-16.0 LUFS。小測資料夾 `depth_local1080_test` 可刪（要先問使用者）。
+- 待人工核對：歌詞時間；整本 36 個 1080p clip 只目視 3 個（其餘使用者看片確認）。使用者提過可提供「無字版」頁圖（目前裁圖解析度偏低），未提供，沒用。
+
+## 2026-11-29 本機 1080p 深度＋S9／G3 登記
 
 - **新 skill** `leabook-depth-1080-local`（`~/.claude/skills/`）＋ **`tools/local_depth_hires.py`**：用 S8 放大圖（`timeline_hires.json`）在本機 RTX 3050 做 1080p 深度＋新運鏡 clip，輸出 `02-mv/<書>/depth_local1080/`（`report.json`、`local_depth_1080.log`）。整本約 6–11 分鐘（60fps、ssaa 2.0）；深度圖仍是 518（模型固定）。
 - **六本書都已有本機 1080p 深度 clip**：想回去的地方（`depth_local1080_full42` 與 `_full42b` 兩份相同設定結果，合成用 full42b）、小楊桃 34、如果 26、像魚 30、我愛的人 34、蹦蹦跳跳 35（用原版 timeline.json＋c18 暫定，2026-11-28 使用者同意）。紀錄：`LOCAL-DEPTH-1080-FULLBOOK-TEST.md`。

@@ -1,0 +1,39 @@
+depth: depthflow/small
+DEPTH_OK 0 maps in 0.0s (small)
+  ok shot_00.mp4 depth_reveal 9.0s
+  ok shot_01.mp4 push_in 8.8s
+  ok shot_02.mp4 pull_out 7.1s
+  ok shot_03.mp4 push_in 8.4s
+  ok shot_04.mp4 rise 9.2s
+  ok shot_05.mp4 sink 8.4s
+  ok shot_06.mp4 drift 8.4s
+  ok shot_07.mp4 focus_shift 8.0s
+  ok shot_08.mp4 drift 5.8s
+  ok shot_09.mp4 push_in 7.1s
+  ok shot_10.mp4 breathing 8.4s
+  ok shot_11.mp4 sink 8.4s
+  ok shot_12.mp4 push_in 8.4s
+  ok shot_13.mp4 depth_reveal 8.4s
+  ok shot_14.mp4 breathing 8.8s
+  ok shot_15.mp4 sink 7.5s
+  ok shot_16.mp4 hold 5.4s
+  ok shot_17.mp4 push_in 8.4s
+  ok shot_18.mp4 rise 5.0s
+  ok shot_19.mp4 diagonal_push 8.4s
+  ok shot_20.mp4 hold 8.4s
+  ok shot_21.mp4 micro_orbit 8.0s
+  ok shot_22.mp4 rise 5.0s
+  ok shot_23.mp4 push_in 8.0s
+  ok shot_24.mp4 focus_shift 5.4s
+  ok shot_25.mp4 rise 8.0s
+  ok shot_26.mp4 push_in 11.8s
+  ok shot_27.mp4 push_in 8.4s
+  ok shot_28.mp4 focus_shift 8.0s
+  ok shot_29.mp4 drift 8.4s
+  ok shot_30.mp4 drift 4.6s
+  ok shot_31.mp4 micro_orbit 5.0s
+  ok shot_32.mp4 rise 5.0s
+  ok shot_33.mp4 drift 10.5s
+  ok shot_34.mp4 push_in 9.2s
+  ok shot_35.mp4 pull_out 11.3s
+grid -> 02-mv\singing-in-the-sunshine\depth_choreo480\grid.mp4

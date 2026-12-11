@@ -1,0 +1,1931 @@
+{
+ "_about": "tools/camera_planner.py output; edit 'camera' freely, render with camera_render_local.py or colab_depthflow_book.py --camera. Vocabulary: CAMERA-NARRATIVE.md",
+ "timeline": "02-mv/singing-in-the-sunshine/timeline.json",
+ "seed": 7,
+ "bpm": 141.209,
+ "shots": [
+  {
+   "shot_id": "S000",
+   "index": 0,
+   "page_id": "p03a",
+   "occurrence": 1,
+   "start": 0.0,
+   "duration": 8.992,
+   "section": "intro",
+   "narrative_role": "establish",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "depth_reveal",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.19,
+   "score": 0.877,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.87,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "前奏／建立；情緒「平靜」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S001",
+   "index": 1,
+   "page_id": "p03b",
+   "occurrence": 1,
+   "start": 7.392,
+   "duration": 8.824,
+   "section": "intro",
+   "narrative_role": "establish",
+   "emotion": "longing",
+   "lyrics": "",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.177,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.236,
+   "target_energy": 0.22,
+   "score": 0.911,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.97,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "前奏／建立；情緒「思念」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.177,
+      "green_pct": 0.36
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S002",
+   "index": 2,
+   "page_id": "p06a",
+   "occurrence": 1,
+   "start": 14.616,
+   "duration": 7.123,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "lonely",
+   "lyrics": "我從哪裡來 又該往哪裡去",
+   "camera": {
+    "move": "pull_out",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     -0.06
+    ],
+    "parallax": 0.18,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.22,
+     "saturation": 80,
+     "brightness": 95
+    }
+   },
+   "energy": 0.258,
+   "target_energy": 0.29,
+   "score": 0.893,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.94,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「孤單」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.18,
+      "green_pct": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S003",
+   "index": 3,
+   "page_id": "p04a",
+   "occurrence": 1,
+   "start": 20.139,
+   "duration": 8.399,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "我想要一個家 有媽媽的懷抱",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.186,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.298,
+   "target_energy": 0.3,
+   "score": 0.887,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 1.0,
+    "continuity": 0.6,
+    "variety": 0.8,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：抱；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.186,
+      "green_pct": 0.72
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S004",
+   "index": 4,
+   "page_id": "p07a",
+   "occurrence": 1,
+   "start": 26.938,
+   "duration": 9.248,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "longing",
+   "lyrics": "我看著天上的星星 輕輕問了一句",
+   "camera": {
+    "move": "rise",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     -0.12
+    ],
+    "parallax": 0.177,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.294,
+   "target_energy": 0.31,
+   "score": 0.926,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.97,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「思念」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.177,
+      "green_pct": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S005",
+   "index": 5,
+   "page_id": "p05a",
+   "occurrence": 1,
+   "start": 34.586,
+   "duration": 8.398,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "sad",
+   "lyrics": "是不是只要乖一點 就有人愛我",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     -0.06
+    ],
+    "parallax": 0.213,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.371,
+   "target_energy": 0.32,
+   "score": 0.767,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.89,
+    "continuity": 0.15,
+    "variety": 0.8,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「難過」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.213,
+      "green_pct": 1.49
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S006",
+   "index": 6,
+   "page_id": "p08a",
+   "occurrence": 1,
+   "start": 41.384,
+   "duration": 8.399,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "calm",
+   "lyrics": "我走過好多地方 卻找不到我的家 我一次一次地期待 一次一次地失望",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.27,
+   "score": 0.98,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.98,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「平靜」；歌詞關鍵：家；手動指定；延續上一鏡的移動方向",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.09
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S007",
+   "index": 7,
+   "page_id": "p10a",
+   "occurrence": 1,
+   "start": 48.183,
+   "duration": 7.973,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "longing",
+   "lyrics": "夜裡我偷偷想念 想念媽媽的模樣 誰能牽著我的手",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.478,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     -0.06
+    ],
+    "parallax": 0.15,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.368,
+   "target_energy": 0.31,
+   "score": 0.964,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.88,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「思念」；歌詞關鍵：想念；手動指定；延續上一鏡的移動方向；破圖檢查：拉伸 2.8%→1.4%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.207,
+      "green_pct": 2.78
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.176,
+      "green_pct": 1.94
+     },
+     {
+      "intensity": 0.478,
+      "parallax": 0.15,
+      "green_pct": 1.38
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S008",
+   "index": 8,
+   "page_id": "p11a",
+   "occurrence": 1,
+   "start": 54.556,
+   "duration": 5.849,
+   "section": "build",
+   "narrative_role": "build",
+   "emotion": "tender",
+   "lyrics": "陪我走過成長的路",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.85,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     -0.12
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.41,
+   "target_energy": 0.42,
+   "score": 0.895,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.97,
+    "continuity": 0.7,
+    "variety": 0.8,
+    "image": 0.7
+   },
+   "reason": "導歌／累積；情緒「溫柔」；歌詞關鍵：陪；手動指定；進入新段落，方向重新建立",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 1.32
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S009",
+   "index": 9,
+   "page_id": "p04b",
+   "occurrence": 1,
+   "start": 58.805,
+   "duration": 7.124,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "tender",
+   "lyrics": "媽媽 妳在哪裡 我好想有人愛我",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.365,
+   "target_energy": 0.59,
+   "score": 0.809,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.54,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「溫柔」；歌詞關鍵：愛；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.201,
+      "green_pct": 0.91
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S010",
+   "index": 10,
+   "page_id": "p07b",
+   "occurrence": 1,
+   "start": 64.329,
+   "duration": 8.398,
+   "section": "bridge",
+   "narrative_role": "turn",
+   "emotion": "calm",
+   "lyrics": "給我一個溫暖的家 讓我不再害怕",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.183,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.071,
+   "target_energy": 0.34,
+   "score": 0.824,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.46,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "橋段／轉折；情緒「平靜」；歌詞關鍵：家；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.183,
+      "green_pct": 0.02
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S011",
+   "index": 11,
+   "page_id": "p05b",
+   "occurrence": 1,
+   "start": 71.127,
+   "duration": 8.399,
+   "section": "chorus",
+   "narrative_role": "emphasis",
+   "emotion": "sad",
+   "lyrics": "讓我不再害怕 媽媽 妳在哪裡 我還在這裡等妳",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.213,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.371,
+   "target_energy": 0.64,
+   "score": 0.795,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.47,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "副歌／強調；情緒「難過」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.213,
+      "green_pct": 0.66
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S012",
+   "index": 12,
+   "page_id": "p10b",
+   "occurrence": 1,
+   "start": 77.926,
+   "duration": 8.398,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "只要有人抱抱我 我就不再孤寂",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.45,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.158,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.298,
+   "target_energy": 0.3,
+   "score": 0.939,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 1.0,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：抱；手動指定；破圖檢查：拉伸 1.6%→1.2%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.186,
+      "green_pct": 1.65
+     },
+     {
+      "intensity": 0.45,
+      "parallax": 0.158,
+      "green_pct": 1.24
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S013",
+   "index": 13,
+   "page_id": "p12a",
+   "occurrence": 1,
+   "start": 84.724,
+   "duration": 8.399,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "hope",
+   "lyrics": "",
+   "camera": {
+    "move": "depth_reveal",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.24
+    ],
+    "parallax": 0.201,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 106,
+     "brightness": 103
+    }
+   },
+   "energy": 0.275,
+   "target_energy": 0.2,
+   "score": 0.906,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.85,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "間奏／留白；情緒「希望」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.201,
+      "green_pct": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S014",
+   "index": 14,
+   "page_id": "p13a",
+   "occurrence": 1,
+   "start": 91.523,
+   "duration": 8.823,
+   "section": "breathe",
+   "narrative_role": "breathe",
+   "emotion": "calm",
+   "lyrics": "",
+   "camera": {
+    "move": "breathing",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.18
+    ],
+    "parallax": 0.153,
+    "easing": "linear",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.045,
+   "target_energy": 0.15,
+   "score": 0.895,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.79,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "間奏／留白；情緒「平靜」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.07
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S015",
+   "index": 15,
+   "page_id": "p09a",
+   "occurrence": 1,
+   "start": 98.746,
+   "duration": 7.548,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "sad",
+   "lyrics": "走過多少風雨 跌倒多少次 曾經迷失的自己",
+   "camera": {
+    "move": "sink",
+    "intensity": 0.45,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.168,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.303,
+   "target_energy": 0.32,
+   "score": 0.911,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.97,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「難過」；手動指定；破圖檢查：拉伸 1.7%→0.8%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.198,
+      "green_pct": 1.67
+     },
+     {
+      "intensity": 0.45,
+      "parallax": 0.168,
+      "green_pct": 0.83
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S016",
+   "index": 16,
+   "page_id": "p14a",
+   "occurrence": 1,
+   "start": 104.694,
+   "duration": 5.425,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "sad",
+   "lyrics": "曾經迷失的自己 也曾忘了怎麼微笑",
+   "camera": {
+    "move": "hold",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     -0.12
+    ],
+    "parallax": 0.183,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.012,
+   "target_energy": 0.32,
+   "score": 0.814,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.39,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「難過」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.183,
+      "green_pct": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S017",
+   "index": 17,
+   "page_id": "p15a",
+   "occurrence": 1,
+   "start": 108.519,
+   "duration": 8.398,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "也曾忘了怎麼微笑 直到有人陪著我 告訴我別放棄 原來我的生命",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.186,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.298,
+   "target_energy": 0.3,
+   "score": 0.92,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 1.0,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：陪；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.186,
+      "green_pct": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S018",
+   "index": 18,
+   "page_id": "p15b",
+   "occurrence": 1,
+   "start": 115.317,
+   "duration": 5.0,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "hope",
+   "lyrics": "還有重新開始的勇氣",
+   "camera": {
+    "move": "rise",
+    "intensity": 0.338,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.156,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 106,
+     "brightness": 103
+    }
+   },
+   "energy": 0.389,
+   "target_energy": 0.35,
+   "score": 0.903,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.92,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「希望」；手動指定；破圖檢查：拉伸 2.7%→1.0%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.216,
+      "green_pct": 2.7
+     },
+     {
+      "intensity": 0.45,
+      "parallax": 0.184,
+      "green_pct": 1.64
+     },
+     {
+      "intensity": 0.338,
+      "parallax": 0.156,
+      "green_pct": 0.99
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S019",
+   "index": 19,
+   "page_id": "p11b",
+   "occurrence": 1,
+   "start": 118.717,
+   "duration": 8.398,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "courage",
+   "lyrics": "我會勇敢走下去 不再害怕過去",
+   "camera": {
+    "move": "diagonal_push",
+    "intensity": 0.35,
+    "dir": [
+     -0.8,
+     0.6
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.219,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 106
+    }
+   },
+   "energy": 0.408,
+   "target_energy": 0.38,
+   "score": 0.978,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.95,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「勇敢」；歌詞關鍵：勇敢；手動指定；延續上一鏡的移動方向",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.219,
+      "green_pct": 0.18
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S020",
+   "index": 20,
+   "page_id": "p13b",
+   "occurrence": 1,
+   "start": 125.515,
+   "duration": 8.398,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "sad",
+   "lyrics": "曾經受過的傷 不能決定我的未來",
+   "camera": {
+    "move": "hold",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.213,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.2,
+     "saturation": 85
+    }
+   },
+   "energy": 0.019,
+   "target_energy": 0.32,
+   "score": 0.819,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.4,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「難過」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.213,
+      "green_pct": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S021",
+   "index": 21,
+   "page_id": "p12b",
+   "occurrence": 1,
+   "start": 132.313,
+   "duration": 7.973,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "我要好好愛自己 也學著愛別人 帶著心中的希望",
+   "camera": {
+    "move": "micro_orbit",
+    "intensity": 0.35,
+    "dir": [
+     1,
+     0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.171,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.321,
+   "target_energy": 0.3,
+   "score": 0.9,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.95,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：心、愛；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.171,
+      "green_pct": 0.17
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S022",
+   "index": 22,
+   "page_id": "p16b",
+   "occurrence": 1,
+   "start": 138.686,
+   "duration": 5.0,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "hope",
+   "lyrics": "帶著心中的希望 走向有光的地方",
+   "camera": {
+    "move": "rise",
+    "intensity": 0.45,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.184,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 106,
+     "brightness": 103
+    }
+   },
+   "energy": 0.389,
+   "target_energy": 0.35,
+   "score": 0.912,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.92,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「希望」；歌詞關鍵：希望、光；手動指定；破圖檢查：拉伸 1.7%→0.8%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.216,
+      "green_pct": 1.74
+     },
+     {
+      "intensity": 0.45,
+      "parallax": 0.184,
+      "green_pct": 0.82
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S023",
+   "index": 23,
+   "page_id": "p16a",
+   "occurrence": 1,
+   "start": 142.086,
+   "duration": 7.973,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "走向有光的地方 謝謝一路陪伴的人 讓我重新相信",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.171,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.233,
+   "target_energy": 0.3,
+   "score": 0.884,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.87,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：陪、陪伴；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.171,
+      "green_pct": 0.33
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S024",
+   "index": 24,
+   "page_id": "p14b",
+   "occurrence": 1,
+   "start": 148.459,
+   "duration": 5.424,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "longing",
+   "lyrics": "原來這個世界 還有溫暖和關心",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.6,
+    "dir": [
+     -1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.192,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.3,
+   "target_energy": 0.31,
+   "score": 0.904,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.98,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「思念」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.192,
+      "green_pct": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S025",
+   "index": 25,
+   "page_id": "p01c",
+   "occurrence": 1,
+   "start": 152.283,
+   "duration": 7.974,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "hope",
+   "lyrics": "還有溫暖和關心 如果有一天我長大 我也要成為那個",
+   "camera": {
+    "move": "rise",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.216,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 106,
+     "brightness": 103
+    }
+   },
+   "energy": 0.389,
+   "target_energy": 0.35,
+   "score": 0.924,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.92,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「希望」；歌詞關鍵：長大；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.216,
+      "green_pct": 1.13
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S026",
+   "index": 26,
+   "page_id": "p01a",
+   "occurrence": 1,
+   "start": 158.657,
+   "duration": 11.797,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "我也要成為那個 給孩子溫暖的媽媽 讓愛一直延續下去",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.186,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.298,
+   "target_energy": 0.3,
+   "score": 0.91,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 1.0,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：愛；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.186,
+      "green_pct": 0.47
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S027",
+   "index": 27,
+   "page_id": "p15b",
+   "occurrence": 2,
+   "start": 168.854,
+   "duration": 8.399,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "tender",
+   "lyrics": "小女孩 別害怕 妳一直都值得被愛",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.186,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.1,
+     "saturation": 104
+    }
+   },
+   "energy": 0.298,
+   "target_energy": 0.3,
+   "score": 0.772,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 1.0,
+    "continuity": 0.6,
+    "variety": 0.08,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「溫柔」；歌詞關鍵：愛；第二次出現：換個角度看見新細節；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.186,
+      "green_pct": 0.84
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S028",
+   "index": 28,
+   "page_id": "p13b",
+   "occurrence": 2,
+   "start": 175.653,
+   "duration": 7.973,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "longing",
+   "lyrics": "曾經流過的眼淚 終將化成勇氣",
+   "camera": {
+    "move": "focus_shift",
+    "intensity": 0.6,
+    "dir": [
+     -1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.192,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.15,
+     "saturation": 90,
+     "sepia": 10,
+     "depth_fade_in": true
+    }
+   },
+   "energy": 0.3,
+   "target_energy": 0.31,
+   "score": 0.89,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.98,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「思念」；歌詞關鍵：曾經；第二次出現：換個角度看見新細節；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.192,
+      "green_pct": 0.03
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S029",
+   "index": 29,
+   "page_id": "p11b",
+   "occurrence": 2,
+   "start": 182.026,
+   "duration": 8.399,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "courage",
+   "lyrics": "終將化成勇氣 我要勇敢走下去 我要迎向陽光",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.637,
+    "dir": [
+     -1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.212,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 106
+    }
+   },
+   "energy": 0.44,
+   "target_energy": 0.38,
+   "score": 0.968,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.88,
+    "continuity": 0.95,
+    "variety": 1.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「勇敢」；歌詞關鍵：勇敢；第二次出現：換個角度看見新細節；手動指定；延續上一鏡的移動方向；破圖檢查：拉伸 2.1%→1.2%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.249,
+      "green_pct": 2.09
+     },
+     {
+      "intensity": 0.637,
+      "parallax": 0.212,
+      "green_pct": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S030",
+   "index": 30,
+   "page_id": "p08a",
+   "occurrence": 2,
+   "start": 188.825,
+   "duration": 4.575,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "calm",
+   "lyrics": "不管過去有多少風雨",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.35,
+    "dir": [
+     0.0,
+     -1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "sine",
+    "fx": {
+     "vignette": 0.06
+    }
+   },
+   "energy": 0.255,
+   "target_energy": 0.27,
+   "score": 0.755,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.98,
+    "continuity": 0.6,
+    "variety": 0.0,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「平靜」；歌詞關鍵：風；第二次出現：換個角度看見新細節；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.08
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S031",
+   "index": 31,
+   "page_id": "p01c",
+   "occurrence": 2,
+   "start": 191.8,
+   "duration": 4.999,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "joy",
+   "lyrics": "我都要為自己歌唱",
+   "camera": {
+    "move": "heartbeat",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.225,
+    "easing": "linear",
+    "fx": {
+     "saturation": 110
+    },
+    "bpm": 141.209
+   },
+   "energy": 0.506,
+   "target_energy": 0.39,
+   "score": 0.893,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.77,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「歡快」；歌詞關鍵：唱、歌；第二次出現：換個角度看見新細節；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.225,
+      "green_pct": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S032",
+   "index": 32,
+   "page_id": "p16a",
+   "occurrence": 2,
+   "start": 195.199,
+   "duration": 4.999,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "hope",
+   "lyrics": "我都要為自己歌唱 我終於找到方向",
+   "camera": {
+    "move": "rise",
+    "intensity": 0.6,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.12
+    ],
+    "parallax": 0.216,
+    "easing": "smootherstep",
+    "fx": {
+     "saturation": 106,
+     "brightness": 103
+    }
+   },
+   "energy": 0.389,
+   "target_energy": 0.35,
+   "score": 0.912,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.92,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「希望」；第二次出現：換個角度看見新細節；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.216,
+      "green_pct": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S033",
+   "index": 33,
+   "page_id": "p15a",
+   "occurrence": 2,
+   "start": 198.598,
+   "duration": 10.522,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "joy",
+   "lyrics": "我終於看見陽光 從今天開始",
+   "camera": {
+    "move": "drift",
+    "intensity": 0.338,
+    "dir": [
+     0.0,
+     1.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.173,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.363,
+   "target_energy": 0.39,
+   "score": 0.961,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.94,
+    "continuity": 0.95,
+    "variety": 0.88,
+    "image": 0.7
+   },
+   "reason": "主歌／敘述；情緒「歡快」；第二次出現：換個角度看見新細節；手動指定；延續上一鏡的移動方向；破圖檢查：拉伸 3.8%→1.2%，已降低強度",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.6,
+      "parallax": 0.24,
+      "green_pct": 3.79
+     },
+     {
+      "intensity": 0.45,
+      "parallax": 0.204,
+      "green_pct": 2.17
+     },
+     {
+      "intensity": 0.338,
+      "parallax": 0.173,
+      "green_pct": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S034",
+   "index": 34,
+   "page_id": "p02",
+   "occurrence": 1,
+   "start": 207.52,
+   "duration": 9.248,
+   "section": "verse",
+   "narrative_role": "develop",
+   "emotion": "joy",
+   "lyrics": "我要在陽光中歌唱",
+   "camera": {
+    "move": "push_in",
+    "intensity": 0.85,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.255,
+    "easing": "ease_out",
+    "fx": {
+     "saturation": 110
+    }
+   },
+   "energy": 0.394,
+   "target_energy": 0.39,
+   "score": 0.901,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 1.0,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "主歌／敘述；情緒「歡快」；歌詞關鍵：唱、歌；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.85,
+      "parallax": 0.255,
+      "green_pct": 0.34
+     }
+    ]
+   }
+  },
+  {
+   "shot_id": "S035",
+   "index": 35,
+   "page_id": "p01b",
+   "occurrence": 1,
+   "start": 215.168,
+   "duration": 11.312,
+   "section": "outro",
+   "narrative_role": "resolve",
+   "emotion": "resolve",
+   "lyrics": "",
+   "camera": {
+    "move": "pull_out",
+    "intensity": 0.35,
+    "dir": [
+     1.0,
+     0.0
+    ],
+    "anchor": [
+     0.0,
+     0.0
+    ],
+    "parallax": 0.153,
+    "easing": "smootherstep",
+    "fx": {
+     "vignette": 0.12
+    }
+   },
+   "energy": 0.198,
+   "target_energy": 0.11,
+   "score": 0.888,
+   "score_parts": {
+    "emotion": 1.0,
+    "energy": 0.83,
+    "continuity": 0.6,
+    "variety": 1.0,
+    "image": 1.0
+   },
+   "reason": "尾聲／收束；情緒「收束」；手動指定",
+   "stretch": {
+    "limit": 2.0,
+    "max_green": 1.5,
+    "steps": [
+     {
+      "intensity": 0.35,
+      "parallax": 0.153,
+      "green_pct": 0.36
+     }
+    ]
+   }
+  }
+ ]
+}

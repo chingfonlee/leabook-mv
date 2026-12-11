@@ -1,0 +1,48 @@
+book singing-in-the-sunshine | hires_dir C:\Users\user\claudecode\leabook-MV\_hires_stage\singing-in-the-sunshine\out (x2) | depth depthflow/small | stretch_max 1.5 | 1080p 60fps ssaa 2.0
+[17:03:13 + 0.0min] [1/3] preparing 36 images (1080p) from the upscaled pages
+[17:03:19 + 0.1min]       images 10/36
+[17:03:25 + 0.2min]       images 20/36
+[17:03:31 + 0.3min]       images 30/36
+[17:03:34 + 0.4min]       images 36/36
+[17:03:34 + 0.4min] [2/3] depth maps for 36 shots, small model loaded once (no output until done; ~2-2 min for 36 shots incl. ~25 s warm-up)
+DEPTH_OK 36 maps in 52.6s (small)
+[17:04:34 + 1.4min]       depth done in 59s
+[17:04:34 + 1.4min] [3/3] rendering 36 clips at 60fps ssaa 2.0
+[17:05:03 + 1.8min]   [1/36] shot_00 p03a depth_reveal   1432x1080 540f depth [518, 686] 25.8s  (eta ~30.0 min)
+[17:05:29 + 2.3min]   [2/36] shot_01 p03b push_in        1918x1080 529f depth [518, 924] 22.1s  (eta ~21.8 min)
+[17:05:53 + 2.7min]   [3/36] shot_02 p06a pull_out       1390x1080 427f depth [518, 672] 20.6s  (eta ~18.5 min)
+[17:06:15 + 3.0min]   [4/36] shot_03 p04a push_in        1306x1080 504f depth [518, 630] 18.8s  (eta ~16.4 min)
+[17:06:41 + 3.5min]   [5/36] shot_04 p07a rise           1238x1080 555f depth [518, 588] 21.8s  (eta ~15.3 min)
+[17:07:06 + 3.9min]   [6/36] shot_05 p05a sink           1250x1080 504f depth [518, 602] 21.9s  (eta ~14.5 min)
+[17:07:31 + 4.3min]   [7/36] shot_06 p08a drift          1320x1080 504f depth [518, 630] 22.4s  (eta ~13.8 min)
+[17:08:02 + 4.8min]   [8/36] shot_07 p10a focus_shift    1210x1080 478f depth [518, 574] 27.5s  (eta ~13.4 min)
+[17:08:25 + 5.2min]   [9/36] shot_08 p11a drift          1460x1080 351f depth [518, 700] 19.6s  (eta ~12.6 min)
+[17:08:51 + 5.6min]   [10/36] shot_09 p04b push_in        1916x1080 427f depth [518, 924] 22.3s  (eta ~12.1 min)
+[17:09:19 + 6.1min]   [11/36] shot_10 p07b breathing      1918x1080 504f depth [518, 924] 23.5s  (eta ~11.6 min)
+[17:09:46 + 6.6min]   [12/36] shot_11 p05b sink           1920x1080 504f depth [518, 924] 23.1s  (eta ~11.1 min)
+[17:10:16 + 7.1min]   [13/36] shot_12 p10b push_in        1918x1080 504f depth [518, 924] 25.9s  (eta ~10.7 min)
+[17:10:40 + 7.5min]   [14/36] shot_13 p12a depth_reveal   1376x1080 504f depth [518, 658] 20.8s  (eta ~10.2 min)
+[17:11:07 + 7.9min]   [15/36] shot_14 p13a breathing      1390x1080 529f depth [518, 672] 24.2s  (eta ~9.7 min)
+[17:11:31 + 8.3min]   [16/36] shot_15 p09a sink           1056x1080 453f depth [532, 518] 20.8s  (eta ~9.1 min)
+[17:11:53 + 8.7min]   [17/36] shot_16 p14a hold           1390x1080 326f depth [518, 672] 20.6s  (eta ~8.6 min)
+[17:12:18 + 9.1min]   [18/36] shot_17 p15a push_in        1376x1080 504f depth [518, 658] 21.4s  (eta ~8.1 min)
+[17:12:43 + 9.5min]   [19/36] shot_18 p15b rise           1920x1080 300f depth [518, 924] 22.4s  (eta ~7.6 min)
+[17:13:13 +10.0min]   [20/36] shot_19 p11b diagonal_push  1922x1080 504f depth [518, 924] 25.6s  (eta ~7.2 min)
+[17:13:40 +10.5min]   [21/36] shot_20 p13b hold           1922x1080 504f depth [518, 924] 21.6s  (eta ~6.8 min)
+[17:14:07 +10.9min]   [22/36] shot_21 p12b micro_orbit    1920x1080 478f depth [518, 924] 23.1s  (eta ~6.3 min)
+[17:14:36 +11.4min]   [23/36] shot_22 p16b rise           1920x1080 300f depth [518, 924] 25.1s  (eta ~5.9 min)
+[17:15:00 +11.8min]   [24/36] shot_23 p16a push_in        1376x1080 478f depth [518, 658] 20.7s  (eta ~5.4 min)
+[17:15:31 +12.3min]   [25/36] shot_24 p14b focus_shift    1922x1080 325f depth [518, 924] 26.4s  (eta ~5.0 min)
+[17:16:00 +12.8min]   [26/36] shot_25 p01c rise           1916x1080 478f depth [518, 924] 24.8s  (eta ~4.5 min)
+[17:16:34 +13.4min]   [27/36] shot_26 p01a push_in        1200x1080 708f depth [518, 574] 29.8s  (eta ~4.1 min)
+[17:17:10 +13.9min]   [28/36] shot_27 p15b push_in        1920x1080 504f depth [518, 924] 30.3s  (eta ~3.7 min)
+[17:17:46 +14.6min]   [29/36] shot_28 p13b focus_shift    1922x1080 478f depth [518, 924] 30.6s  (eta ~3.3 min)
+[17:18:20 +15.1min]   [30/36] shot_29 p11b drift          1922x1080 504f depth [518, 924] 28.1s  (eta ~2.8 min)
+[17:18:41 +15.5min]   [31/36] shot_30 p08a drift          1320x1080 274f depth [518, 630] 19.1s  (eta ~2.3 min)
+[17:19:06 +15.9min]   [32/36] shot_31 p01c micro_orbit    1916x1080 300f depth [518, 924] 22.2s  (eta ~1.9 min)
+[17:19:26 +16.2min]   [33/36] shot_32 p16a rise           1376x1080 300f depth [518, 658] 17.6s  (eta ~1.4 min)
+[17:19:54 +16.7min]   [34/36] shot_33 p15a drift          1376x1080 631f depth [518, 658] 24.9s  (eta ~0.9 min)
+[17:20:17 +17.1min]   [35/36] shot_34 p02 push_in        1016x1080 555f depth [546, 518] 20.2s  (eta ~0.5 min)
+[17:20:50 +17.6min]   [36/36] shot_35 p01b pull_out       1922x1080 679f depth [518, 924] 26.7s  (eta ~0.0 min)
+depth 59.4s, total 1057.3s -> 02-mv\singing-in-the-sunshine\depth_local1080
+LOCAL_DEPTH_1080_OK 36 shots
