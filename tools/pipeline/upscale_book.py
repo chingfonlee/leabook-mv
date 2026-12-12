@@ -367,7 +367,7 @@ def build_inputs(book, dest, only=None):
             if box is None:
                 crop, b = im, None
             else:
-                sx, sy = im.width / config.PAGE_W, im.height / config.PAGE_H
+                sx, sy = (im.width / config.PAGE_W, im.height / config.PAGE_H) if book_cfg(book).get("box_scale", True) else (1.0, 1.0)
                 b = [round(box[0] * sx), round(box[1] * sy), round(box[2] * sx), round(box[3] * sy)]
                 b = [max(0, b[0]), max(0, b[1]), min(im.width, b[2]), min(im.height, b[3])]
                 crop = im.crop(b)

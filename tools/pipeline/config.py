@@ -164,7 +164,7 @@ HIRES_STAGE = ROOT / "_hires_stage"
 # mode '4x'     = model RealESRGAN_x4plus_anime_6B 4x, lossless webp (clean line/watercolor art)
 # mode '2blend' = model 4x downscaled to 2x, then 50/50 blend with bicubic 2x of the original crop (keeps crayon/pencil grain)
 # optional keys: timeline (file in 02-mv/<book>/); source_dir + source_pattern ({nn} = page number) when crops are NOT cut
-# from 01-src/books/<pages_dir>/page-NN.webp (boxes are scaled by actual page size / PAGE_W x PAGE_H).
+# from 01-src/books/<pages_dir>/page-NN.webp (boxes are scaled by actual page size / PAGE_W x PAGE_H; "box_scale": False = boxes are real pixels, no scaling).
 # A book missing here is "new": run upscale_book.py <book> --probe, show the sheet to the user, the USER picks 4x or 2blend.
 BOOK_UPSCALE = {
     "if-normals-story": {"mode": "4x"},
@@ -173,6 +173,7 @@ BOOK_UPSCALE = {
     "the-place-i-want-to-go-back-to-isnt-called-home": {"mode": "4x"},
     "dear-xiao-yangtao": {"mode": "2blend"},
     "singing-in-the-sunshine": {"mode": "2blend"},
+    "singing-in-the-sunshine-v2": {"mode": "2blend", "box_scale": False},  # crops are real pixels of the 1672x941 art pages (no PAGE_W x PAGE_H scaling)
     "bouncing-jumping-me": {
         "mode": "2blend", "timeline": "timeline.json",
         "source_dir": r"C:\Users\user\claudecode\LeaBook\01_source\06-蹦蹦跳跳的我",

@@ -1,6 +1,14 @@
 # leabook-MV 進度摘要（2026-11-28 更新）
 
-## 2026-12-11 第七本《在陽光中歌唱》（singing-in-the-sunshine）全流程完成（最新）
+## 2026-12-12 《在陽光中歌唱》原圖版（singing-in-the-sunshine-v2）全流程完成（最新）
+- 成品：`03-mv-out/singing-in-the-sunshine-v2_480p.mp4`、`_1080p.mp4`（281 MB、232.88 s、1080p60、-16.0 LUFS）。G1／G2／G3 原話：「G1 OK」「G2 OK」「G3 OK」。第一版（singing-in-the-sunshine）未動。
+- 圖：使用者整理的 16:9 無字圖（1672×941），在 `01-src/books/singing-in-the-sunshine-art/`（不進 git；page-02..19，page-01 沿用封面；被換掉的版本在 `_square_v1/`）。歌、歌詞、時間沿用第一版。
+- 鏡頭：33 個（使用者要求同一張圖不連續重複，三組 a／b 合併）；裁圖座標是**新圖的實際像素**（不是 1600×777 跨頁座標）。cover 版面有 1.0→1.06 推近，裁圖要留頭頂空間。
+- 程式：`config.BOOK_UPSCALE` 加 `box_scale: False`，`upscale_book.py` 依此不縮放座標（使用者同意；其他書行為不變）。
+- S8：2blend、Colab T4、28 張、0.13 units。S5 本機 480p 33 clip。`camera_profile` 沿用第一版（未另做 probe）。stretch_check 降強度：p06a、p05b、p15b、p11b、p15a。
+- 已知：約 62 s 小女孩的腳、約 210 s 兩個小孩的手被歌詞蓋住（使用者已看片核可）。`9逃離與再次跌倒` 右側野狼裁到一半（使用者未改圖）。歌詞時間仍未人工逐句聽過核對。
+
+## 2026-12-11 第七本《在陽光中歌唱》（singing-in-the-sunshine）全流程完成
 - 成品：`03-mv-out/singing-in-the-sunshine_480p.mp4`（S7）、`03-mv-out/singing-in-the-sunshine_1080p.mp4`（G3，164 MB）。S1–S9、G1／G2／G3 全 ok（使用者原話：「G1OK」「G2 OK」「G3 OK」）。
 - 資料：頁圖用既有 `01-src/books/singing-in-the-sunshine/page-01..18.webp`（page-01 已換成使用者原稿 cover.jpg 縮 1600×777，去掉游標；舊檔備份 `02-mv/<書>/page-01.webp.bak-with-cursor`）；歌／歌詞在 `_songs/singing-in-the-sunshine.mp3／.txt`；歌長 229.88 s，end 224.88＋fade 5。
 - S2：Whisper 只取時間，歌詞時間由人工依字級時間對齊（60 行），**未人工聽過核對**（使用者說「聽起來可以」）。

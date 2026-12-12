@@ -1,0 +1,67 @@
+{
+  "stages": {
+    "S1": {
+      "state": "done",
+      "command": "manual: v2 = original art pages (singing-in-the-sunshine-art) + spreads copied from v1; song/lyrics copied",
+      "timestamp": "2026-12-11T22:52:06"
+    },
+    "S2": {
+      "state": "done",
+      "command": "copied lyrics.txt/transcript2.json/lyrics timing from singing-in-the-sunshine (same song and lyrics)",
+      "timestamp": "2026-12-11T22:52:08"
+    },
+    "S3": {
+      "state": "done",
+      "command": "timeline.json from v1 (same shots/lyrics/beat-snapped times), crops re-cut on original art pages",
+      "timestamp": "2026-12-11T22:52:16"
+    },
+    "G1": {
+      "state": "done",
+      "command": "approve singing-in-the-sunshine-v2 G1 --user-approved",
+      "timestamp": "2026-12-12T11:11:20",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-12-12T11:11:20",
+      "note": "G1 OK"
+    },
+    "S5": {
+      "state": "done",
+      "command": "camera_render_local.py camera_script.json --height 480 --fps 60 (local RTX 3050, depth_choreo480, 33 clips)",
+      "timestamp": "2026-12-12T18:08:59",
+      "depth_input_hash": "1753458c30afff20e4a2dcad623de4d37280bdb2ae669bb3241d527cfe086bee"
+    },
+    "G2": {
+      "state": "done",
+      "command": "approve singing-in-the-sunshine-v2 G2 --user-approved",
+      "timestamp": "2026-12-12T18:30:17",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-12-12T18:30:17",
+      "note": "G2 OK"
+    },
+    "S7": {
+      "state": "done",
+      "command": "python -X utf8 tools/pipeline/make_final.py singing-in-the-sunshine-v2",
+      "timestamp": "2026-12-12T18:31:01"
+    },
+    "S9": {
+      "state": "done",
+      "command": "python -X utf8 tools/render_mv.py 02-mv/singing-in-the-sunshine-v2/timeline_hires.json --height 1080 --depth-dir 02-mv/singing-in-the-sunshine-v2/depth_local1080 --loudness -16 --out 02-mv/singing-in-the-sunshine-v2/preview/mv_local_depth_1080p.mp4",
+      "timestamp": "2026-12-12T19:06:55"
+    },
+    "G3": {
+      "state": "done",
+      "command": "approve singing-in-the-sunshine-v2 G3 --user-approved",
+      "timestamp": "2026-12-12T19:46:46",
+      "approved": true,
+      "approved_by": "user",
+      "approved_at": "2026-12-12T19:46:46",
+      "note": "G3 OK"
+    },
+    "S8": {
+      "state": "unimplemented",
+      "command": null,
+      "timestamp": null
+    }
+  }
+}
