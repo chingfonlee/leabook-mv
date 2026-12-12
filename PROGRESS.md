@@ -6,6 +6,7 @@
 - 鏡頭：33 個（使用者要求同一張圖不連續重複，三組 a／b 合併）；裁圖座標是**新圖的實際像素**（不是 1600×777 跨頁座標）。cover 版面有 1.0→1.06 推近，裁圖要留頭頂空間。
 - 程式：`config.BOOK_UPSCALE` 加 `box_scale: False`，`upscale_book.py` 依此不縮放座標（使用者同意；其他書行為不變）。
 - S8：2blend、Colab T4、28 張、0.13 units。S5 本機 480p 33 clip。`camera_profile` 沿用第一版（未另做 probe）。stretch_check 降強度：p06a、p05b、p15b、p11b、p15a。
+- 30 FPS 版：`04-mv-1080fp30/singing-in-the-sunshine-v2_1080p30.mp4`（`render_mv.py --fps 30` 用同一批深度 clip 重新合成，crf 18、254 MB，含封面；其他書的 30 FPS 檔是 crf 21，使用者說不用另壓）。
 - 已知：約 62 s 小女孩的腳、約 210 s 兩個小孩的手被歌詞蓋住（使用者已看片核可）。`9逃離與再次跌倒` 右側野狼裁到一半（使用者未改圖）。歌詞時間仍未人工逐句聽過核對。
 
 ## 2026-12-11 第七本《在陽光中歌唱》（singing-in-the-sunshine）全流程完成
